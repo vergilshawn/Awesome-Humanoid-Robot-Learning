@@ -509,7 +509,7 @@ Classical reinforcement learning (RL) methods often struggle in complex, high-di
 ## Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2508.06779)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-11-28
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -425,7 +425,7 @@ With academic and commercial interest for humanoid robots peaking, multiple plat
 ## A 21-DOF Humanoid Dexterous Hand with Hybrid SMA-Motor Actuation: CYJ Hand-0
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2507.14538)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-11-28
 
 <details><summary>Code verification details / 核验依据</summary>
 
