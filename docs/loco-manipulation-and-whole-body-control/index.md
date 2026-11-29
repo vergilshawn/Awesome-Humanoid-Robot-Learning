@@ -44,7 +44,7 @@
 ## DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.32665)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +73,7 @@ Vision-language-action (VLA) models have achieved strong results in arm-centric 
 ## EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.32260)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -100,7 +100,7 @@ Training humanoid vision-language-action (VLA) models relies heavily on costly r
 ## Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.31863)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -127,7 +127,7 @@ Behavior Foundation Models (BFMs) have emerged as a promising paradigm for gener
 ## CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.30449)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -155,7 +155,7 @@ Coordinating locomotion and dexterous manipulation is fundamental to humanoid ro
 ## BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.27047)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 

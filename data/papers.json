@@ -11,7 +11,7 @@
       "README: Code will be released",
       "Detected 0 source files"
     ],
-    "code_checked_at": "2026-11-28T16:11:59.833021+00:00",
+    "code_checked_at": "2026-11-29T16:12:56.091596+00:00",
     "authors": [
       "Yujia Zeng",
       "Yuxin Chen",
@@ -51,7 +51,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:00.695305+00:00",
+    "code_checked_at": "2026-11-29T16:12:57.348342+00:00",
     "authors": [
       "Yinglei Zhu",
       "Qin Li",
@@ -100,7 +100,7 @@
     "code_evidence": [
       "Publication/project page: Code (Coming Soon"
     ],
-    "code_checked_at": "2026-11-28T16:12:00.853986+00:00",
+    "code_checked_at": "2026-11-29T16:12:57.615160+00:00",
     "authors": [
       "Shuai Yuan",
       "Yuwei Gui",
@@ -142,7 +142,7 @@
       "Project page inspection failed: HTTPError",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-28T16:12:00.936492+00:00",
+    "code_checked_at": "2026-11-29T16:12:57.771131+00:00",
     "authors": [
       "Xuewu Lin",
       "Jiahao Wang",
@@ -191,7 +191,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:00.995074+00:00",
+    "code_checked_at": "2026-11-29T16:12:57.871121+00:00",
     "authors": [
       "Mingkang Long",
       "Rong Su",
@@ -226,7 +226,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:01.216963+00:00",
+    "code_checked_at": "2026-11-29T16:12:57.931920+00:00",
     "authors": [
       "Rikuto Hidaka",
       "Tsung-Yuan Chen",
@@ -267,7 +267,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:01.344912+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.139692+00:00",
     "authors": [
       "Chaoyue Xing",
       "Linyi Huang",
@@ -310,7 +310,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:01.592578+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.195375+00:00",
     "authors": [
       "Sichen Wu",
       "Qian Sun",
@@ -352,7 +352,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:01.828881+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.296288+00:00",
     "authors": [
       "Zihao Li",
       "Tong Chen",
@@ -392,7 +392,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:02.057145+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.411950+00:00",
     "authors": [
       "Yiming Zeng",
       "Jiangyuxuan Dai",
@@ -443,7 +443,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:02.116980+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.527436+00:00",
     "authors": [
       "Furui Xu",
       "Weishuai Zeng",
@@ -490,7 +490,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:02.175807+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.602238+00:00",
     "authors": [
       "Lijun Han",
       "Muyuan Ma",
@@ -535,7 +535,7 @@
       "Detected 240 source files; examples: benchmarks/bones.py, benchmarks/evaluate.py, benchmarks/hiphi.py, benchmarks/humanml3d.py, benchmarks/metrics.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-28T16:12:02.219699+00:00",
+    "code_checked_at": "2026-11-29T16:12:58.695146+00:00",
     "authors": [
       "Yue Huang",
       "Tianshan Zhang",
@@ -574,7 +574,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:03.036336+00:00",
+    "code_checked_at": "2026-11-29T16:12:59.930601+00:00",
     "authors": [
       "Yulun Zhuang",
       "Hanyu Zhang",
@@ -612,7 +612,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:03.136524+00:00",
+    "code_checked_at": "2026-11-29T16:13:00.075226+00:00",
     "authors": [
       "Zelin Shen",
       "Gabriel Ramos Salinas",
@@ -651,7 +651,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:03.488706+00:00",
+    "code_checked_at": "2026-11-29T16:13:00.629015+00:00",
     "authors": [
       "Wenjie Lin",
       "Jin Wei-Kocsis"
@@ -687,7 +687,7 @@
       "Detected 462 source files; examples: real/deploy/brainco_hand_bridge.py, real/deploy/place_doll_sonic_client.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/composed_camera.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/drivers/dummy.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/drivers/oak.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-28T16:12:03.621326+00:00",
+    "code_checked_at": "2026-11-29T16:13:00.777895+00:00",
     "authors": [
       "Yizhi Chen",
       "Zhanxiang Cao",
@@ -740,7 +740,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:04.696071+00:00",
+    "code_checked_at": "2026-11-29T16:13:01.933847+00:00",
     "authors": [
       "Songyang Liu",
       "Yu Hou",
@@ -775,7 +775,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:04.742133+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.041910+00:00",
     "authors": [
       "Xuzhe Dang",
       "Stefan Edelkamp"
@@ -809,7 +809,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:04.988823+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.165180+00:00",
     "authors": [
       "Kun Yang",
       "Xuanyu Chen",
@@ -850,7 +850,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:05.042157+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.230053+00:00",
     "authors": [
       "Qianxing Li"
     ],
@@ -883,7 +883,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-11-28T16:12:05.085944+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.365247+00:00",
     "authors": [
       "S K Swaminathan",
       "Shivam Sood",
@@ -920,7 +920,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:05.166692+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.496366+00:00",
     "authors": [
       "Jinlin Gan",
       "Mingzhe Li",
@@ -970,7 +970,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-28T16:12:05.257133+00:00",
+    "code_checked_at": "2026-11-29T16:13:02.621295+00:00",
     "authors": [
       "Zhaoshan Yang",
       "Chenglei Li",
@@ -30718,12 +30718,12 @@
     "paper_url": "https://arxiv.org/abs/2505.24198",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008085+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.380824+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -30778,12 +30778,12 @@
     "paper_url": "https://arxiv.org/abs/2505.19580",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008155+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.483237+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -30807,12 +30807,12 @@
     "paper_url": "https://arxiv.org/abs/2505.19463",
     "project_url": null,
     "repository_url": null,
-    "comments": "15 pages, 11 figures",
+    "comments": "15 pages, 11 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008229+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.562117+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -30838,12 +30838,12 @@
     "paper_url": "https://arxiv.org/abs/2505.10918",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008308+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.722065+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -30928,12 +30928,12 @@
     "paper_url": "https://arxiv.org/abs/2505.06584",
     "project_url": null,
     "repository_url": null,
-    "comments": "15 pages, 2 figures",
+    "comments": "15 pages, 2 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008380+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.798940+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31104,14 +31104,15 @@
     "arxiv_id": "2505.19530",
     "title": "Heavy lifting tasks via haptic teleoperation of a wheeled humanoid",
     "paper_url": "https://arxiv.org/abs/2505.19530",
-    "project_url": null,
+    "project_url": "http://objects.These",
     "repository_url": null,
-    "comments": "",
-    "code_status": "not_found",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "unknown",
     "code_evidence": [
-      "No repository link found in inspected publication/project content"
+      "Project page inspection failed: ConnectionError",
+      "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008450+00:00",
+    "code_checked_at": "2026-11-29T16:13:04.880534+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31167,12 +31168,12 @@
     "paper_url": "https://arxiv.org/abs/2505.05773",
     "project_url": null,
     "repository_url": null,
-    "comments": "This work has been accepted for publication in 2025 IEEE International Conference on Robotics and Automation (ICRA 2025). The final published version will be available via IEEE Xplore",
+    "comments": "This work has been accepted for publication in 2025 IEEE International Conference on Robotics and Automation (ICRA 2025). The final published version will be available via IEEE Xplore [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008659+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.046182+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31229,12 +31230,12 @@
     "paper_url": "https://arxiv.org/abs/2505.20619",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008783+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.152444+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31259,12 +31260,12 @@
     "paper_url": "https://arxiv.org/abs/2505.19214",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008850+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.221736+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31288,12 +31289,12 @@
     "paper_url": "https://arxiv.org/abs/2505.18780",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.008941+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.288322+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31317,12 +31318,12 @@
     "paper_url": "https://arxiv.org/abs/2505.13549",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009029+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.364394+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31375,14 +31376,14 @@
     "arxiv_id": "2505.11494",
     "title": "SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics",
     "paper_url": "https://arxiv.org/abs/2505.11494",
-    "project_url": null,
+    "project_url": "https://www.youtube.com/watch?v=-Qv1wR4jfj4&feature=youtu.be",
     "repository_url": null,
-    "comments": "Accepted to the 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025). Copyright transferred to IEEE. Video at https://youtu.be/-Qv1wR4jfj4",
-    "code_status": "not_found",
+    "comments": "Accepted to the 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025). Copyright transferred to IEEE. Video at  this https URL [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "no_repository",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009122+00:00",
+    "code_checked_at": "2026-11-29T16:13:05.464877+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31500,12 +31501,12 @@
     "paper_url": "https://arxiv.org/abs/2505.24068",
     "project_url": null,
     "repository_url": null,
-    "comments": "8 pages, 8 figures",
+    "comments": "8 pages, 8 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009243+00:00",
+    "code_checked_at": "2026-11-29T16:13:06.346509+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31528,12 +31529,12 @@
     "paper_url": "https://arxiv.org/abs/2505.14266",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009313+00:00",
+    "code_checked_at": "2026-11-29T16:13:06.411156+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31558,12 +31559,12 @@
     "paper_url": "https://arxiv.org/abs/2505.23708",
     "project_url": null,
     "repository_url": null,
-    "comments": "SIGGRAPH 2025",
+    "comments": "SIGGRAPH 2025 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009393+00:00",
+    "code_checked_at": "2026-11-29T16:13:06.494645+00:00",
     "authors": [],
     "published": "2025-05",
     "published_date": "2025-05-01",
@@ -31739,15 +31740,15 @@
     "arxiv_id": "2504.21738",
     "title": "LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning",
     "paper_url": "https://arxiv.org/abs/2504.21738",
-    "project_url": "https://LangWBC.github.io",
+    "project_url": "https://langwbc.github.io/",
     "repository_url": "https://github.com/YiyangShao2003/LangWBC",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "coming_soon",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/YiyangShao2003/LangWBC",
-      "README: code for motion tracking teacher policy and CVAE-based student policy  (coming soon"
+      "README: code for motion tracking teacher policy and CVAE-based student policy *(coming soon",
+      "Detected 0 source files"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.009489+00:00",
+    "code_checked_at": "2026-11-29T16:13:06.637021+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -31869,12 +31870,12 @@
     "paper_url": "https://arxiv.org/abs/2504.09833",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.433713+00:00",
+    "code_checked_at": "2026-11-29T16:13:07.872944+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -31900,12 +31901,12 @@
     "paper_url": "https://arxiv.org/abs/2504.08246",
     "project_url": null,
     "repository_url": null,
-    "comments": "This work has been submitted to the IEEE for possible publication",
+    "comments": "This work has been submitted to the IEEE for possible publication [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.433921+00:00",
+    "code_checked_at": "2026-11-29T16:13:07.946156+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -31960,12 +31961,12 @@
     "paper_url": "https://arxiv.org/abs/2504.06585",
     "project_url": null,
     "repository_url": null,
-    "comments": "This work has been submitted to the IEEE for possible publication",
+    "comments": "This work has been submitted to the IEEE for possible publication [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434029+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.035080+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -32081,12 +32082,12 @@
     "paper_url": "https://arxiv.org/abs/2504.11054",
     "project_url": null,
     "repository_url": null,
-    "comments": "Published at ICLR 2025",
+    "comments": "Published at ICLR 2025 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434089+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.098417+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -32173,12 +32174,12 @@
     "paper_url": "https://arxiv.org/abs/2504.16843",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434195+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.168418+00:00",
     "authors": [],
     "published": "2025-04",
     "published_date": "2025-04-01",
@@ -32236,12 +32237,12 @@
     "paper_url": "https://arxiv.org/abs/2503.22249",
     "project_url": null,
     "repository_url": null,
-    "comments": "8 pages, 7 figures",
+    "comments": "8 pages, 7 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434245+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.233396+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32299,12 +32300,12 @@
     "paper_url": "https://arxiv.org/abs/2503.08338",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434346+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.345701+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32479,12 +32480,12 @@
     "paper_url": "https://arxiv.org/abs/2503.12725",
     "project_url": null,
     "repository_url": null,
-    "comments": "8 pages",
+    "comments": "8 pages [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434416+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.423328+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32538,12 +32539,12 @@
     "paper_url": "https://arxiv.org/abs/2503.10554",
     "project_url": null,
     "repository_url": null,
-    "comments": "8 pages",
+    "comments": "8 pages [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434494+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.481818+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32567,12 +32568,12 @@
     "paper_url": "https://arxiv.org/abs/2503.15082",
     "project_url": null,
     "repository_url": null,
-    "comments": "9 pages, 4 figures",
+    "comments": "9 pages, 4 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434586+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.584204+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32626,12 +32627,12 @@
     "paper_url": "https://arxiv.org/abs/2503.08349",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434685+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.703383+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32655,12 +32656,12 @@
     "paper_url": "https://arxiv.org/abs/2503.08299",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434784+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.830982+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32718,12 +32719,12 @@
     "paper_url": "https://arxiv.org/abs/2503.00692",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.434894+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.936970+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32747,12 +32748,12 @@
     "paper_url": "https://arxiv.org/abs/2503.09010",
     "project_url": null,
     "repository_url": null,
-    "comments": "Technical Report",
+    "comments": "Technical Report [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.435082+00:00",
+    "code_checked_at": "2026-11-29T16:13:08.989421+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",

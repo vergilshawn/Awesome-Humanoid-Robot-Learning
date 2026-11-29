@@ -394,7 +394,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2025-04
 
-- [LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning](https://arxiv.org/abs/2504.21738), [website](https://LangWBC.github.io), [code](https://github.com/YiyangShao2003/LangWBC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning](https://arxiv.org/abs/2504.21738), [website](https://langwbc.github.io/), [code](https://github.com/YiyangShao2003/LangWBC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning](https://arxiv.org/abs/2504.14305), [website](https://almi-humanoid.github.io/), [code](https://github.com/TeleHuman/ALMI-Open) — `Locomotion`, `Humanoid`, `Policy Learning`, `Loco-Manipulation and Whole-Body Control`
 - [Physically Consistent Humanoid Loco-Manipulation using Latent Diffusion Models](https://arxiv.org/abs/2504.16843) — `Manipulation`, `Humanoid`, `Diffusion`, `Loco-Manipulation and Whole-Body Control`
 - [Embodied Chain of Action Reasoning with Multi-Modal Foundation Model for Humanoid Loco-manipulation](https://arxiv.org/abs/2504.09532), [website](https://humanoid-coa.github.io/) — `Manipulation`, `Humanoid`, `Foundation Model`, `Multi-Modal`, `Loco-Manipulation and Whole-Body Control`
@@ -720,7 +720,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2025-05
 
-- [Heavy lifting tasks via haptic teleoperation of a wheeled humanoid](https://arxiv.org/abs/2505.19530) — `Teleoperation`, `Humanoid`
+- [Heavy lifting tasks via haptic teleoperation of a wheeled humanoid](https://arxiv.org/abs/2505.19530), [website](http://objects.These) — `Teleoperation`, `Humanoid`
 - 🌟 [TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation](https://arxiv.org/abs/2505.12748), [website](https://gorgeous2002.github.io/TeleOpBench/), [code](https://github.com/cyjdlhy/TeleOpBench) — `Teleoperation`, `Simulator`, `Benchmark`, `Code Available`
 - [Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots](https://arxiv.org/abs/2505.05773) — `Humanoid`, `Teleoperation`
 
@@ -1040,7 +1040,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 - [One Policy but Many Worlds: A Scalable Unified Policy for Versatile Humanoid Locomotion](https://arxiv.org/abs/2505.18780) — `Locomotion`, `Humanoid`
 - [TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion](https://arxiv.org/abs/2505.13549) — `Locomotion`, `Humanoid`
 - 🌟 [Dribble Master: Learning Agile Humanoid Dribbling Through Legged Locomotion](https://arxiv.org/abs/2505.12679), [website](https://zhuoheng0910.github.io/dribble-master/), [code](https://github.com/Zhuoheng0910/DribbleMaster) — `Locomotion`, `Humanoid`, `Code Available`
-- [SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics](https://arxiv.org/abs/2505.11494) — `Safety`, `Humanoid`, `Locomotion`
+- [SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics](https://arxiv.org/abs/2505.11494), [website](https://www.youtube.com/watch?v=-Qv1wR4jfj4&feature=youtu.be) — `Safety`, `Humanoid`, `Locomotion`
 - [Let Humanoids Hike! Integrative Skill Development on Complex Trails](https://arxiv.org/abs/2505.06218), [website](https://lego-h-humanoidrobothiking.github.io/) — `Humanoid`, `Locomotion`
 - 🌟 [VideoMimic: Visual imitation enables contextual humanoid control](https://arxiv.org/abs/2505.03729), [website](https://www.videomimic.net/), [code](https://github.com/hongsukchoi/VideoMimic) — `Humanoid`, `Locomotion`, `Code Available`
 

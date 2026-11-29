@@ -32,7 +32,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.30077)
 - **Project:** [Project page](https://silvery107.github.io/pushmimic/)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 

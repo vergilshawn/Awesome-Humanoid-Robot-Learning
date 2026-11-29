@@ -25,7 +25,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34569)
 - **Project:** [Project page](https://fly-pigth.github.io/wave_rider/)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -255,7 +255,7 @@ Simulation-based reinforcement learning (RL) has significantly advanced humanoid
 ## DiffCoTune: Differentiable Co-Tuning for Cross-domain Robot Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2505.24068)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -276,7 +276,7 @@ The deployment of robot controllers is hindered by modeling discrepancies due to
 ## Sampling-Based System Identification with Active Exploration for Legged Robot Sim2Real Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2505.14266)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -299,7 +299,7 @@ Sim-to-real discrepancies hinder learning-based policies from achieving high-pre
 ## Sim-to-Real of Humanoid Locomotion Policies via Joint Torque Space Perturbation Injection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2504.06585)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-11-29
 
 <details><summary>Code verification details / 核验依据</summary>
 

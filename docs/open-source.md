@@ -5,7 +5,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 ## Unverified / 未核验 (0)
 
 
-## No project/code link found / 未发现项目或代码链接 (508)
+## No project/code link found / 未发现项目或代码链接 (506)
 
 - [A general-purpose safe manipulator planning framework for diverse environments without retraining](https://arxiv.org/abs/2611.33721) — `Manipulation`, `Humanoid`, `Real Robot`
 - [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — `Reinforcement Learning`, `World Model`, `Human Demonstration`, `Humanoid`, `PPO`, `Locomotion`
@@ -458,13 +458,11 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control](https://arxiv.org/abs/2505.19463) — `Whole-Body Control`, `Humanoid`, `Self-Supervised`, `Loco-Manipulation and Whole-Body Control`
 - [Unleashing Humanoid Reaching Potential via Real-world-Ready Skill Space](https://arxiv.org/abs/2505.10918) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [JAEGER: Dual-Level Humanoid Whole-Body Controller](https://arxiv.org/abs/2505.06584) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
-- [Heavy lifting tasks via haptic teleoperation of a wheeled humanoid](https://arxiv.org/abs/2505.19530) — `Teleoperation`, `Humanoid`
 - [Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots](https://arxiv.org/abs/2505.05773) — `Humanoid`, `Teleoperation`
 - [Gait-Conditioned RL with Multi-Phase Curriculum for Humanoid Locomotion](https://arxiv.org/abs/2505.20619) — `Locomotion`, `Humanoid`, `Gait`
 - [Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments](https://arxiv.org/abs/2505.19214) — `Locomotion`, `Collision`
 - [One Policy but Many Worlds: A Scalable Unified Policy for Versatile Humanoid Locomotion](https://arxiv.org/abs/2505.18780) — `Locomotion`, `Humanoid`
 - [TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion](https://arxiv.org/abs/2505.13549) — `Locomotion`, `Humanoid`
-- [SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics](https://arxiv.org/abs/2505.11494) — `Safety`, `Humanoid`, `Locomotion`
 - [DiffCoTune: Differentiable Co-Tuning for Cross-domain Robot Control](https://arxiv.org/abs/2505.24068) — `Sim-to-Real`
 - [Sampling-Based System Identification with Active Exploration for Legged Robot Sim2Real Learning](https://arxiv.org/abs/2505.14266) — `System Identification`, `Sampling-Based`, `Sim-to-Real`
 - [AMOR: Adaptive Character Control through Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2505.23708) — `Reinforcement Learning`, `Physics-Based Character Animation`
@@ -516,7 +514,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Legged Robot State-Estimation Through Combined Forward Kinematic and Preintegrated Contact Factors](https://arxiv.org/abs/1712.05873) — `State Estimation`
 - [The invariant extended Kalman filter as a stable observer](https://arxiv.org/abs/1410.1465) — `State Estimation`
 
-## Project page only / 项目页未发现仓库 (143)
+## Project page only / 项目页未发现仓库 (144)
 
 - [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569), [website](https://fly-pigth.github.io/wave_rider/) — `Sim-to-Real`, `Zero-Shot`, `Humanoid`, `Proprioception`, `Policy Learning`, `PPO`
 - [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828), [website](https://uni963.github.io/pivot-walking/) — `Reinforcement Learning`, `Manipulation`, `Safety`, `Real Robot`, `Humanoid`, `Gait`
@@ -638,6 +636,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [PIMBS: Efficient Body Schema Learning for Musculoskeletal Humanoids](https://arxiv.org/abs/2506.20343), [website](https://haraduka.github.io/pinn-body-schema/) — `Humanoid`, `Hardware Design`
 - [HuB: Learning Extreme Humanoid Balance](https://arxiv.org/abs/2505.07294), [website](https://hub-robot.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control](https://arxiv.org/abs/2505.03738), [website](https://amo-humanoid.github.io/) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics](https://arxiv.org/abs/2505.11494), [website](https://www.youtube.com/watch?v=-Qv1wR4jfj4&feature=youtu.be) — `Safety`, `Humanoid`, `Locomotion`
 - [Emergent Active Perception and Dexterity of Simulated Humanoids from Visual Reinforcement Learning](https://arxiv.org/abs/2505.12278), [website](https://www.zhengyiluo.com/PDC-Site/) — `Reinforcement Learning`, `Humanoid`, `Physics-Based Character Animation`
 - [Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation](https://arxiv.org/abs/2503.24361), [website](https://co-training.github.io/) — `Manipulation`
 - [Natural Humanoid Robot Locomotion with Generative Motion Prior](https://arxiv.org/abs/2503.09015), [website](https://sites.google.com/view/humanoid-gmp) — `Locomotion`, `Humanoid`
@@ -711,7 +710,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Traversing Narrow Paths: A Two-Stage RL Framework for Robust and Safe Humanoid Walking](https://arxiv.org/abs/2508.20661), [website](https://huangtc233.github.io/Traversing-the-Narrow-Path/) — `Humanoid`, `Walking`, `Locomotion`
 - [SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and RL](https://arxiv.org/abs/2508.14120), [website](https://xingxingzuo.github.io/simgen_hoi) — `Humanoid`, `Physics-Based Character Animation`
 - [Let Humanoids Hike! Integrative Skill Development on Complex Trails](https://arxiv.org/abs/2505.06218), [website](https://lego-h-humanoidrobothiking.github.io/) — `Humanoid`, `Locomotion`
-- [LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning](https://arxiv.org/abs/2504.21738), [website](https://LangWBC.github.io), [code](https://github.com/YiyangShao2003/LangWBC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning](https://arxiv.org/abs/2504.21738), [website](https://langwbc.github.io/), [code](https://github.com/YiyangShao2003/LangWBC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Embodied Chain of Action Reasoning with Multi-Modal Foundation Model for Humanoid Loco-manipulation](https://arxiv.org/abs/2504.09532), [website](https://humanoid-coa.github.io/) — `Manipulation`, `Humanoid`, `Foundation Model`, `Multi-Modal`, `Loco-Manipulation and Whole-Body Control`
 - [Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning](https://arxiv.org/abs/2502.17219), [website](https://whole-body-loco.github.io) — `Reinforcement Learning`, `Locomotion`, `Humanoid`
 - [HYPERmotion: Learning Hybrid Behavior Planning for Autonomous Loco-manipulation](https://arxiv.org/abs/2406.14655), [website](https://hy-motion.github.io/) — `Manipulation`, `Loco-Manipulation and Whole-Body Control`
@@ -967,7 +966,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 - 🌟 [AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control](https://arxiv.org/abs/2104.02180), [website](https://xbpeng.github.io/projects/AMP/index.html), [code](https://github.com/xbpeng/DeepMimic) — `Physics-Based Character Animation`, `Code Available`
 - 🌟 [DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills](https://arxiv.org/abs/1804.02717), [website](https://xbpeng.github.io/projects/DeepMimic/index.html), [code](https://github.com/xbpeng/DeepMimic) — `Reinforcement Learning`, `Physics-Based Character Animation`, `Code Available`
 
-## Needs review / 访问失败或证据不足 (53)
+## Needs review / 访问失败或证据不足 (54)
 
 - [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449), [website](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/) — `Manipulation`, `Zero-Shot`, `Humanoid`, `Vision-Language`, `Benchmark`, `Diffusion`
 - [Fast and Accurate Body Estimation in Pixels, World Space and Scenes](https://arxiv.org/abs/2611.25801), [website](https://www.jinkuncao.com/FAB/) — `Humanoid`, `Benchmark`, `State Estimation`
@@ -1007,6 +1006,7 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos](https://arxiv.org/abs/2507.12440), [website](https://rchalyang.github.io/EgoVLA/) — `Vision-Language`, `Manipulation`
 - [LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction](https://arxiv.org/abs/2506.13751), [website](https://ember-lab-berkeley.github.io/LeVERB-Website/) — `Whole-Body Control`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
 - [TWIST: Teleoperated Whole-Body Imitation System](https://arxiv.org/abs/2505.02833), [website](https://yanjieze.com/projects/TWIST/) — `Loco-Manipulation and Whole-Body Control`
+- [Heavy lifting tasks via haptic teleoperation of a wheeled humanoid](https://arxiv.org/abs/2505.19530), [website](http://objects.These) — `Teleoperation`, `Humanoid`
 - [Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs](https://arxiv.org/abs/2504.00614), [website](https://sony.github.io/learning-feet-imu-locomotion/) — `Locomotion`, `Biped`, `Humanoid`
 - [ORCA: Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning](https://arxiv.org/abs/2504.04259), [website](https://www.orcahand.com/) — `Hardware Design`
 - [Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills](https://arxiv.org/abs/2503.12533), [website](https://beingbeyond.github.io/being-0/) — `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
