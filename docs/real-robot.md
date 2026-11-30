@@ -10,7 +10,7 @@ Papers with real humanoid robot deployment and experiments.
 - **Figure:** 21 papers
 - **HRP:** 1 papers
 - **NAO:** 1 papers
-- **Unitree G1:** 98 papers
+- **Unitree G1:** 100 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 25 papers
 - **iCub:** 1 papers
@@ -19,10 +19,69 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## Predicting Body-Part Engagement for Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.37025)
+- **Project:** [Project page](https://impel-humanoid.github.io/)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xinzhe Chen, Liangming Zhao, Xinyi Jiang, Shaozheng Zheng, Xue Ren, Qiongjie Cui et al. (9 authors)
+- **Published:** 2026-11
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Real Robot
+  - Humanoid
+  - Proprioception
+  - Vision-Language
+  - Loco-Manipulation and Whole-Body Control
+  - State Estimation
+
+### Summary
+
+Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate high-dimensional whole-body actions directly from their intermediate representations.
+
+---
+
+## HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.36260)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Guanyu Cai, Zheng Cao, Quanbao Lin, Tengjie Zhu, Guanzhu Ren, Yu Zhang et al. (8 authors)
+- **Published:** 2026-11
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Manipulation
+  - Zero-Shot
+  - Humanoid
+  - Policy Learning
+  - PPO
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Scaling humanoid loco-manipulation requires diverse demonstrations of whole-body interaction. However, reliance on human motion demonstrations or per-trajectory engineering remains a major bottleneck to scaling up data generation.
+
+---
+
 ## A general-purpose safe manipulator planning framework for diverse environments without retraining
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.33721)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -47,7 +106,7 @@ Nowadays, robots need to be retrained whenever their operating environment chang
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.33828)
 - **Project:** [Project page](https://uni963.github.io/pivot-walking/)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +136,7 @@ Through pivot walking, humans can transport objects that are too heavy to lift. 
 ## CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.30449)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -107,7 +166,7 @@ Coordinating locomotion and dexterous manipulation is fundamental to humanoid ro
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.29897)
 - **Project:** [Project page](https://aigeeksgroup.github.io/MotionMamba2.0/)
 - **Repository:** [Code](https://github.com/AIGeeksGroup/MotionMamba2.0)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -134,7 +193,7 @@ Long-horizon, real-time controllable motion generation is essential for interact
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.30077)
 - **Project:** [Project page](https://silvery107.github.io/pushmimic/)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -164,7 +223,7 @@ Humanoid box pushing is challenging when the physical properties of the task, su
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.29277)
 - **Project:** [Project page](https://chenyizhi123.github.io/zeta0-project/)
 - **Repository:** [Code](https://github.com/chenyizhi123/Zeta0)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 

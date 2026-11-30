@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**47 papers** in this category.
+**49 papers** in this category.
 
 ## Months
 
-- [2026-11](/simulation-benchmark/2026-11) (3 papers)
+- [2026-11](/simulation-benchmark/2026-11) (5 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
 - [2026-08](/simulation-benchmark/2026-08) (4 papers)
@@ -28,11 +28,63 @@
 
 ## Recent Papers
 
+## Who and Where Am I? Embodied Cognition-Aware Humanoid Agents
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.37012)
+- **Project:** [Project page](https://embodiedhuman.github.io/)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code (Coming Soon
+
+</details>
+
+- **Authors:** Fan Lu, Wentao Zhu, Kwan-Yee Lin, Wayne Wu, Yizhou Wang, Guang Chen
+- **Published:** 2026-11
+- **Tags:**
+  - Humanoid
+  - Simulation Benchmark
+
+### Summary
+
+The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize either high-level reasoning or repeated low-level motion execution.
+
+---
+
+## Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.35752)
+- **Project:** [Project page](https://perceptive-sonic.github.io/)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code (coming soon
+
+</details>
+
+- **Authors:** Zikun Zhuang, Ming Lei, Jun Wang, Malin Wang, Zhiyun Lin
+- **Published:** 2026-11
+- **Tags:**
+  - Humanoid
+  - Foundation Model
+  - Distillation
+  - Dataset
+  - PPO
+  - Simulation Benchmark
+
+### Summary
+
+Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC.
+
+---
+
 ## PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.30077)
 - **Project:** [Project page](https://silvery107.github.io/pushmimic/)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -530,59 +582,5 @@ This paper presents a reference-guided reinforcement learning framework to gener
 ### Summary
 
 We propose HODAgent, a System-2 embodied agent for humanoid robots in service settings, addressing situated intent, responsive execution, task revision, and outcome verification. Its semi-duplex architecture integrates an Env-Interactor, Planner, Executor, and hierarchical Memory to maintain coherent interaction, planning, and task state during service episodes.
-
----
-
-## First Deployable Dynamic-CoM: A Unified Policy and Method-Agnostic Benchmark for Humanoid Single-Leg Balance
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.00500)
-- **Code checked:** 2026-11-21
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yikai Zhou, Xingyun Wang, Jieming Cui, Bozhou Chen, Yikai Fan, Yixin Zhu et al. (7 authors)
-- **Published:** 2026-08
-- **Tags:**
-  - Simulator
-  - Humanoid
-  - Distillation
-  - Benchmark
-  - PPO
-  - SAC
-  - Simulation Benchmark
-
-### Summary
-
-Unified humanoid policies track agile whole-body motion, yet few can hold a clean single-leg stance. On the single-leg balance benchmark introduced here, eight released state-of-the-art general policies hold a clean stance on none of 90 held-out motions; they stay upright only by hopping or re-planting a foot, recovering from imbalance rather than preventing it.
-
----
-
-## Learning Roller-Skating Motions of Humanoid Robots Based on Adversarial Motion Priors
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2607.10815)
-- **Code checked:** 2026-11-21
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yunkang Cheng, Yutong Wu, Menghan Li, Shihe Zhou, Mingguo Zhao
-- **Published:** 2026-07
-- **Tags:**
-  - Reinforcement Learning
-  - Humanoid
-  - Gait
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-Humanoid roller-skating is difficult because the robot must coordinate whole-body balance, rolling contacts, and velocity-dependent posture regulation. This paper presents an adversarial motion prior based reinforcement learning framework for two humanoid roller-skating gaits: Pump Glide skating and Push Glide skating.
 
 ---

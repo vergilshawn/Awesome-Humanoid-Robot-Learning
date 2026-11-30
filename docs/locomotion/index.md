@@ -1,10 +1,10 @@
 # Locomotion
 
-**270 papers** in this category.
+**272 papers** in this category.
 
 ## Months
 
-- [2026-11](/locomotion/2026-11) (28 papers)
+- [2026-11](/locomotion/2026-11) (30 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
 - [2026-08](/locomotion/2026-08) (12 papers)
@@ -42,11 +42,65 @@
 
 ## Recent Papers
 
+## Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.36684)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Junyi Li
+- **Published:** 2026-11
+- **Tags:**
+  - Locomotion
+  - Navigation
+  - Safety
+  - Humanoid
+  - Point Cloud
+  - Fine-tuning
+  - Collision
+  - Actor-Critic
+
+### Summary
+
+Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety.
+
+---
+
+## COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.35808)
+- **Code checked:** 2026-11-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yibo Xia, Rui Li, RongSheng Qu, Weixin Li, Yunhong Wang
+- **Published:** 2026-11
+- **Tags:**
+  - Human Demonstration
+  - Humanoid
+  - Policy Learning
+  - Locomotion
+
+### Summary
+
+Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying with pre-established robot--object contact.
+
+---
+
 ## Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.33828)
 - **Project:** [Project page](https://uni963.github.io/pivot-walking/)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -76,7 +130,7 @@ Through pivot walking, humans can transport objects that are too heavy to lift. 
 ## DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.32944)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -103,7 +157,7 @@ Whole-body motion tracking enables humanoid robots to reproduce diverse skills f
 ## BARE: Body-Aware Reflexive Evasion for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.32642)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -131,7 +185,7 @@ Dynamic obstacle avoidance is essential for safely deploying humanoid robots in 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.29897)
 - **Project:** [Project page](https://aigeeksgroup.github.io/MotionMamba2.0/)
 - **Repository:** [Code](https://github.com/AIGeeksGroup/MotionMamba2.0)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -158,7 +212,7 @@ Long-horizon, real-time controllable motion generation is essential for interact
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.29749)
 - **Project:** [Project page](https://carlhoi.github.io/)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -186,7 +240,7 @@ Recent advances in physics-based humanoid control enable teams of varying sizes 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.29277)
 - **Project:** [Project page](https://chenyizhi123.github.io/zeta0-project/)
 - **Repository:** [Code](https://github.com/chenyizhi123/Zeta0)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2026-11-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -518,56 +572,5 @@ Reinforcement learning has enabled robust humanoid locomotion, yet training reci
 ### Summary
 
 Whole-body motion tracking lets a humanoid robot follow reference motions, but training a tracking policy for a library of motions has usually taken hours of GPU time. SuperMimic showed that the policy can instead be trained by backpropagating through a world model learned from parallel simulation, and InstantTrack added Muon updates, a residual policy around the reference and an averaged deployed policy.
-
----
-
-## Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.15928)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Max Conway, Yutong Zhang, Allen Devaraj, William Xie, Alessandro Roncone, Nikolaus Correll
-- **Published:** 2026-11
-- **Tags:**
-  - Manipulation
-  - Safety
-  - Humanoid
-  - Walking
-  - GAN
-  - Locomotion
-
-### Summary
-
-Full-size humanoid robots are being considered for hazardous industrial work such as disassembling electric-vehicle batteries. We describe the safety mechanisms of an open-source autonomy stack for the Unitree H1-2 humanoid and what deploying them taught us.
-
----
-
-## From a Single RGB Image to Robot Execution: Metric Scene Alignment and Contact-Guided Retargeting
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.14981)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Zhenxuan Ding, Yu Huang, Xinmiao Wang, Chenghao Sun, Ziyang Dong, Wenhao Cui
-- **Published:** 2026-11
-- **Tags:**
-  - Humanoid
-  - PPO
-  - Locomotion
-
-### Summary
-
-Extending humanoid interaction generation to new environments remains limited by the need for prebuilt 3D scene assets. Reconstructing scenes directly from single RGB images offers a way to overcome this limitation, but introduces a key challenge in maintaining geometric consistency throughout motion generation and transfer.
 
 ---

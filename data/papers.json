@@ -1,5 +1,469 @@
 [
   {
+    "arxiv_id": "2611.37799",
+    "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2611.37799",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "21 pages, 12 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:18.588008+00:00",
+    "authors": [
+      "Haihong Hao",
+      "Hui Zhu",
+      "Tingda Zhuang",
+      "Wenwen Luo",
+      "Chen Liang",
+      "Lei Chen",
+      "Mingfei Han",
+      "Xiaojun Chang",
+      "Zhihui Li"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-27",
+    "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paired-route protocols. Paired runs on the same routes reveal a vision dependence dilemma. Camera feedback helps the humanoid stay on course, yet changing image appearance alone degrades performance due to reliance on scene-specific cues. We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. We further validate the system on a real humanoid across navigation and interaction tasks. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Navigation",
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Locomotion",
+      "Manipulation",
+      "Navigation",
+      "Humanoid",
+      "Vision-Language",
+      "Dataset",
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.36906",
+    "title": "PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces",
+    "paper_url": "https://arxiv.org/abs/2611.36906",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:18.706831+00:00",
+    "authors": [
+      "Amir Hossain Raj",
+      "Dibyendu Das",
+      "Harsh Rangwala",
+      "Xuesu Xiao"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-27",
+    "abstract": "While humanoid robots can walk, carry, and manipulate on their own, many everyday objects, from ladders to dining tables, can be too large for one robot to transport alone and require two to work as a team. In this paper, we develop a learning framework for vision-based cooperative transport, allowing two humanoid robots to carry long and large objects through confined passages. Our approach treats the two robots as a single system built around the load they share: their views are fused in a frame attached to the load, and one policy plans its motion together with both carriers. A unified training pipeline combines simulation, human demonstrations, and real-robot data to supervise one centralized policy, which is then refined with reinforcement learning. Deployed on two humanoid robots, the resulting policy transports diverse objects through corridors with turns, narrowings, and low ceilings, and generalizes to layouts and objects not seen in training.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Manipulation",
+      "Human Demonstration",
+      "Humanoid",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.37025",
+    "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+    "paper_url": "https://arxiv.org/abs/2611.37025",
+    "project_url": "https://impel-humanoid.github.io/",
+    "repository_url": null,
+    "comments": "12 pages, 7 figures, 4 tables. Project page: https://impel-humanoid.github.io/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:18.750483+00:00",
+    "authors": [
+      "Xinzhe Chen",
+      "Liangming Zhao",
+      "Xinyi Jiang",
+      "Shaozheng Zheng",
+      "Xue Ren",
+      "Qiongjie Cui",
+      "Zeyang Liu",
+      "Xingyu Chen",
+      "Xuguang Lan"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-27",
+    "abstract": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate high-dimensional whole-body actions directly from their intermediate representations. However, this paradigm leaves the action head to implicitly infer when and how strongly each body part should engage, which can limit how well VLAs and WAMs learn loco-manipulation. We propose IMPEL to explicitly predict body-part engagement over the action horizon before generating whole-body actions. Body-part engagement describes each part's target-directed participation and the hands' contact state. For training, we recover it from teleoperation demonstrations without annotation or external models by anchoring part targets to later events. An engagement forecaster predicts it from vision-language features and proprioception, and its latent representation conditions the action head as a prior. We validate IMPEL across eight simulated loco-manipulation tasks against GR00T N1.7, $Ψ_0$, $π_{0.5}$ and DreamZero, and eight real-world Unitree G1 tasks spanning loco-manipulation and standing manipulation. IMPEL reaches 74.3% average success in simulation, 5.0 points above the strongest baseline $Ψ_0$, and 69.4% on the real robot, 14.4 points above the best of the evaluated baselines. Our project page is available at https://impel-humanoid.github.io/.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation",
+      "Teleoperation",
+      "State Estimation"
+    ],
+    "tags": [
+      "Teleoperation",
+      "Manipulation",
+      "Real Robot",
+      "Humanoid",
+      "Proprioception",
+      "Vision-Language",
+      "Loco-Manipulation and Whole-Body Control",
+      "State Estimation"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.37012",
+    "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+    "paper_url": "https://arxiv.org/abs/2611.37012",
+    "project_url": "https://embodiedhuman.github.io/",
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "Publication/project page: Code (Coming Soon"
+    ],
+    "code_checked_at": "2026-11-30T20:06:18.924134+00:00",
+    "authors": [
+      "Fan Lu",
+      "Wentao Zhu",
+      "Kwan-Yee Lin",
+      "Wayne Wu",
+      "Yizhou Wang",
+      "Guang Chen"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-27",
+    "abstract": "The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize either high-level reasoning or repeated low-level motion execution. As framed by the concept of embodied cognition, humanoid behavior simulation demands capturing the intricate interplay between internal cognitive states, external environments, and physically grounded motion behavior. In this work, we investigate how to endow humanoid agents with such embodied cognitive intelligence. We propose EmbodiedHuman, a unified embodied cognitive architecture that tightly couples a structured \"Mind\" module with generative motor control to drive purposeful behavior in interactive 3D environments. The framework comprises three novel components: 1) a cognition-inspired Mind structure, which models and modularize high-level reasoning and decision-making through key causal variables (value, belief, desire, and intention); 2) a generative-based action execution module, which translates internal intentions into embodied movements, enabling physically grounded interactions; and 3) an exploration module, which empowers the agent to actively explore the unknown environment and update its mental states via feedback of actions. Our approach demonstrates a flexible way to populate any simulation scenes with humanoid agents, enabling them to continuously adapt, learn, and evolve their behavior and show dynamic and natural human-like interactions in the long horizon. Extensive experiments demonstrate the flexibility and scalability of our method as a solid baseline in simulating individualized, daily-level behaviors in unknown environments. Videos are available at https://embodiedhuman.github.io.",
+    "categories": [
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Humanoid",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2611.36684",
+    "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability",
+    "paper_url": "https://arxiv.org/abs/2611.36684",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "13 figures, 3 tables [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.146840+00:00",
+    "authors": [
+      "Junyi Li"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety. This project develops a learning-based safety filtering framework to reduce collisions while maintaining the velocity-tracking capabilities of a nominal locomotion controller. The proposed safety filter maps visual observations and LiDAR point clouds and nominal velocity commands to safe ones. The filter is based on Hamilton-Jacobi reachability and is trained using actor-critic algorithms. The actor estimates the safest policy and the critic estimates the safety of that policy at different states. We evaluate vision-based, LiDAR-based, and multimodal safety filters, and the results demonstrate that they improve navigation safety. The LiDAR-Vision safety filters achieve the highest navigation success rate, the lowest collision rate, and the largest minimum obstacle distance, highlighting the benefits of combining complementary sensing modalities for safe navigation. We further deploy the framework on a Unitree G1 humanoid after fine-tuning the filters using trajectories collected from physical demonstrations. These findings show the potential of learning-based safety filtering and multimodal sensing for safer humanoid locomotion.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "Navigation",
+      "Safety",
+      "Humanoid",
+      "Point Cloud",
+      "Fine-tuning",
+      "Collision",
+      "Actor-Critic"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.36413",
+    "title": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception",
+    "paper_url": "https://arxiv.org/abs/2611.36413",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.199118+00:00",
+    "authors": [
+      "Yiming Ren",
+      "Yichuan Yu",
+      "Aoru Xue",
+      "Yujing Sun",
+      "Zhenxuan Wu",
+      "Gang Wang",
+      "Wenhan Liu",
+      "Feixiang Lu",
+      "Zhouye Chen",
+      "Yuexin Ma"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts. We present POINT, a unified perception-to-action framework that enables reactive humanoid tennis using a single external LiDAR and onboard proprioception. To recover continuous 3D world states from sparse, asynchronous observations, POINT combines multimodal humanoid localization with physics-guided ball tracking, integrating proprioceptive motion, contact constraints, and bounce-aware trajectory refinement. To address uncertain interception decisions, we further introduce an Outcome-Aware Interception Planner that learns contact-time preferences and employs a rollout-supervised Contact-Event World Model to predict racket-ball interactions and return outcomes. This enables execution-aware plan selection from online observations without privileged future information. Under simulated perception, POINT achieves a 79.0% task-return rate, compared with 53.9% for our LATENT reproduction. On a regulation-size outdoor tennis court, POINT achieves a 70% racket-contact rate and a 20% successful-return rate across 20 trials with unmodified balls traveling at approximately 13.1 m/s, despite restricted robot locomotion.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "State Estimation"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Locomotion",
+      "World Model",
+      "Humanoid",
+      "Proprioception",
+      "Loco-Manipulation and Whole-Body Control",
+      "State Estimation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.36260",
+    "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA",
+    "paper_url": "https://arxiv.org/abs/2611.36260",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.247534+00:00",
+    "authors": [
+      "Guanyu Cai",
+      "Zheng Cao",
+      "Quanbao Lin",
+      "Tengjie Zhu",
+      "Guanzhu Ren",
+      "Yu Zhang",
+      "Tianchen Deng",
+      "Yao Mu"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Scaling humanoid loco-manipulation requires diverse demonstrations of whole-body interaction. However, reliance on human motion demonstrations or per-trajectory engineering remains a major bottleneck to scaling up data generation. We introduce HuScale, a pipeline for scalable task-level data generation and humanoid loco-manipulation with KeypointVLA. For data generation, reusable atomic skills are calibrated through object-centric keypoint poses specified at keyframes by human operators or GPT6 Astra. HuScale then composes these skills into whole-body reference sequences. A shared whole-body tracker is trained to execute these references across randomized scenes, both in simulation and in the real world, enabling scalable task-level data generation without task-specific human motion demonstrations. Successful rollouts yield synchronized visual observations and whole-body actions paired with task instructions. For policy learning and execution, KeypointVLA uses a keypoint-based action head to learn spatial targets from the generated demonstrations. Conditioned on previous action chunks, it learns through blended-target supervision to support error correction and continuity across chunks. Experiments show that HuScale generates up to 683 trajectories (8.62 hours of demonstration data) per hour on a single NVIDIA RTX 4090. A data study across three VLA backbones and six tasks verifies the utility of the generated demonstrations for policy training. We also demonstrate that KeypointVLA, combined with visual augmentation, enables zero-shot transfer to a physical Unitree G1 without real-world demonstrations.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Manipulation",
+      "Zero-Shot",
+      "Humanoid",
+      "Policy Learning",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.35954",
+    "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+    "paper_url": "https://arxiv.org/abs/2611.35954",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.297680+00:00",
+    "authors": [
+      "Zhenyu Wei",
+      "Haoyang Luo",
+      "Chixuan Zhang",
+      "Guo Chen",
+      "Suting Ni",
+      "Siyuan Huang",
+      "Baoxiong Jia",
+      "Jingya Wang"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across diverse spatial layouts and long-horizon activities. To improve physical consistency, we introduce a tactile-guided refinement pipeline that leverages measured pressure to correct hand-object interactions while preserving global motion fidelity. We further establish an Egocentric HOI Recovery method for tactile-guided reconstruction from first-person observations, along with an egocentric tactile prediction model that supplies contact evidence at recovery time. Together, our work provides a scalable and physically grounded foundation for learning humanoid whole-body dexterous interaction, pointing toward low-cost egocentric data collection for embodied intelligence.",
+    "categories": [
+      "Manipulation",
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Tactile Sensing",
+      "Benchmark",
+      "Dataset",
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Manipulation"
+  },
+  {
+    "arxiv_id": "2611.35808",
+    "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+    "paper_url": "https://arxiv.org/abs/2611.35808",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.345034+00:00",
+    "authors": [
+      "Yibo Xia",
+      "Rui Li",
+      "RongSheng Qu",
+      "Weixin Li",
+      "Yunhong Wang"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying with pre-established robot--object contact. To enable lifting--carrying--placing behavior from an initially unheld object without hand-crafted subtasks, we propose COACT, a contact-guided motion tracking framework that learns a single policy from human--object--human demonstrations, with demonstrated contact as explicit guidance for both retargeting and policy learning. We first introduce COACT-Retarget, a contact-guided dynamic retargeting method that converts imperfect human demonstrations into dynamically feasible references with stable hand--object contact and minimal penetration. Building on these high-quality trajectories, we further propose COACT-Policy, a closed-loop collaborative policy learning procedure that couples COACT-Partner, a physical co-actuating partner, with a single humanoid policy through shared object dynamics. Contact labels guide partner assistance and humanoid contact behavior, enabling the policy to learn contact transitions, whole-body coordination, load sharing, and adaptation across multiple objects and motions. In simulation, the policy completes the full lifting--carrying--placing sequence on 83.86% of the training references and achieves 46.78% under large initial object-pose perturbations, outperforming policies trained on other retargeting references in both settings. On real hardware, the same policy achieves 76.67% success over 120 trials across 7 objects and 12 lifting--carrying--placing sequences.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Human Demonstration",
+      "Humanoid",
+      "Policy Learning",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.35752",
+    "title": "Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model",
+    "paper_url": "https://arxiv.org/abs/2611.35752",
+    "project_url": "https://perceptive-sonic.github.io/",
+    "repository_url": null,
+    "comments": "8 pages, 7 figures, 7 tables. Project page: https://perceptive-sonic.github.io/",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "Publication/project page: Code (coming soon"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.393662+00:00",
+    "authors": [
+      "Zikun Zhuang",
+      "Ming Lei",
+      "Jun Wang",
+      "Malin Wang",
+      "Zhiyun Lin"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-26",
+    "abstract": "Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC. This avoids both constructing paired raw/terrain-adapted motion datasets and training an additional tracking prior. A privileged residual teacher retrieves spatial terrain features through separate foot queries and gated cross-attention. Reference-contact annotations supervise stance support and penalize mistimed, insufficient, or repeated contacts, while a swept-clearance reward encourages foot clearance over terrain along upcoming reference-foot paths. Online distillation transfers residual-action means and spatial tokens to a depth-based student. In simulation evaluations spanning diverse motions and terrains, our framework improves success from 58.1% for SONIC to 91.6%, and from 43.2% to 85.8% on out-of-distribution terrains. The student improves terrain traversal and contact quality while preserving flat-ground motion-tracking quality. On a Unitree G1, the student completes 117 of 120 trials with planned or VR-driven references, achieving 97.5% success. Project page: https://perceptive-sonic.github.io/.",
+    "categories": [
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Humanoid",
+      "Foundation Model",
+      "Distillation",
+      "Dataset",
+      "PPO",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2611.35328",
+    "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+    "paper_url": "https://arxiv.org/abs/2611.35328",
+    "project_url": "https://virgo-humanoid.github.io/",
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-11-30T20:06:19.561952+00:00",
+    "authors": [
+      "Jinxian Zhou",
+      "Lin Wu",
+      "Xiangyu Huang",
+      "Yifan Sun",
+      "Siyuan Li",
+      "Peiqi Yu",
+      "Ziyu Xu",
+      "Changliu Liu"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-25",
+    "abstract": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich robot data remains costly to collect. We introduce VIRGO, a visual sim-to-real framework that learns diverse interactions from human demonstrations without teleoperated robot training data. Our approach trains state-based Reinforcement Learning (RL) experts on retargeted motion-capture (MoCap) trajectories and distills them into one reference-conditioned visuomotor diffusion policy through mixed Behavior Cloning (BC) and online DAgger. The resulting policy follows MoCap or video-derived references, using egocentric visual feedback to maintain the intended interaction in a closed loop. Experiments span moving-object interaction, climbing, and sitting, with a mean trajectory completion ratio of 0.828 on held-out object-interaction references, outperforming the evaluated deployable baselines. The same frozen policy transfers zero-shot to a Unitree G1 across human references and scene variations, without task-specific fine-tuning. Project website: https://virgo-humanoid.github.io/.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Diffusion Policy",
+      "Sim-to-Real",
+      "Zero-Shot",
+      "Human Demonstration",
+      "Humanoid",
+      "Fine-tuning",
+      "Behavior Cloning",
+      "DAgger",
+      "Diffusion",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
     "arxiv_id": "2611.34884",
     "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
     "paper_url": "https://arxiv.org/abs/2611.34884",
@@ -11,7 +475,7 @@
       "README: Code will be released",
       "Detected 0 source files"
     ],
-    "code_checked_at": "2026-11-29T16:12:56.091596+00:00",
+    "code_checked_at": "2026-11-30T20:06:19.757083+00:00",
     "authors": [
       "Yujia Zeng",
       "Yuxin Chen",
@@ -51,7 +515,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:57.348342+00:00",
+    "code_checked_at": "2026-11-30T20:06:20.848191+00:00",
     "authors": [
       "Yinglei Zhu",
       "Qin Li",
@@ -100,7 +564,7 @@
     "code_evidence": [
       "Publication/project page: Code (Coming Soon"
     ],
-    "code_checked_at": "2026-11-29T16:12:57.615160+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.074671+00:00",
     "authors": [
       "Shuai Yuan",
       "Yuwei Gui",
@@ -142,7 +606,7 @@
       "Project page inspection failed: HTTPError",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-29T16:12:57.771131+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.254591+00:00",
     "authors": [
       "Xuewu Lin",
       "Jiahao Wang",
@@ -191,7 +655,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:57.871121+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.391803+00:00",
     "authors": [
       "Mingkang Long",
       "Rong Su",
@@ -226,7 +690,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:57.931920+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.441264+00:00",
     "authors": [
       "Rikuto Hidaka",
       "Tsung-Yuan Chen",
@@ -267,7 +731,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.139692+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.611672+00:00",
     "authors": [
       "Chaoyue Xing",
       "Linyi Huang",
@@ -310,7 +774,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.195375+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.659067+00:00",
     "authors": [
       "Sichen Wu",
       "Qian Sun",
@@ -352,7 +816,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.296288+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.702141+00:00",
     "authors": [
       "Zihao Li",
       "Tong Chen",
@@ -392,7 +856,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.411950+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.749855+00:00",
     "authors": [
       "Yiming Zeng",
       "Jiangyuxuan Dai",
@@ -443,7 +907,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.527436+00:00",
+    "code_checked_at": "2026-11-30T20:06:21.803004+00:00",
     "authors": [
       "Furui Xu",
       "Weishuai Zeng",
@@ -490,7 +954,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.602238+00:00",
+    "code_checked_at": "2026-11-30T20:06:22.051856+00:00",
     "authors": [
       "Lijun Han",
       "Muyuan Ma",
@@ -535,7 +999,7 @@
       "Detected 240 source files; examples: benchmarks/bones.py, benchmarks/evaluate.py, benchmarks/hiphi.py, benchmarks/humanml3d.py, benchmarks/metrics.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-29T16:12:58.695146+00:00",
+    "code_checked_at": "2026-11-30T20:06:22.099747+00:00",
     "authors": [
       "Yue Huang",
       "Tianshan Zhang",
@@ -574,7 +1038,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:12:59.930601+00:00",
+    "code_checked_at": "2026-11-30T20:06:23.329261+00:00",
     "authors": [
       "Yulun Zhuang",
       "Hanyu Zhang",
@@ -612,7 +1076,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:13:00.075226+00:00",
+    "code_checked_at": "2026-11-30T20:06:23.575519+00:00",
     "authors": [
       "Zelin Shen",
       "Gabriel Ramos Salinas",
@@ -651,7 +1115,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-29T16:13:00.629015+00:00",
+    "code_checked_at": "2026-11-30T20:06:23.914613+00:00",
     "authors": [
       "Wenjie Lin",
       "Jin Wei-Kocsis"
@@ -687,7 +1151,7 @@
       "Detected 462 source files; examples: real/deploy/brainco_hand_bridge.py, real/deploy/place_doll_sonic_client.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/composed_camera.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/drivers/dummy.py, real/g1/GR00T-WholeBodyControl/gear_sonic/camera/drivers/oak.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-29T16:13:00.777895+00:00",
+    "code_checked_at": "2026-11-30T20:06:24.088550+00:00",
     "authors": [
       "Yizhi Chen",
       "Zhanxiang Cao",
@@ -21078,13 +21542,13 @@
     "paper_url": "https://arxiv.org/abs/2605.28549",
     "project_url": "https://anonymous.4open.science/w/SPRINT-138A/",
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "unknown",
     "code_evidence": [
       "Project page inspection failed: HTTPError",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.608200+00:00",
+    "code_checked_at": "2026-11-30T20:06:30.984910+00:00",
     "authors": [
       "Yantong Wei",
       "Kaihong Huang",
@@ -21119,14 +21583,14 @@
     "arxiv_id": "2605.26006",
     "title": "MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control",
     "paper_url": "https://arxiv.org/abs/2605.26006",
-    "project_url": "https://binlee26.github.io/MIND_page",
+    "project_url": "https://binlee26.github.io/MIND_page/",
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "coming_soon",
     "code_evidence": [
       "Publication/project page: Code (Coming soon"
     ],
-    "code_checked_at": "2026-11-13T01:43:23.323637+00:00",
+    "code_checked_at": "2026-11-30T20:06:31.260858+00:00",
     "authors": [
       "Bin Li",
       "Ruichi Zhang",
@@ -21246,11 +21710,10 @@
     "comments": "Project Page: https://any2any.top/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/Ming827/any2any_sonic2Oli",
-      "Implementation examples: eval_agent_trl.py, eval_exp.py, train_agent_trl.py, version.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 116 source files; examples: camera/composed_camera.py, camera/drivers/dummy.py, camera/drivers/oak.py, camera/drivers/realsense.py, camera/drivers/usb_camera.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:43:23.946127+00:00",
+    "code_checked_at": "2026-11-30T20:06:31.637195+00:00",
     "authors": [
       "Ming Yang",
       "Tao Yu",
@@ -32777,12 +33240,12 @@
     "paper_url": "https://arxiv.org/abs/2503.22459",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.435998+00:00",
+    "code_checked_at": "2026-11-30T20:06:26.643960+00:00",
     "authors": [],
     "published": "2025-03",
     "published_date": "2025-03-01",
@@ -32927,12 +33390,12 @@
     "paper_url": "https://arxiv.org/abs/2502.20061",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.436089+00:00",
+    "code_checked_at": "2026-11-30T20:06:26.776803+00:00",
     "authors": [],
     "published": "2025-02",
     "published_date": "2025-02-01",
@@ -33144,12 +33607,12 @@
     "paper_url": "https://arxiv.org/abs/2502.02858",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.436517+00:00",
+    "code_checked_at": "2026-11-30T20:06:26.828082+00:00",
     "authors": [],
     "published": "2025-02",
     "published_date": "2025-02-01",
@@ -33203,12 +33666,12 @@
     "paper_url": "https://arxiv.org/abs/2502.16230",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437387+00:00",
+    "code_checked_at": "2026-11-30T20:06:26.938932+00:00",
     "authors": [],
     "published": "2025-02",
     "published_date": "2025-02-01",
@@ -33322,12 +33785,12 @@
     "paper_url": "https://arxiv.org/abs/2502.12808",
     "project_url": null,
     "repository_url": null,
-    "comments": "Accepted at IROS2020",
+    "comments": "Accepted at IROS2020 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437549+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.055156+00:00",
     "authors": [],
     "published": "2025-02",
     "published_date": "2025-02-01",
@@ -33414,12 +33877,12 @@
     "paper_url": "https://arxiv.org/abs/2501.04595",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437594+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.166678+00:00",
     "authors": [],
     "published": "2025-01",
     "published_date": "2025-01-01",
@@ -33442,12 +33905,12 @@
     "paper_url": "https://arxiv.org/abs/2501.05204",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437665+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.279502+00:00",
     "authors": [],
     "published": "2025-01",
     "published_date": "2025-01-01",
@@ -33471,12 +33934,12 @@
     "paper_url": "https://arxiv.org/abs/2412.15166",
     "project_url": null,
     "repository_url": null,
-    "comments": "9 pages, 8 figures. Accepted by IEEE Robotics and Automation Magazine",
+    "comments": "9 pages, 8 figures. Accepted by IEEE Robotics and Automation Magazine [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437728+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.330561+00:00",
     "authors": [],
     "published": "2024-12",
     "published_date": "2024-12-01",
@@ -33648,12 +34111,12 @@
     "paper_url": "https://arxiv.org/abs/2412.00396",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437818+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.443231+00:00",
     "authors": [],
     "published": "2024-12",
     "published_date": "2024-12-01",
@@ -33770,12 +34233,12 @@
     "paper_url": "https://arxiv.org/abs/2411.01349",
     "project_url": null,
     "repository_url": null,
-    "comments": "Conference on Robot Learning, Workshop on Whole-Body Control and Bimanual Manipulation",
+    "comments": "Conference on Robot Learning, Workshop on Whole-Body Control and Bimanual Manipulation [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.437895+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.500085+00:00",
     "authors": [],
     "published": "2024-11",
     "published_date": "2024-11-01",
@@ -33860,12 +34323,12 @@
     "paper_url": "https://arxiv.org/abs/2411.00704",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.438599+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.613323+00:00",
     "authors": [],
     "published": "2024-11",
     "published_date": "2024-11-01",
@@ -33889,12 +34352,12 @@
     "paper_url": "https://arxiv.org/abs/2411.14386",
     "project_url": null,
     "repository_url": null,
-    "comments": "submitted to ICRA2025",
+    "comments": "submitted to ICRA2025 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.438670+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.657485+00:00",
     "authors": [],
     "published": "2024-11",
     "published_date": "2024-11-01",
@@ -33949,12 +34412,12 @@
     "paper_url": "https://arxiv.org/abs/2410.23234",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.438763+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.703921+00:00",
     "authors": [],
     "published": "2024-10",
     "published_date": "2024-10-01",
@@ -34039,12 +34502,12 @@
     "paper_url": "https://arxiv.org/abs/2410.05681",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.439719+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.819218+00:00",
     "authors": [],
     "published": "2024-10",
     "published_date": "2024-10-01",
@@ -34398,12 +34861,12 @@
     "paper_url": "https://arxiv.org/abs/2409.15610",
     "project_url": null,
     "repository_url": null,
-    "comments": "9 pages, 9 figures, submitted to ICRA2025",
+    "comments": "9 pages, 9 figures, submitted to ICRA2025 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.439799+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.866190+00:00",
     "authors": [],
     "published": "2024-09",
     "published_date": "2024-09-01",
@@ -34491,12 +34954,12 @@
     "paper_url": "https://arxiv.org/abs/2409.04639",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.439884+00:00",
+    "code_checked_at": "2026-11-30T20:06:27.918803+00:00",
     "authors": [],
     "published": "2024-09",
     "published_date": "2024-09-01",
@@ -34552,12 +35015,12 @@
     "paper_url": "https://arxiv.org/abs/2408.14472",
     "project_url": null,
     "repository_url": null,
-    "comments": "Robotics: Science and Systems (RSS), 2024. (Best Paper Award Finalist)",
+    "comments": "Robotics: Science and Systems (RSS), 2024. (Best Paper Award Finalist) [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.439946+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.037035+00:00",
     "authors": [],
     "published": "2024-08",
     "published_date": "2024-08-01",
@@ -35043,12 +35506,12 @@
     "paper_url": "https://arxiv.org/abs/2404.17070",
     "project_url": null,
     "repository_url": null,
-    "comments": "Published in Artificial Intelligence Review",
+    "comments": "Published in Artificial Intelligence Review [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440007+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.148591+00:00",
     "authors": [],
     "published": "2024-04",
     "published_date": "2024-04-01",
@@ -35323,12 +35786,12 @@
     "paper_url": "https://arxiv.org/abs/2401.16889",
     "project_url": null,
     "repository_url": null,
-    "comments": "Accepted in International Journal of Robotics Research (IJRR) 2024. This is the author's version and will no longer be updated as the copyright may get transferred at anytime",
+    "comments": "Accepted in International Journal of Robotics Research (IJRR) 2024. This is the author's version and will no longer be updated as the copyright may get transferred at anytime [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440079+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.197697+00:00",
     "authors": [],
     "published": "2024-01",
     "published_date": "2024-01-01",
@@ -35353,12 +35816,12 @@
     "paper_url": "https://arxiv.org/abs/2310.03191",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440181+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.253883+00:00",
     "authors": [],
     "published": "2023-10",
     "published_date": "2023-10-01",
@@ -35477,12 +35940,12 @@
     "paper_url": "https://arxiv.org/abs/2309.12784",
     "project_url": null,
     "repository_url": null,
-    "comments": "This paper has been accepted for publication at the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Abu Dhabi, 2024",
+    "comments": "This paper has been accepted for publication at the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Abu Dhabi, 2024 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440246+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.295824+00:00",
     "authors": [],
     "published": "2023-09",
     "published_date": "2023-09-01",
@@ -35535,12 +35998,12 @@
     "paper_url": "https://arxiv.org/abs/2307.10142",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440324+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.373320+00:00",
     "authors": [],
     "published": "2023-07",
     "published_date": "2023-07-01",
@@ -35596,12 +36059,12 @@
     "paper_url": "https://arxiv.org/abs/2306.09532",
     "project_url": null,
     "repository_url": null,
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440389+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.486810+00:00",
     "authors": [],
     "published": "2023-06",
     "published_date": "2023-06-01",
@@ -35744,14 +36207,14 @@
     "arxiv_id": "2302.09450",
     "title": "Robust and Versatile Bipedal Jumping Control through Reinforcement Learning",
     "paper_url": "https://arxiv.org/abs/2302.09450",
-    "project_url": null,
+    "project_url": "https://www.youtube.com/watch?v=aAPSZ2QFB-E&feature=youtu.be",
     "repository_url": null,
-    "comments": "Accepted in Robotics: Science and Systems 2023 (RSS 2023). The accompanying video is at https://youtu.be/aAPSZ2QFB-E",
-    "code_status": "not_found",
+    "comments": "Accepted in Robotics: Science and Systems 2023 (RSS 2023). The accompanying video is at  this https URL [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "no_repository",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440444+00:00",
+    "code_checked_at": "2026-11-30T20:06:28.536722+00:00",
     "authors": [],
     "published": "2023-02",
     "published_date": "2023-02-01",
@@ -35808,11 +36271,10 @@
     "comments": "Minor fixes and formatting",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/google-deepmind/mujoco_mpc",
-      "Implementation examples: mjpc/agent.cc",
-      "Completeness and reproducibility have not been verified"
+      "Detected 212 source files; examples: mjpc/agent.cc, mjpc/agent.h, mjpc/app.cc, mjpc/app.h, mjpc/array_safety.h",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:43:22.440554+00:00",
+    "code_checked_at": "2026-11-30T20:06:29.458729+00:00",
     "authors": [],
     "published": "2022-12",
     "published_date": "2022-12-01",
@@ -35895,12 +36357,12 @@
     "paper_url": "https://arxiv.org/abs/2207.06780",
     "project_url": null,
     "repository_url": null,
-    "comments": "submitted, under review paper",
+    "comments": "submitted, under review paper [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:24.433966+00:00",
+    "code_checked_at": "2026-11-30T20:06:32.936608+00:00",
     "authors": [],
     "published": "2022-07",
     "published_date": "2022-07-01",
@@ -35983,12 +36445,12 @@
     "paper_url": "https://arxiv.org/abs/2104.09025",
     "project_url": null,
     "repository_url": null,
-    "comments": "8 pages, submitted to International conference on humanoid robots",
+    "comments": "8 pages, submitted to International conference on humanoid robots [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T01:43:24.434165+00:00",
+    "code_checked_at": "2026-11-30T20:06:33.054047+00:00",
     "authors": [],
     "published": "2021-04",
     "published_date": "2021-04-01",
