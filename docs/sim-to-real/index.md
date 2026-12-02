@@ -348,7 +348,7 @@ Achieving athletic loco-manipulation on robots requires moving beyond traditiona
 ## Learning Agile and Dynamic Motor Skills for Legged Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/1901.08652)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-02
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -283,7 +283,7 @@ Humanoid local navigation in cluttered environments must jointly resolve obstacl
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.21935)
 - **Project:** [Project page](https://ziya-jiang.github.io/MIF-homepage/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-02
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -338,13 +338,12 @@ We present a method for training reference-guided, perceptive reinforcement lear
 ## Learning Humanoid Navigation from Human Data
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2604.00416)
-- **Project:** [Project page](https://egonav.weizhuowang.com)
-- **Code checked:** 2026-11-13
+- **Project:** [Project page](https://egonav.weizhuowang.com/)
+- **Code checked:** 2026-12-02
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Project page inspection failed: SSLError
-- Link discovery incomplete; absence of code cannot be confirmed
+- No repository link found in inspected publication/project content
 
 </details>
 
