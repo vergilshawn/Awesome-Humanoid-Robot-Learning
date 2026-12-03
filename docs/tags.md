@@ -4,229 +4,237 @@ Browse papers by research topic and methodology.
 
 ---
 
-## Humanoid (861)
+## Humanoid (904)
 
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control](https://arxiv.org/abs/2612.03794) — 2026-12
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+
+## Locomotion (423)
+
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control](https://arxiv.org/abs/2612.03794) — 2026-12
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) — 2026-12
+- 🌟 [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087) — 2026-12
+
+## Loco-Manipulation and Whole-Body Control (405)
+
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- [Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation](https://arxiv.org/abs/2612.03218) — 2026-12
+- 🌟 [PoolBot: A Humanoid Robot for Playing Complete Racks of Pool](https://arxiv.org/abs/2612.01696) — 2026-12
+- [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+
+## Manipulation (314)
+
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation](https://arxiv.org/abs/2612.03218) — 2026-12
+- [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+
+## PPO (177)
+
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) — 2026-12
+- [SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion](https://arxiv.org/abs/2612.01397) — 2026-12
+
+## Reinforcement Learning (156)
+
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- 🌟 [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087) — 2026-12
+- [TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields](https://arxiv.org/abs/2612.01924) — 2026-12
+- 🌟 [PoolBot: A Humanoid Robot for Playing Complete Racks of Pool](https://arxiv.org/abs/2612.01696) — 2026-12
+
+## Whole-Body Control (144)
+
+- 🌟 [PoolBot: A Humanoid Robot for Playing Complete Racks of Pool](https://arxiv.org/abs/2612.01696) — 2026-12
+- [Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads](https://arxiv.org/abs/2612.00188) — 2026-11
+- [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) — 2026-11
+- [QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.40244) — 2026-11
+- [Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2611.39356) — 2026-11
+
+## Simulation Benchmark (118)
+
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- 🌟 [PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution](https://arxiv.org/abs/2612.01475) — 2026-12
+- [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) — 2026-11
+- 🌟 [$\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients](https://arxiv.org/abs/2611.39503) — 2026-11
 - [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906) — 2026-11
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [Who and Where Am I? Embodied Cognition-Aware Humanoid Agents](https://arxiv.org/abs/2611.37012) — 2026-11
-- [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
 
-## Locomotion (395)
+## Teleoperation (109)
 
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) — 2026-12
+- [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248) — 2026-11
+
+## State Estimation (84)
+
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) — 2026-12
+- [SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion](https://arxiv.org/abs/2612.01397) — 2026-12
+- [Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot](https://arxiv.org/abs/2612.00551) — 2026-11
+- [Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids](https://arxiv.org/abs/2611.38538) — 2026-11
+
+## Dataset (84)
+
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248) — 2026-11
+- [Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2611.39356) — 2026-11
 - [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
-- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking](https://arxiv.org/abs/2611.35808) — 2026-11
-- [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
 
-## Loco-Manipulation and Whole-Body Control (390)
+## Physics-Based Character Animation (78)
 
-- [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906) — 2026-11
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260) — 2026-11
-
-## Manipulation (300)
-
-- [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906) — 2026-11
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260) — 2026-11
-- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
-
-## PPO (162)
-
-- [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260) — 2026-11
-- [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
-- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519) — 2026-11
-- [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — 2026-11
-
-## Reinforcement Learning (146)
-
-- [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906) — 2026-11
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
-- [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — 2026-11
-- [BARE: Body-Aware Reflexive Evasion for Humanoid Robots](https://arxiv.org/abs/2611.32642) — 2026-11
-
-## Whole-Body Control (138)
-
-- [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
-- [Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863) — 2026-11
-- 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
-
-## Simulation Benchmark (114)
-
-- [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [Who and Where Am I? Embodied Cognition-Aware Humanoid Agents](https://arxiv.org/abs/2611.37012) — 2026-11
-- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
-- [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
-- [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) — 2026-11
-
-## Teleoperation (103)
-
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances](https://arxiv.org/abs/2611.32260) — 2026-11
-- [Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education](https://arxiv.org/abs/2611.29868) — 2026-11
-- [Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter](https://arxiv.org/abs/2611.27845) — 2026-11
-- 🌟 [ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control](https://arxiv.org/abs/2611.25778) — 2026-11
-
-## Dataset (80)
-
-- [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
-- [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
-- [CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors](https://arxiv.org/abs/2611.30449) — 2026-11
-- [PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation](https://arxiv.org/abs/2611.30077) — 2026-11
-
-## State Estimation (79)
-
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) — 2026-11
-- [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) — 2026-11
-
-## Physics-Based Character Animation (76)
-
+- [Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation](https://arxiv.org/abs/2611.41517) — 2026-11
+- [Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids](https://arxiv.org/abs/2611.39480) — 2026-11
 - [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519) — 2026-11
 - [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](https://arxiv.org/abs/2611.26218) — 2026-11
 - [SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models](https://arxiv.org/abs/2611.24074) — 2026-11
-- [Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196) — 2026-11
-- [PolyMorphWBC: Whole-Body Control from End-Effector Trajectories for Quadrupedal Mobile Manipulation across Arm Morphologies with Extended Reach](https://arxiv.org/abs/2611.15117) — 2026-11
 
-## Vision-Language (73)
+## Vision-Language (77)
 
+- 🌟 [Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors](https://arxiv.org/abs/2611.41803) — 2026-11
+- [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) — 2026-11
+- [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) — 2026-11
+- [QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.40244) — 2026-11
 - [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
-- [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
-- [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) — 2026-11
-- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
-- [EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances](https://arxiv.org/abs/2611.32260) — 2026-11
 
-## Zero-Shot (65)
+## Benchmark (73)
 
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- [TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields](https://arxiv.org/abs/2612.01924) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- 🌟 [PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution](https://arxiv.org/abs/2612.01475) — 2026-12
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+
+## Walking (70)
+
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) — 2026-12
+- [Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain](https://arxiv.org/abs/2612.02168) — 2026-12
+- 🌟 [PoolBot: A Humanoid Robot for Playing Complete Racks of Pool](https://arxiv.org/abs/2612.01696) — 2026-12
+- [SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion](https://arxiv.org/abs/2612.01397) — 2026-12
+
+## Zero-Shot (68)
+
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion](https://arxiv.org/abs/2612.01397) — 2026-12
+- [HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours](https://arxiv.org/abs/2611.39976) — 2026-11
 - [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260) — 2026-11
 - [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519) — 2026-11
-- [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) — 2026-11
 
-## Benchmark (65)
+## Sim-to-Real (67)
 
-- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
-- [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) — 2026-11
-- [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749) — 2026-11
-- [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) — 2026-11
-- [BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight](https://arxiv.org/abs/2611.27047) — 2026-11
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) — 2026-12
+- [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) — 2026-12
 
-## Sim-to-Real (61)
+## Navigation (58)
 
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
-- [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.25251) — 2026-11
-- [Leaning Over to Reach Far-Away Objects](https://arxiv.org/abs/2611.19100) — 2026-11
-
-## Walking (61)
-
-- [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
-- [Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning](https://arxiv.org/abs/2611.26054) — 2026-11
-- [ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors](https://arxiv.org/abs/2611.23916) — 2026-11
-- [Low-speed Limit Cycle Walking of Planar X-shaped Bipedal Robot with Special Properties](https://arxiv.org/abs/2611.22122) — 2026-11
-- [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) — 2026-11
-
-## Navigation (56)
-
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation](https://arxiv.org/abs/2611.39991) — 2026-11
 - [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) — 2026-11
 - [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
 - [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.26596) — 2026-11
-- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) — 2026-11
-- 🌟 [FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.17142) — 2026-11
 
-## Diffusion (53)
+## Diffusion (54)
 
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
 - [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
 - [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) — 2026-11
 - 🌟 [Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](https://arxiv.org/abs/2611.29897) — 2026-11
 - [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](https://arxiv.org/abs/2611.26218) — 2026-11
-- [Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation](https://arxiv.org/abs/2611.22713) — 2026-11
 
-## Human Demonstration (49)
+## Human Demonstration (52)
 
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation](https://arxiv.org/abs/2611.40646) — 2026-11
 - [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906) — 2026-11
 - [COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking](https://arxiv.org/abs/2611.35808) — 2026-11
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884) — 2026-11
-- [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — 2026-11
 
-## Distillation (47)
+## Distillation (51)
 
+- 🌟 [Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors](https://arxiv.org/abs/2611.41803) — 2026-11
+- [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) — 2026-11
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
+- [Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids](https://arxiv.org/abs/2611.39480) — 2026-11
 - [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
-- [PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation](https://arxiv.org/abs/2611.30077) — 2026-11
-- [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) — 2026-11
-- [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) — 2026-11
-- [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) — 2026-11
 
-## Human Motion Analysis and Synthesis (47)
+## Fine-tuning (49)
 
+- [Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation](https://arxiv.org/abs/2612.03218) — 2026-12
+- [Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads](https://arxiv.org/abs/2612.00188) — 2026-11
+- [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) — 2026-11
+- [Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation](https://arxiv.org/abs/2611.40646) — 2026-11
+- 🌟 [$\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients](https://arxiv.org/abs/2611.39503) — 2026-11
+
+## Foundation Model (48)
+
+- [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — 2026-12
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+- [RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation](https://arxiv.org/abs/2611.41507) — 2026-11
+- [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
+- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
+
+## Human Motion Analysis and Synthesis (48)
+
+- [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248) — 2026-11
 - [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) — 2026-11
 - [DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies](https://arxiv.org/abs/2611.10872) — 2026-11
 - [HumanoidNDM: Closing the Training-Deployment Gap of Motion Tracking via Humanoid Neural Dynamics Model](https://arxiv.org/abs/2610.34126) — 2026-10
 - [VLM-Guided Contact Retargeting and Generative Partner Modeling for Humanoid-Human Interaction](https://arxiv.org/abs/2610.28523) — 2026-10
-- 🌟 [Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning](https://arxiv.org/abs/2610.28470) — 2026-10
 
-## Foundation Model (45)
+## Proprioception (47)
 
-- [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752) — 2026-11
-- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
-- [Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863) — 2026-11
-- [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) — 2026-11
-- [Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers](https://arxiv.org/abs/2611.27338) — 2026-11
-
-## Proprioception (44)
-
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) — 2026-12
+- [DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.01427) — 2026-12
 - [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
 - [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- [Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196) — 2026-11
-- 🌟 [FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.17142) — 2026-11
 
-## Fine-tuning (43)
+## Robustness (47)
 
-- [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519) — 2026-11
-- [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) — 2026-11
-- [ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors](https://arxiv.org/abs/2611.23916) — 2026-11
-
-## Robustness (43)
-
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+- [Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation](https://arxiv.org/abs/2611.40646) — 2026-11
+- [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488) — 2026-11
+- [TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots](https://arxiv.org/abs/2611.40277) — 2026-11
 - [Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors](https://arxiv.org/abs/2611.06564) — 2026-11
-- [HIPC: Humanoid Iterative Planning and Control via Goal-Conditioned Motion Closure](https://arxiv.org/abs/2610.41334) — 2026-10
-- [Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids](https://arxiv.org/abs/2610.40003) — 2026-10
-- [METATRON: A Promptable Whole-Body Execution Layer for Humanoids](https://arxiv.org/abs/2610.38027) — 2026-10
-- [Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer](https://arxiv.org/abs/2610.37330) — 2026-10
 
-## Safety (39)
+## Safety (40)
 
+- 🌟 [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087) — 2026-12
 - [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
 - [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
 - [Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter](https://arxiv.org/abs/2611.27845) — 2026-11
 - [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) — 2026-11
-- [Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority](https://arxiv.org/abs/2611.15928) — 2026-11
 
-## Collision (36)
+## Collision (39)
 
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- 🌟 [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087) — 2026-12
+- [TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields](https://arxiv.org/abs/2612.01924) — 2026-12
 - [Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability](https://arxiv.org/abs/2611.36684) — 2026-11
 - [BARE: Body-Aware Reflexive Evasion for Humanoid Robots](https://arxiv.org/abs/2611.32642) — 2026-11
-- [ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline](https://arxiv.org/abs/2611.22258) — 2026-11
+
+## Gait (36)
+
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
+- [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
 - [Low-speed Limit Cycle Walking of Planar X-shaped Bipedal Robot with Special Properties](https://arxiv.org/abs/2611.22122) — 2026-11
-- [Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196) — 2026-11
+- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) — 2026-11
+- [PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion](https://arxiv.org/abs/2611.07679) — 2026-11
 
 ## Hardware Design (36)
 
@@ -236,101 +244,93 @@ Browse papers by research topic and methodology.
 - [PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones](https://arxiv.org/abs/2610.08737) — 2026-10
 - [A Dual-Cam Parallel Elastic Actuator with Shared Gas-Spring Compensation for Humanoid Ankles](https://arxiv.org/abs/2608.30832) — 2026-08
 
-## Gait (35)
+## MuJoCo (35)
 
-- [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
-- [Low-speed Limit Cycle Walking of Planar X-shaped Bipedal Robot with Special Properties](https://arxiv.org/abs/2611.22122) — 2026-11
-- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) — 2026-11
-- [PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion](https://arxiv.org/abs/2611.07679) — 2026-11
-- 🌟 [Watch Your Step: Anticipated Perception for Humanoid Locomotion](https://arxiv.org/abs/2610.29612) — 2026-10
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
+- [TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots](https://arxiv.org/abs/2611.40277) — 2026-11
+- [Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation](https://arxiv.org/abs/2611.39991) — 2026-11
+- 🌟 [$\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients](https://arxiv.org/abs/2611.39503) — 2026-11
+- [Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids](https://arxiv.org/abs/2611.39480) — 2026-11
 
-## Simulator (32)
+## Policy Learning (33)
 
-- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
-- [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749) — 2026-11
-- [Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking](https://arxiv.org/abs/2611.27648) — 2026-11
-- [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.25251) — 2026-11
-- [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](https://arxiv.org/abs/2611.20452) — 2026-11
-
-## Policy Learning (31)
-
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
+- [AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations](https://arxiv.org/abs/2611.38331) — 2026-11
 - [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260) — 2026-11
 - [COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking](https://arxiv.org/abs/2611.35808) — 2026-11
 - [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) — 2026-11
-- [TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation](https://arxiv.org/abs/2611.18976) — 2026-11
-- [Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors](https://arxiv.org/abs/2611.06564) — 2026-11
 
-## MuJoCo (30)
+## Simulator (33)
 
-- 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
-- [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](https://arxiv.org/abs/2611.20452) — 2026-11
-- [PolyMorphWBC: Whole-Body Control from End-Effector Trajectories for Quadrupedal Mobile Manipulation across Arm Morphologies with Extended Reach](https://arxiv.org/abs/2611.15117) — 2026-11
-- [PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion](https://arxiv.org/abs/2611.07679) — 2026-11
-- [Online iLQR-MPC with Whole-Body Control for Robust Humanoid Locomotion](https://arxiv.org/abs/2611.04204) — 2026-11
-
-## World Model (28)
-
-- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
-- [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — 2026-11
+- 🌟 [$\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients](https://arxiv.org/abs/2611.39503) — 2026-11
 - [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
 - [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749) — 2026-11
 - [Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking](https://arxiv.org/abs/2611.27648) — 2026-11
+- [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.25251) — 2026-11
 
-## Biped (27)
+## World Model (30)
 
+- [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123) — 2026-12
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+- [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413) — 2026-11
+- [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) — 2026-11
+- [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) — 2026-11
+
+## Biped (30)
+
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
+- [Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation](https://arxiv.org/abs/2611.39991) — 2026-11
+- [AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations](https://arxiv.org/abs/2611.38331) — 2026-11
 - [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) — 2026-11
 - [Low-speed Limit Cycle Walking of Planar X-shaped Bipedal Robot with Special Properties](https://arxiv.org/abs/2611.22122) — 2026-11
-- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) — 2026-11
-- [Contact-Implicit Whole-Body Trajectory Optimization for Dynamic Humanoid Locomotion on Parameterizable Uneven Terrain](https://arxiv.org/abs/2611.05585) — 2026-11
-- [REACH: An RL-based Hierarchical Humanoid Crawling Framework for Adaptable Confined Space Traversal](https://arxiv.org/abs/2610.36546) — 2026-10
 
-## Real Robot (22)
+## Real Robot (24)
 
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248) — 2026-11
 - [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) — 2026-11
 - [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) — 2026-11
 - [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.25251) — 2026-11
-- [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) — 2026-11
-- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) — 2026-11
 
-## Motion Retargeting (21)
+## GAN (22)
 
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361) — 2026-12
+- [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) — 2026-12
+- [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) — 2026-11
+- [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) — 2026-11
+- [Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation](https://arxiv.org/abs/2611.22713) — 2026-11
+
+## Motion Retargeting (22)
+
+- 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948) — 2026-12
 - [Geometry-Aware Humanoid Retargeting via Manifold ODEs](https://arxiv.org/abs/2610.41349) — 2026-10
 - [An Empirical Study of Wrist-Target Construction and Joint-Angle Limits in Humanoid Arm Retargeting](https://arxiv.org/abs/2610.37801) — 2026-10
 - [CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying](https://arxiv.org/abs/2610.32460) — 2026-10
 - [Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.30540) — 2026-10
-- [SMR: Learning streaming motion retargeting for humanoids from human semantic](https://arxiv.org/abs/2610.29169) — 2026-10
 
-## Imitation Learning (20)
+## Imitation Learning (22)
 
+- [Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation](https://arxiv.org/abs/2611.41517) — 2026-11
+- [TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots](https://arxiv.org/abs/2611.40277) — 2026-11
 - 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
 - [Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation](https://arxiv.org/abs/2611.22713) — 2026-11
 - [Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196) — 2026-11
-- [Modeling and Understanding Neural Weights of Humanoid Policies with Diffusion](https://arxiv.org/abs/2610.20606) — 2026-10
-- 🌟 [BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation](https://arxiv.org/abs/2610.07594) — 2026-10
 
-## GAN (19)
+## Transformer (19)
 
-- [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) — 2026-11
-- [Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation](https://arxiv.org/abs/2611.22713) — 2026-11
-- [Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority](https://arxiv.org/abs/2611.15928) — 2026-11
-- [LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data](https://arxiv.org/abs/2611.12136) — 2026-11
-- [ROOF: Learning Humanoid Fall Recovery under Overhead Constraints](https://arxiv.org/abs/2610.42097) — 2026-10
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- [HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours](https://arxiv.org/abs/2611.39976) — 2026-11
+- [AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control](https://arxiv.org/abs/2611.27397) — 2026-11
+- [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](https://arxiv.org/abs/2611.26218) — 2026-11
+- [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) — 2026-11
 
-## Impact (18)
+## Impact (19)
 
+- [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) — 2026-12
 - [QTOP: Scaling Humanoid Motion Tracking with Quantile Critics](https://arxiv.org/abs/2611.20791) — 2026-11
 - [Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors](https://arxiv.org/abs/2611.06564) — 2026-11
 - [ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control](https://arxiv.org/abs/2611.04424) — 2026-11
 - [RAIPAL: A Powerful and Agile Humanoid Arm for Human Tasks](https://arxiv.org/abs/2611.04334) — 2026-11
-- [A Study on the Effects of Finger Movements on a Humanoid Hugging Robot](https://arxiv.org/abs/2611.02517) — 2026-11
-
-## Transformer (17)
-
-- [AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control](https://arxiv.org/abs/2611.27397) — 2026-11
-- [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](https://arxiv.org/abs/2611.26218) — 2026-11
-- [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) — 2026-11
-- [HC2Robot: Hyper-Connection Transformers with Predicted Foresight for Multi-Terrain Humanoid Parkour](https://arxiv.org/abs/2610.36825) — 2026-10
-- [SMR: Learning streaming motion retargeting for humanoids from human semantic](https://arxiv.org/abs/2610.29169) — 2026-10
 
 ## MPC (17)
 
@@ -340,6 +340,14 @@ Browse papers by research topic and methodology.
 - [Adaptive Whole-Body MPC with Optimal Posture Planning for Humanoid Robots under Unknown Payloads](https://arxiv.org/abs/2610.12972) — 2026-10
 - [HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids](https://arxiv.org/abs/2610.08970) — 2026-10
 
+## SAC (13)
+
+- [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248) — 2026-11
+- [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](https://arxiv.org/abs/2611.20452) — 2026-11
+- [FAITH: Feasibility-Aware Safety-Filtered RL for High-Dimensional Systems](https://arxiv.org/abs/2610.12432) — 2026-10
+- [Dataset-Free Compliant Humanoid Loco-Manipulation with Dynamic Online Posture](https://arxiv.org/abs/2610.05678) — 2026-10
+- [Continue, Abort, or Fall: Viability-Aware Policy Selection (VAPS) for Safe Humanoid Acrobatics](https://arxiv.org/abs/2610.01397) — 2026-10
+
 ## Contact Dynamics (13)
 
 - [Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863) — 2026-11
@@ -347,6 +355,22 @@ Browse papers by research topic and methodology.
 - [Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors](https://arxiv.org/abs/2611.06564) — 2026-11
 - [$\nabla$Mimic: Ultra-Efficient Humanoid Control with Differentiable Simulation](https://arxiv.org/abs/2610.41654) — 2026-10
 - [Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand](https://arxiv.org/abs/2610.39044) — 2026-10
+
+## Domain Randomization (12)
+
+- 🌟 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation](https://arxiv.org/abs/2611.39991) — 2026-11
+- 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
+- [SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References](https://arxiv.org/abs/2611.09266) — 2026-11
+
+## Large Language Model (12)
+
+- [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) — 2026-12
+- [Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation](https://arxiv.org/abs/2611.39991) — 2026-11
+- [ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms](https://arxiv.org/abs/2611.04255) — 2026-11
+- [Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder](https://arxiv.org/abs/2610.27162) — 2026-10
+- [InterEvolve: Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.02196) — 2026-10
 
 ## Diffusion Policy (12)
 
@@ -356,13 +380,13 @@ Browse papers by research topic and methodology.
 - [SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance](https://arxiv.org/abs/2610.25711) — 2026-10
 - [DiPLO: Self-distilled Diffusion Planning for Loco-manipulation](https://arxiv.org/abs/2610.24847) — 2026-10
 
-## SAC (12)
+## DAgger (11)
 
-- [XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute](https://arxiv.org/abs/2611.20452) — 2026-11
-- [FAITH: Feasibility-Aware Safety-Filtered RL for High-Dimensional Systems](https://arxiv.org/abs/2610.12432) — 2026-10
-- [Dataset-Free Compliant Humanoid Loco-Manipulation with Dynamic Online Posture](https://arxiv.org/abs/2610.05678) — 2026-10
-- [Continue, Abort, or Fall: Viability-Aware Policy Selection (VAPS) for Safe Humanoid Acrobatics](https://arxiv.org/abs/2610.01397) — 2026-10
-- [Morphology-Aware Human Motion Retargeting for Wheeled-Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.11357) — 2026-09
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
+- [DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies](https://arxiv.org/abs/2611.10872) — 2026-11
+- [MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.33446) — 2026-10
+- [From Video to Vision: Learning Generalizable Humanoid Carrying from Human Motion](https://arxiv.org/abs/2610.14561) — 2026-10
 
 ## Motion Planning (11)
 
@@ -371,14 +395,6 @@ Browse papers by research topic and methodology.
 - 🌟 [Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking](https://arxiv.org/abs/2608.20087) — 2026-08
 - [ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control](https://arxiv.org/abs/2606.30362) — 2026-06
 - [Human2Any: Human-to-Robot Transfer via Constraint-Aware Compositional Planning](https://arxiv.org/abs/2606.28813) — 2026-06
-
-## DAgger (10)
-
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies](https://arxiv.org/abs/2611.10872) — 2026-11
-- [MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.33446) — 2026-10
-- [From Video to Vision: Learning Generalizable Humanoid Carrying from Human Motion](https://arxiv.org/abs/2610.14561) — 2026-10
-- [ATHLETE: Learning Reactive Humanoid Tennis via Trajectory-Guided Motion Matching](https://arxiv.org/abs/2610.13572) — 2026-10
 
 ## Trajectory Optimization (10)
 
@@ -404,21 +420,13 @@ Browse papers by research topic and methodology.
 - [AutodidactWAM: Cross-Modal Self-Distillation from Generated Video to Robot Actions](https://arxiv.org/abs/2610.08119) — 2026-10
 - [Sample, Simulate, Select: Physics-in-the-Loop Text-to-Motion for Humanoids Without Training](https://arxiv.org/abs/2609.26420) — 2026-09
 
-## Large Language Model (10)
+## Goal-Conditioned (9)
 
-- [ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms](https://arxiv.org/abs/2611.04255) — 2026-11
-- [Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder](https://arxiv.org/abs/2610.27162) — 2026-10
-- [InterEvolve: Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.02196) — 2026-10
-- [HuGo: LLMs as Whole-Body Policy Code Designers for Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.30594) — 2026-09
-- [LLM-based Conversational AI Knowledge Assistant for MyBuddy Humanoid Robot](https://arxiv.org/abs/2609.24742) — 2026-09
-
-## Domain Randomization (9)
-
-- 🌟 [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](https://arxiv.org/abs/2611.26293) — 2026-11
-- [SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References](https://arxiv.org/abs/2611.09266) — 2026-11
-- [GAE: General Action Expert for Real-Time Humanoid Teleoperation](https://arxiv.org/abs/2609.34233) — 2026-09
-- [UniPoint: Unified Point-Level Sensor Fusion for Humanoid Locomotion Across Challenging Terrains](https://arxiv.org/abs/2609.23666) — 2026-09
-- [Whole-Body Planning for Humanoids Navigating Confined Spaces via Self-Collision Avoidance References](https://arxiv.org/abs/2608.10220) — 2026-08
+- 🌟 [PoolBot: A Humanoid Robot for Playing Complete Racks of Pool](https://arxiv.org/abs/2612.01696) — 2026-12
+- [Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers](https://arxiv.org/abs/2611.27338) — 2026-11
+- [HIPC: Humanoid Iterative Planning and Control via Goal-Conditioned Motion Closure](https://arxiv.org/abs/2610.41334) — 2026-10
+- [Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation](https://arxiv.org/abs/2610.25628) — 2026-10
+- 🌟 [BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL](https://arxiv.org/abs/2610.23127) — 2026-10
 
 ## Language-Conditioned (9)
 
@@ -444,13 +452,29 @@ Browse papers by research topic and methodology.
 - [WOLF-VLA: Whole-Body Humanoid Optimal Locomotion Framework for Vision-Language-Action Learning](https://arxiv.org/abs/2606.25591) — 2026-06
 - 🌟 [OMG: Omni-Modal Motion Generation for Generalist Humanoid Control](https://arxiv.org/abs/2606.10340) — 2026-06
 
-## Goal-Conditioned (8)
+## Flow Matching (8)
 
-- [Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers](https://arxiv.org/abs/2611.27338) — 2026-11
-- [HIPC: Humanoid Iterative Planning and Control via Goal-Conditioned Motion Closure](https://arxiv.org/abs/2610.41334) — 2026-10
-- [Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation](https://arxiv.org/abs/2610.25628) — 2026-10
-- 🌟 [BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL](https://arxiv.org/abs/2610.23127) — 2026-10
+- [DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.01427) — 2026-12
+- [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600) — 2026-11
+- [OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids](https://arxiv.org/abs/2610.26043) — 2026-10
+- [ECHO-G: Embodied Co-speech Humanoid mOtion Generation](https://arxiv.org/abs/2609.39575) — 2026-09
+- [Generate, Track, Improve: Perceptive Multi-Skill Humanoid Locomotion with RL-Fine-Tuned Motion Generators](https://arxiv.org/abs/2609.31577) — 2026-09
+
+## Behavior Cloning (8)
+
+- [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — 2026-11
+- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
+- [EquivDP3: A SIM(3)-Invariant Point-Cloud Encoder for Data-Efficient Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.36575) — 2026-09
+- [Learning Distance-Conditioned Object Transport for Humanoid Loco-Manipulation from a Single Motion Clip](https://arxiv.org/abs/2609.21467) — 2026-09
+- 🌟 [FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences](https://arxiv.org/abs/2608.17027) — 2026-08
+
+## Multi-Task (8)
+
+- [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) — 2026-11
+- [QTOP: Scaling Humanoid Motion Tracking with Quantile Critics](https://arxiv.org/abs/2611.20791) — 2026-11
+- [Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.11554) — 2026-11
 - [HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion](https://arxiv.org/abs/2610.10489) — 2026-10
+- [Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2609.23968) — 2026-09
 
 ## Pre-training (8)
 
@@ -460,21 +484,13 @@ Browse papers by research topic and methodology.
 - [Being-M0.7: A Latent World-Action Model for Humanoid Robots](https://arxiv.org/abs/2610.11283) — 2026-10
 - [iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction](https://arxiv.org/abs/2610.08120) — 2026-10
 
-## Behavior Cloning (7)
+## Tactile Sensing (7)
 
-- [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) — 2026-11
-- [EquivDP3: A SIM(3)-Invariant Point-Cloud Encoder for Data-Efficient Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.36575) — 2026-09
-- [Learning Distance-Conditioned Object Transport for Humanoid Loco-Manipulation from a Single Motion Clip](https://arxiv.org/abs/2609.21467) — 2026-09
-- 🌟 [FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences](https://arxiv.org/abs/2608.17027) — 2026-08
-- [HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL](https://arxiv.org/abs/2608.16837) — 2026-08
-
-## Multi-Task (7)
-
-- [QTOP: Scaling Humanoid Motion Tracking with Quantile Critics](https://arxiv.org/abs/2611.20791) — 2026-11
-- [Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.11554) — 2026-11
-- [HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion](https://arxiv.org/abs/2610.10489) — 2026-10
-- [Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2609.23968) — 2026-09
-- [Perception-and-action system for humanoid robot task execution in construction](https://arxiv.org/abs/2608.01600) — 2026-08
+- [Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation](https://arxiv.org/abs/2611.40646) — 2026-11
+- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
+- [ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control](https://arxiv.org/abs/2611.04424) — 2026-11
+- [Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.35450) — 2026-09
+- [Tactile Sensing Array for Multi-Phalanx Sensing in Humanoid Hands](https://arxiv.org/abs/2609.30506) — 2026-09
 
 ## Actor-Critic (6)
 
@@ -484,21 +500,13 @@ Browse papers by research topic and methodology.
 - 🌟 [FastDSAC: Enhancing Policy Plasticity via Constrained Exploration for Scalable Humanoid Locomotion](https://arxiv.org/abs/2606.31691) — 2026-06
 - [Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models](https://arxiv.org/abs/2606.15918) — 2026-06
 
-## Tactile Sensing (6)
+## Gaussian Splatting (5)
 
-- [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954) — 2026-11
-- [ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control](https://arxiv.org/abs/2611.04424) — 2026-11
-- [Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.35450) — 2026-09
-- [Tactile Sensing Array for Multi-Phalanx Sensing in Humanoid Hands](https://arxiv.org/abs/2609.30506) — 2026-09
-- [TactileStep: Sole Tactile Learning for Regulating Foot-Terrain Interaction in Humanoid Locomotion](https://arxiv.org/abs/2609.28959) — 2026-09
-
-## Flow Matching (6)
-
-- [OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids](https://arxiv.org/abs/2610.26043) — 2026-10
-- [ECHO-G: Embodied Co-speech Humanoid mOtion Generation](https://arxiv.org/abs/2609.39575) — 2026-09
-- [Generate, Track, Improve: Perceptive Multi-Skill Humanoid Locomotion with RL-Fine-Tuned Motion Generators](https://arxiv.org/abs/2609.31577) — 2026-09
-- 🌟 [RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction](https://arxiv.org/abs/2608.28693) — 2026-08
-- [PFM-HR: Pose Flow Matching for Humanoid Robots](https://arxiv.org/abs/2608.03227) — 2026-08
+- [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) — 2026-12
+- [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — 2026-12
+- [VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes](https://arxiv.org/abs/2606.30645) — 2026-06
+- 🌟 [LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World](https://arxiv.org/abs/2606.01458) — 2026-05
+- [Learning to Evolve: Multi-modal Interactive Fields for Robust Humanoid Navigation in Dynamic Environments](https://arxiv.org/abs/2605.21935) — 2026-05
 
 ## Point Cloud (5)
 
@@ -551,6 +559,18 @@ Browse papers by research topic and methodology.
 - 🌟 [ResMimic: From General Motion Tracking to Humanoid Whole-body Loco-Manipulation via Residual Learning](https://arxiv.org/abs/2510.05070) — 2025-10
 - [SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation](https://arxiv.org/abs/2509.21231) — 2025-09
 
+## Robust Control (3)
+
+- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) — 2026-12
+- 🌟 [GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](https://arxiv.org/abs/2608.18234) — 2026-08
+- [ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control](https://arxiv.org/abs/2606.30362) — 2026-06
+
+## Adaptive Control (3)
+
+- [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — 2026-12
+- [NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation](https://arxiv.org/abs/2609.39000) — 2026-09
+- [HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments](https://arxiv.org/abs/2511.20275) — 2025-11
+
 ## System Identification (3)
 
 - [Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning](https://arxiv.org/abs/2611.26054) — 2026-11
@@ -587,11 +607,10 @@ Browse papers by research topic and methodology.
 - [Reinforcement Learning-Based Control for an Inline Skating Humanoid Robot](https://arxiv.org/abs/2606.31807) — 2026-06
 - [HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads](https://arxiv.org/abs/2606.00252) — 2026-05
 
-## Gaussian Splatting (3)
+## Footstep Planning (2)
 
-- [VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes](https://arxiv.org/abs/2606.30645) — 2026-06
-- 🌟 [LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World](https://arxiv.org/abs/2606.01458) — 2026-05
-- [Learning to Evolve: Multi-modal Interactive Fields for Robust Humanoid Navigation in Dynamic Environments](https://arxiv.org/abs/2605.21935) — 2026-05
+- [AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations](https://arxiv.org/abs/2611.38331) — 2026-11
+- [LiDAR-based Humanoid Navigation in Dynamic, Non-Convex Environments via Spatio-Temporal Safe Corridors](https://arxiv.org/abs/2610.17232) — 2026-10
 
 ## Position Control (2)
 
@@ -618,20 +637,10 @@ Browse papers by research topic and methodology.
 - [Precise SE(3) End-Effector Tracking in Whole-Body Humanoid Control](https://arxiv.org/abs/2610.09479) — 2026-10
 - [WT-UMI: Tactile-based Whole-Body Manipulation via Force-Supervised Contact-Aware Planning](https://arxiv.org/abs/2606.13232) — 2026-06
 
-## Adaptive Control (2)
-
-- [NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation](https://arxiv.org/abs/2609.39000) — 2026-09
-- [HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments](https://arxiv.org/abs/2511.20275) — 2025-11
-
 ## Path Planning (2)
 
 - [TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model](https://arxiv.org/abs/2609.09158) — 2026-09
 - [Whole-Body Planning for Humanoids Navigating Confined Spaces via Self-Collision Avoidance References](https://arxiv.org/abs/2608.10220) — 2026-08
-
-## Robust Control (2)
-
-- 🌟 [GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](https://arxiv.org/abs/2608.18234) — 2026-08
-- [ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control](https://arxiv.org/abs/2606.30362) — 2026-06
 
 ## 3D Reconstruction (2)
 
@@ -642,6 +651,22 @@ Browse papers by research topic and methodology.
 
 - [MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation](https://arxiv.org/abs/2606.06139) — 2026-06
 - [Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance](https://arxiv.org/abs/2509.26082) — 2025-09
+
+## Isaac Sim (1)
+
+- 🌟 [PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution](https://arxiv.org/abs/2612.01475) — 2026-12
+
+## Q-Learning (1)
+
+- [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) — 2026-11
+
+## Graph Neural Network (1)
+
+- [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488) — 2026-11
+
+## Push Recovery (1)
+
+- [Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids](https://arxiv.org/abs/2611.38538) — 2026-11
 
 ## Force Control (1)
 
@@ -658,10 +683,6 @@ Browse papers by research topic and methodology.
 ## Deep Learning (1)
 
 - [Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection](https://arxiv.org/abs/2610.26170) — 2026-10
-
-## Footstep Planning (1)
-
-- [LiDAR-based Humanoid Navigation in Dynamic, Non-Convex Environments via Spatio-Temporal Safe Corridors](https://arxiv.org/abs/2610.17232) — 2026-10
 
 ## Data Augmentation (1)
 

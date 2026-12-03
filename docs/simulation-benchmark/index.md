@@ -1,10 +1,11 @@
 # Simulation Benchmark
 
-**49 papers** in this category.
+**51 papers** in this category.
 
 ## Months
 
-- [2026-11](/simulation-benchmark/2026-11) (5 papers)
+- [2026-12](/simulation-benchmark/2026-12) (1 papers)
+- [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
 - [2026-08](/simulation-benchmark/2026-08) (4 papers)
@@ -28,11 +29,72 @@
 
 ## Recent Papers
 
+## 🌟 PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
+- **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
+- **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 3169 source files; examples: examples/persona_bridge/fake_gr00t.py, examples/persona_bridge/gr00t_runner_policy.py, examples/persona_bridge/inspect_policy.py, home_backgrounds/assemble_persona_previews.py, home_backgrounds/build_home_rooms.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Haodi Hu, Haichao Zhang, Cong Wang, Zongtan Li, Qisen Cheng, Zhiwen Qiu et al. (29 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Isaac Sim
+  - Humanoid
+  - Benchmark
+  - Simulation Benchmark
+
+### Summary
+
+In the same scene and under the same command, serving different users often requires different physical behaviors in both final outcomes and execution processes, yet embodied benchmarks largely assume user invariance and only score generic completion of a single canonical goal. We introduce PersonaRobotBench, a benchmark for personalized robot execution that pairs 1,000 shared user profiles (20 MatrAIx background-and-habit attributes and multi-session HRI histories) with 100 daily tasks and 217 fixed-scene counterfactual personas on a Unitree G1 humanoid in NVIDIA Isaac Sim across five outcome-and-process criteria.
+
+---
+
+## 🌟 $\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
+- **Project:** [Project page](https://sailab.ai/nablapo/)
+- **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 115 source files; examples: baselines/ppo.py, baselines/shac.py, src/nablapo/cli/eval.py, src/nablapo/cli/export.py, src/nablapo/cli/setup_warp.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Weyl Lu, Gao Zhu, Weijie Lai, Zaishuo Xia, Yubei Chen
+- **Published:** 2026-11
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Simulator
+  - MuJoCo
+  - Humanoid
+  - Fine-tuning
+  - Benchmark
+  - PPO
+  - Simulation Benchmark
+
+### Summary
+
+Zeroth-order reinforcement learning methods such as PPO treat the simulator as a black box and require hours to days of compute for whole-body robot control, while existing first-order methods fail on contact-rich dynamics due to exploding gradients and slow differentiable simulators. We introduce NablaPO ($\nabla$PO), a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, our GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.
+
+---
+
 ## Who and Where Am I? Embodied Cognition-Aware Humanoid Agents
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.37012)
 - **Project:** [Project page](https://embodiedhuman.github.io/)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -56,7 +118,7 @@ The ability to simulate humanoid agents with human-like daily behavior is a cruc
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.35752)
 - **Project:** [Project page](https://perceptive-sonic.github.io/)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -528,59 +590,5 @@ This paper presents an experimental design for constructing a multimodal dataset
 ### Summary
 
 Disassembling end-of-life electric vehicle (EV) battery packs is dull and dangerous work, performed almost entirely by humans. We present GOLEM (Generalized Open Library of Embodied Modules), an end-to-end, open-source system architecture for EV battery disassembly with the Unitree H1-2 humanoid robot in which walking, manipulation, dynamic stability, navigation, and spatial memory are independent modules with abstract interfaces, so that methods are easily developed, interchanged, and compared.
-
----
-
-## Demonstration-Guided Humanoid Stand-Up on an Emulated Deformable Surface
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.20852)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Aniruddh Kushwah, Vyankatesh Ashtekar, Ashish Dutta
-- **Published:** 2026-08
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Reinforcement Learning
-  - Human Demonstration
-  - MuJoCo
-  - Humanoid
-  - Position Control
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-This paper presents a reference-guided reinforcement learning framework to generate stand-up motion for a 29-DOF Unitree G1 humanoid on deformable soft ground, using a human demonstration recorded on hard ground. The terrain compliance is modelled using solref and solimp parameters from MuJoCo's rigid body soft-contact model.
-
----
-
-## HODAgent: Towards On-Demand, Responsive Humanoids for Physical World Human Interaction
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.17584)
-- **Code checked:** 2026-11-24
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Wang Warren Chen, Jiahao Zhang, Zhenjiang Li, Mingxu Wang, Lei Yi, Yuchen Kang et al. (9 authors)
-- **Published:** 2026-08
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Benchmark
-  - Simulation Benchmark
-
-### Summary
-
-We propose HODAgent, a System-2 embodied agent for humanoid robots in service settings, addressing situated intent, responsive execution, task revision, and outcome verification. Its semi-duplex architecture integrates an Env-Interactor, Planner, Executor, and hierarchical Memory to maintain coherent interaction, planning, and task state during service episodes.
 
 ---

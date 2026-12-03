@@ -412,13 +412,12 @@ Robust local navigation in unstructured and dynamic environments remains a signi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2506.01046)
 - **Repository:** [Code](https://github.com/yzwfromk/STATE-NAV)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected public GitHub page: https://github.com/yzwfromk/STATE-NAV
-- Implementation examples: examples/demo_mppi/demo_map_provider.py
-- Completeness and reproducibility have not been verified
+- Detected 46 source files; examples: examples/demo_mppi/demo_map_provider.py, examples/demo_mppi/demo_mppi_tracking.py, examples/demo_mppi/demo_result_plot.py, examples/demo_mppi/flat_demo_map.py, examples/demo_mppi/global_path_publisher_node.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

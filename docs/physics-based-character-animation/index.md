@@ -1,10 +1,10 @@
 # Physics-Based Character Animation
 
-**55 papers** in this category.
+**57 papers** in this category.
 
 ## Months
 
-- [2026-11](/physics-based-character-animation/2026-11) (4 papers)
+- [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
 - [2026-08](/physics-based-character-animation/2026-08) (3 papers)
@@ -38,11 +38,64 @@
 
 ## Recent Papers
 
+## Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.41517)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yifei Zhao, Qiwen Xiao, Haozhe Xu, Wenhao Feng, Chenhui Dong, Zhen Yin et al. (8 authors)
+- **Published:** 2026-11
+- **Tags:**
+  - Imitation Learning
+  - Humanoid
+  - PPO
+  - Physics-Based Character Animation
+
+### Summary
+
+Learning from human motion data has enabled diverse embodied behaviors on flat ground, yet motion-only recordings omit the 3D geometry behind stairs, obstacles, and seats, forcing existing pipelines to filter out such clips or rely on costly scene capture. Taking a terrain-as-mimic view that sculpts terrain alongside an imitation policy to match the motion, we introduce Mimic-T-Gen to ground motion-only clips in physics without scene observations or templates via physical execution feedback and contact consistency.
+
+---
+
+## Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.39480)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Wenshuo Chen, Zhuo Chen, Honglin Chu, Shaofeng Liang, Lei Wang, Shang Gao et al. (14 authors)
+- **Published:** 2026-11
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - MuJoCo
+  - Humanoid
+  - Walking
+  - Distillation
+  - Physics-Based Character Animation
+  - Locomotion
+
+### Summary
+
+Trustworthy humanoids must follow a command however it is phrased. Changes in wording or syntax can leave a physical robot stalled in place or cause a fall during simulated tracking.
+
+---
+
 ## AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34519)
 - **Project:** [Project page](https://syuan8889.github.io/AGLR-project/)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -531,59 +584,5 @@ Text-conditioned motion generation is a promising interface for programming huma
 ### Summary
 
 Humanoid robots require co-speech motions that are not only expressive and speech-aligned, but also physically executable under embodiment constraints. Existing co-speech generation pipelines are predominantly human-centric: motions are first generated in human-body representations such as SMPL-X and subsequently retargeted to humanoid robots.
-
----
-
-## Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2606.15918)
-- **Code checked:** 2026-11-22
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Nestor N. Deniz, Simon Parsons, Fernando Auat Cheein
-- **Published:** 2026-06
-- **Tags:**
-  - Reinforcement Learning
-  - Manipulation
-  - Simulator
-  - Humanoid
-  - Actor-Critic
-  - SAC
-  - Physics-Based Character Animation
-
-### Summary
-
-Humanoid robots performing in-field manipulation tasks, such as robotic apple harvesting, face severe energy constraints that directly limit the number of reaching motions that can be executed per battery charge. This paper presents an end-to-end, energy-aware reinforcement learning framework for the 7-degree-of-freedom left arm of the Unitree~G1 humanoid robot, combining a physics-based, experimentally identified electrical power model with a Soft Actor-Critic (SAC) policy trained in a Pinocchio-based rigid-body dynamics simulator.
-
----
-
-## Identification of a Physics-Based Electrical Power Consumption Model for the Unitree G1 Humanoid Arm
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2606.15915)
-- **Code checked:** 2026-11-22
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Nestor N. Deniz, Sebastian Vega, Simon Parsons, Fernando Auat Cheein
-- **Published:** 2026-06
-- **Tags:**
-  - Humanoid
-  - Friction
-  - Motion Planning
-  - Dataset
-  - Physics-Based Character Animation
-
-### Summary
-
-Accurate prediction of electrical power consumption is essential for energy-aware motion planning, battery management, and thermal monitoring in battery-powered humanoid robots. This letter presents a physics-based, linear-in-parameters model for the electrical power consumption of the seven-degree-of-freedom left arm of the Unitree~G1 humanoid robot.
 
 ---

@@ -1,9 +1,10 @@
 # Teleoperation
 
-**51 papers** in this category.
+**52 papers** in this category.
 
 ## Months
 
+- [2026-12](/teleoperation/2026-12) (1 papers)
 - [2026-11](/teleoperation/2026-11) (5 papers)
 - [2026-10](/teleoperation/2026-10) (14 papers)
 - [2026-09](/teleoperation/2026-09) (7 papers)
@@ -26,6 +27,31 @@
 ---
 
 ## Recent Papers
+
+## Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.01632)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhuo Chen, Yuyu Yang, Heyang Zhang, Chengkun Li, Chenglei Li, Zhongxing Ren et al. (11 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Sim-to-Real
+  - Teleoperation
+  - Humanoid
+  - PPO
+
+### Summary
+
+Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion.
+
+---
 
 ## Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education
 
@@ -540,30 +566,5 @@ World-action models (WAMs) such as Cosmos 3 jointly generate future video and ro
 ### Summary
 
 Humanoid whole-body teleoperation translates human motion into stable robot behavior in real time. Existing systems typically rely on online motion retargeting to bridge human--robot morphological differences, but this process adds latency and can produce physically infeasible targets.
-
----
-
-## Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.00718)
-- **Code checked:** 2026-11-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Parastoo Ali Pour, David R. Martin, Chang Min Hur, Bo Zhang, Tommy Zhou, Brandon Thomas Lichter et al. (9 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Teleoperation
-  - Locomotion
-  - Manipulation
-  - Humanoid
-
-### Summary
-
-We present a teleoperation system that enables a single operator to perform construction tasks on a Unitree G1 humanoid, combining extended reality (XR) based upper body control with pedal-based locomotion to enable simultaneous manipulation and locomotion. Motivated by persistent labor shortages, hazardous working conditions, and challenges in humanoid autonomy, we investigate teleoperation as a practical near-term approach for reducing physical strain on workers while generating high quality demonstration data.
 
 ---

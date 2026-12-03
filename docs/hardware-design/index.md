@@ -201,15 +201,14 @@ Animated characters often move in non-physical ways and have proportions that ar
 ## 🌟 OSMO: Open-Source Tactile Glove for Human-to-Robot Skill Transfer
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2512.08920)
-- **Project:** [Project page](https://jessicayin.github.io/osmo_tactile_glove/)
+- **Project:** [Project page](https://www.jessicayin.com/osmo_tactile_glove/)
 - **Repository:** [Code](https://github.com/jessicayin/osmo_tactile_glove)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected public GitHub page: https://github.com/jessicayin/osmo_tactile_glove
-- Implementation examples: firmware/BowieGlove/Core/Inc/comms/bowie.pb.h
-- Completeness and reproducibility have not been verified
+- Detected 728 source files; examples: firmware/BowieGlove/Core/Inc/comms/bowie.pb.h, firmware/BowieGlove/Core/Inc/comms/cobs.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb_common.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb_decode.h
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

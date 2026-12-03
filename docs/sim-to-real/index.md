@@ -25,7 +25,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34569)
 - **Project:** [Project page](https://fly-pigth.github.io/wave_rider/)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -110,13 +110,12 @@ High-precision humanoid control is limited by target-domain dynamics mismatch, w
 - **Paper:** [arXiv](https://arxiv.org/abs/2602.01515)
 - **Project:** [Project page](https://humphreymunn.github.io/RAPT/)
 - **Repository:** [Code](https://github.com/humphreymunn/RAPT)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected public GitHub page: https://github.com/humphreymunn/RAPT
-- Implementation examples: deploy/cpp/main.cpp
-- Completeness and reproducibility have not been verified
+- Detected 55 source files; examples: deploy/cpp/main.cpp, deploy/cpp/rapt_monitor.hpp, deploy/cpp/reference/anomaly_detector_fdm.h, deploy/python/rapt_monitor.py, deploy/python/replay_example.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -136,13 +135,12 @@ Deploying learned control policies is risky because policies that appear robust 
 - **Paper:** [arXiv](https://arxiv.org/abs/2601.21363)
 - **Project:** [Project page](https://lift-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/bigai-ai/LIFT-humanoid)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected public GitHub page: https://github.com/bigai-ai/LIFT-humanoid
-- Implementation examples: convert_jax_to_torch_nn.py, eval_in_brax.py, finetune.py, lift_configs.py, train_in_mujoco_playground.py
-- Completeness and reproducibility have not been verified
+- Detected 336 source files; examples: brax_env/brax/actuator.py, brax_env/brax/actuator_test.py, brax_env/brax/base.py, brax_env/brax/com.py, brax_env/brax/com_test.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

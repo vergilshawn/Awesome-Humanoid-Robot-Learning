@@ -1,5 +1,1855 @@
 [
   {
+    "arxiv_id": "2612.04361",
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+    "paper_url": "https://arxiv.org/abs/2612.04361",
+    "project_url": "https://chloeqxq.github.io/egoco/",
+    "repository_url": null,
+    "comments": "Preprint; 17 pages, 11 figures, 9 tables (including supplementary material). Project page: https://chloeqxq.github.io/egoco/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:34:59.284899+00:00",
+    "authors": [
+      "Qixin Xiao",
+      "Zhengjie Xu",
+      "Ye Li",
+      "Haochen Liu",
+      "Stella X. Yu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load support. Experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two Unitree G1 humanoids, demonstrate the effectiveness of EgoCo without external tracking.",
+    "categories": [
+      "State Estimation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Navigation",
+      "Humanoid",
+      "Proprioception",
+      "PPO",
+      "GAN",
+      "State Estimation"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "State Estimation"
+  },
+  {
+    "arxiv_id": "2612.04358",
+    "title": "SomaWAM: Learning How the Body Meets the World",
+    "paper_url": "https://arxiv.org/abs/2612.04358",
+    "project_url": "https://wang-yinxi.github.io/SomaWAM/",
+    "repository_url": null,
+    "comments": "33 pages including supplementary material. Project page: https://wang-yinxi.github.io/SomaWAM/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:34:59.414292+00:00",
+    "authors": [
+      "Yinxi Wang",
+      "Yiming Zhang",
+      "Jiaming Liu",
+      "Hao Chen",
+      "Zeping Xi",
+      "Zean Xi",
+      "Yankai Shu",
+      "Peiyuan Zhi",
+      "Zihan Yang",
+      "Chenyang Gu",
+      "Sixiang Chen",
+      "Huajie Tan",
+      "Shanghang Zhang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. Specifically, we first augment video prediction with multi-view 2D skeletal maps that capture whole-body motion and encode joint torques through color. These compact, video-compatible representations expose body dynamics and contact-related actuation cues that are otherwise obscured from the egocentric view. Building on these representations, a coding expert abstracts body-part dynamics into structured, interpretable relation code. This code specifies the interacting body parts and environmental entities, their interaction types, and how these interactions evolve over time. We integrate these video, body representations, relation code, and actions within a unified Mixture-of-Transformers architecture to support coordinated whole-body loco-manipulation. SomaWAM achieves a 96.7% average success rate on SIMPLE benchmark, surpassing the strongest learned baseline and GPT-6 Astra with access to demonstrations by 21.5 and 12.1 percentage points, respectively. Across six real-world tasks on a Unitree G1 humanoid robot, SomaWAM outperforms the strongest baseline by 21.3 points in average progress score, demonstrating robust control. On the Carry Box task, it further demonstrates generalization across background and objects variations.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Manipulation",
+      "Transformer",
+      "Humanoid",
+      "Robust Control",
+      "Benchmark",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.03948",
+    "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+    "paper_url": "https://arxiv.org/abs/2612.03948",
+    "project_url": "https://rcl-robotics.github.io/emr-project/",
+    "repository_url": "https://github.com/Beat-in-our-hearts/EMR",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 187 source files; examples: extreme_motion_retargeting/array_cache.py, extreme_motion_retargeting/contact/_segments.py, extreme_motion_retargeting/contact/anchor_depth.py, extreme_motion_retargeting/contact/anchors.py, extreme_motion_retargeting/contact/force_balance.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:34:59.565824+00:00",
+    "authors": [
+      "Zuxing Lu",
+      "Jinyi Sun",
+      "Han Zhou",
+      "Changyin Sun",
+      "Xingxing Zuo"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second. We present Efficient and High-Fidelity Motion Retargeting (EMR), a unified kinematic retargeting framework that efficiently solves all three tasks on a CPU. To avoid costly online mesh collision queries, EMR precomputes lightweight geometric proxies to construct compact linearized constraints and prunes them to maintain a fixed computational budget. Across six datasets, two humanoids, and two dexterous hands, EMR runs 8-600x faster than contact-aware baselines on a single CPU thread, cuts foot-penetration frames by 2.5-9.5 percentage points to zero, and, for dexterous manipulation, improves penetration-gated contact rates by 18-30 percentage points over the best contact-agnostic baseline, providing substantially higher-quality references for robot policy learning. Project page: https://rcl-robotics.github.io/emr-project/",
+    "categories": [
+      "Manipulation",
+      "Teleoperation"
+    ],
+    "tags": [
+      "Motion Retargeting",
+      "Locomotion",
+      "Manipulation",
+      "Human Demonstration",
+      "Humanoid",
+      "Collision",
+      "Dataset",
+      "Policy Learning",
+      "Teleoperation"
+    ],
+    "real_robot": false,
+    "open_source": true,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Manipulation"
+  },
+  {
+    "arxiv_id": "2612.03794",
+    "title": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+    "paper_url": "https://arxiv.org/abs/2612.03794",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:00.987064+00:00",
+    "authors": [
+      "Chenhao Liu",
+      "Ningyuan Tian",
+      "Leyun Jiang",
+      "Kairan Yao",
+      "Jincheng Fu",
+      "Yu Zhang",
+      "Xiaoyu Ren"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challenges, we present Beyond Hitting, a learning framework for diverse skill acquisition, task-conditioned stroke selection, and targeted return control. Three adversarial motion priors provide soft guidance for overhead, underhand forehand, and underhand backhand strokes, allowing a learned skill selector to choose the most useful stroke from the incoming shuttle state, desired return target, and robot state, replacing rigid hand-crafted skill boundaries. Return placement is incorporated directly into policy training through an annealed curriculum, with the desired landing region provided as an explicit command. The resulting framework learns diverse whole-body badminton skills over an interception workspace of up to 4.4 m by 4.4 m, while the commanded return target jointly guides stroke selection and whole-body return execution. On a real 24-DoF humanoid, the system demonstrates sustained human--robot badminton rallies exceeding 40 hits across several human partners, together with diverse strokes, agile footwork, and coordinated whole-body motion.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Humanoid",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.03747",
+    "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+    "paper_url": "https://arxiv.org/abs/2612.03747",
+    "project_url": null,
+    "repository_url": "https://github.com/menloresearch/cyclotron",
+    "comments": "8 pages, 7 figures, 3 tables. Submitted to IEEE Robotics and Automation Letters (RA-L)",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 48 source files; examples: scripts/benchmark.py, scripts/list_envs.py, scripts/mujoco_sim2sim.py, scripts/rsl_rl/cli_args.py, scripts/rsl_rl/export.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:01.100819+00:00",
+    "authors": [
+      "Ariel Bowen Hu",
+      "Ishneet Sukhvinder Singh",
+      "Jasshan Kumeresh",
+      "Zhi Yoong Lim",
+      "Alejandro Elias Garcia",
+      "Jia Qi Yip",
+      "Selim Arguel"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference training code, so the interface and training choices that decide transfer are already made. On new humanoids, these choices must be made from scratch, yet how to make them is rarely documented. We address this on Asimov 1, an open-source humanoid for which we build the firmware and training pipeline ourselves. We describe how each choice is made and matched to simulation, and identify which mismatches must be modeled explicitly rather than randomized. With these layers matched, a single policy transfers to three independently assembled units without per-robot tuning, achieving omnidirectional walking that withstands kicks and remains stable on four floor surfaces. We release our training code at https://github.com/menloresearch/cyclotron.",
+    "categories": [
+      "Locomotion",
+      "Sim-to-Real"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Sim-to-Real",
+      "Locomotion",
+      "Domain Randomization",
+      "Real Robot",
+      "Humanoid",
+      "Walking",
+      "PPO"
+    ],
+    "real_robot": true,
+    "open_source": true,
+    "platform": "ASIMO",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.03166",
+    "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2612.03166",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:02.499370+00:00",
+    "authors": [
+      "Kenya Mori",
+      "Shoichi Matsuda",
+      "Taiki Ishigaki",
+      "Mehdi Benallegue",
+      "Marwan Hamze",
+      "Soh Yukizaki",
+      "Eiichi Yoshida"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Linkage mechanisms are commonly incorporated into humanoid robots to improve their motion capabilities. Although these mechanisms contribute to reducing distal inertia, they also make torque transmission from the actuators to the joints state-dependent. These state-dependent variations may introduce discrepancies between simulation and hardware, but their influence has not been sufficiently investigated. In this study, we explicitly incorporate linkage mechanisms into the joint-level dynamics of a humanoid robot and investigate how they induce state-dependent variations in quantities such as the reflected motor inertia. Simulation results demonstrate that the influence of the linkage mechanisms depends on the robot's motion and becomes particularly significant during dynamic motions involving a wide range of joint configurations. Experiments using a real humanoid robot further show that explicit linkage modeling can improve the reproduction of hardware responses, particularly during large-amplitude motions. These findings provide a basis for future investigations into the impact of explicit linkage modeling on learning-based control and Sim-to-Real transfer.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Sim-to-Real",
+      "Humanoid",
+      "Impact",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.03087",
+    "title": "Safety-Conditioned Motion Tracking for Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2612.03087",
+    "project_url": "https://amazon-far.github.io/safe_motion_tracking/",
+    "repository_url": "https://github.com/amazon-far/safe_motion_tracking",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 29 source files; examples: st_rl/common/adaptive_sampling.py, st_rl/common/domain_rand.py, st_rl/common/g1.py, st_rl/common/math_utils.py, st_rl/common/motion.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:02.635491+00:00",
+    "authors": [
+      "Daniel Morton",
+      "Marco Pavone",
+      "Carmelo Sferrazza",
+      "Koushil Sreenath"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide an initial approach to addressing these problems, but these typically require strong assumptions about the dynamics model and contacts to work reliably. To reduce assumptions and address this gap in humanoid safety, we present a procedure for training whole-body tracking policies in a safety-conditioned manner, allowing the robot to capably track a reference motion when far from obstacles, and minimally adjust its behavior to remain safe when obstacles are near. In experiments on highly-constrained scenes, we demonstrate a reduction in expected constraint violation magnitude of 97% across a suite of reference motions, and show successful transfer to collision-free motion tracking on hardware. Our findings extend to cases where we evaluate on collision geometry unseen in training, and with runtime-adjusted conservatism parameters. Broadly, results suggest that safety can be learned as a natural extension of motion tracking. Code and additional media are available at: https://amazon-far.github.io/safe_motion_tracking",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Safety",
+      "Humanoid",
+      "Collision",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": true,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.03074",
+    "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
+    "paper_url": "https://arxiv.org/abs/2612.03074",
+    "project_url": "https://aneeshc12.github.io/SplatSlopes/",
+    "repository_url": null,
+    "comments": "22 pages, 18 figures, project page: https://aneeshc12.github.io/SplatSlopes/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.171325+00:00",
+    "authors": [
+      "Aneesh Chavan",
+      "Claudia Castagna",
+      "Rohan Chandra"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "We aim to enable humanoid robot locomotion policies trained in simulation to generalize to unseen, real-world environments by overcoming domain shift, also known as closing the sim2real gap. A growing area of research focuses on doing so through test-time training via Real2Sim2Real environment generation. This paradigm is relatively unexplored for photorealistic RGB-based test-time training of RL locomotion policies. Most state-of-the-art Real2Sim2Real frameworks for humanoid locomotion are either limited to depth and proprioception or do not use RGB information to its full potential. In this paper, we demonstrate that 3D Gaussian Splatting can be utilized effectively to generate novel views for RGB-based test-time training and can inform terrain properties. To test the limits of our framework, we finetune and evaluate state-of-the-art humanoid locomotion policies in challenging outdoor terrain with varying geometry and terrain type. Finetuning in our environments leads to more robust locomotion, adaptation to specific scenes without catastrophic forgetting, higher generalization to out of distribution velocities up to $2.0\\,\\mathrm{m\\,s^{-1}}$ and a 23 percentage point increase in success rate on average across a variety of policies, embodiments and environments. Finetuned policies are validated and deployed on a humanoid platform.",
+    "categories": [
+      "Locomotion",
+      "Sim-to-Real",
+      "State Estimation"
+    ],
+    "tags": [
+      "Locomotion",
+      "Humanoid",
+      "Proprioception",
+      "Gaussian Splatting",
+      "Sim-to-Real",
+      "State Estimation"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.03218",
+    "title": "Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation",
+    "paper_url": "https://arxiv.org/abs/2612.03218",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.324070+00:00",
+    "authors": [
+      "Mengfan Liu",
+      "Dianyu Yin",
+      "Bi-Ke Zhu",
+      "Sichen Wu",
+      "Qian Sun",
+      "Weikai Qin",
+      "Hesheng Wang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Effective use of force feedback is essential for reliable humanoid manipulation under uncertain interaction conditions. However, existing methods often use raw force inputs or focus on force constraints, but rarely extract task-agnostic, explicitly supervised force semantics. To address this limitation, we propose SomaForce-Cross, a shared force-adaptation framework that augments frozen controllers with residual action corrections. The framework fuses explicitly supervised direction and magnitude distributions from bilateral wrist force/torque histories via an outer product. The resulting cross-semantic representation is then fused with action histories to produce action corrections across the arms, waist, and legs. We evaluate the framework in simulation against the frozen scaffolds on four source tasks under physical and sensing perturbations and on two tasks excluded from residual training, deploying the same residual policy without fine-tuning. Compared with scaffold-only control, SomaForce-Cross improves mean success by 3.52 percentage points on average over the source tasks and 17.97 percentage points on the unseen tasks. Beyond these success gains, the learned policy exhibits posture adaptation, achieving greater task progress with lower contact forces on average.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Fine-tuning",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.02952",
+    "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+    "paper_url": "https://arxiv.org/abs/2612.02952",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.430284+00:00",
+    "authors": [
+      "Jan Stiefel",
+      "Arthur Alleaume",
+      "Jonathan Allen",
+      "Qi Wu",
+      "Brendan Tidd",
+      "Jiajun Liu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-02",
+    "abstract": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a robot told to stop keeps walking until the model finishes its turn, and every new behavior still requires new code or training data. We present ReSOAR, a transferable framework that makes agentic robots responsive and adaptive. It reaches the robot only through a tool interface, so it is not tied to particular hardware, and it keeps the LLM out of the control loop wherever possible. A planner self-organizes each task once, at run time, as a semi-formal task graph: steps in natural language, joined by formal rules for when each starts and stops, with priorities and signals. While it runs, background reflexes driven by a fast decision model and an operating-system-style interrupt hierarchy halt, resume, preempt or redirect the robot directly in code, and the planner is consulted only when something needs its judgment. The same components make the robot adaptive: from a single sentence, optionally with one demonstration, the system composes a new reflex or task graph and has it running within seconds, without collecting data or training any model. We implement ReSOAR with Razmo, an articulated sensor head with color, depth, thermal and audio sensing and onboard compute that lets the robot look around without turning its body and can be mounted on different robots. With Razmo on a Unitree G1 humanoid, ReSOAR carries out open-ended tasks that need a newly acquired reflex, a search conditioned on object relationships, or an active search for a hidden object within a confined area.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Humanoid",
+      "Walking",
+      "Large Language Model",
+      "GAN",
+      "Locomotion"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.02168",
+    "title": "Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain",
+    "paper_url": "https://arxiv.org/abs/2612.02168",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 7 figures, This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.529918+00:00",
+    "authors": [
+      "Seokju Lee",
+      "Jeonghyeok Lim",
+      "Jeongtae Lee",
+      "Byungwook Lee",
+      "Dongil Park",
+      "Kyung-Soo Kim"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion over structured terrains, such as regular staircases and continuous slopes, without relying on exteroceptive sensors. Existing proprioceptive locomotion methods leverage observation histories to infer terrain information but do not explicitly maintain spatially aligned terrain estimates across successive robot motions. Inspired by how humans infer terrain structure through repeated physical interactions when walking without visual feedback, PBF estimates current terrain information from a short proprioceptive history and recursively updates a persistent terrain belief by integrating current estimates with previously accumulated information. It also estimates confidence based on the temporal shape consistency of the persistent terrain belief. The resulting terrain belief and confidence are directly provided to the locomotion policy to enable terrain-adaptive locomotion. Simulation experiments demonstrate improved stair-climbing performance and terrain reconstruction accuracy. Real-world experiments further demonstrate the effectiveness of PBF in stair and slope traversal. Ablation studies assess the contributions of the key components of PBF to locomotion performance.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "Humanoid",
+      "Walking"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Figure",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.01924",
+    "title": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
+    "paper_url": "https://arxiv.org/abs/2612.01924",
+    "project_url": "https://jinxxo-j.github.io/TeamField/",
+    "repository_url": null,
+    "comments": "25 pages, 16 figures",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.610565+00:00",
+    "authors": [
+      "Jinwoo Jang",
+      "Jaewon Lee",
+      "Mangyu Kong",
+      "Minsu Jeon",
+      "HyungGi Jo",
+      "Euntai Kim"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "As a human needs collaboration to complete challenging tasks, a humanoid also needs collaboration to expand its individual capabilities. Despite its importance, such collaboration remains underexplored in challenging environments. Existing methods focus on cooperation in open spaces or obstacle avoidance by a single humanoid. We present TeamField, a reinforcement learning framework that orchestrates the motion of an entire humanoid team in challenging environments. TeamField models the object and all humanoids as a single rigid body and introduces a novel field that jointly guides the team's translation and rotation toward the goal through collision-free space. TeamField converts this motion into distinct commands for individual humanoids. Through two-stage training, the policy first learns to follow diverse team commands in open space, then learns to execute TeamField's commands in cluttered environments. To evaluate humanoid collaboration, we also introduce CarryBench, a benchmark for cooperative carrying through narrow passages, sharp corners, and cluttered environments. TeamField outperforms existing methods on unseen layouts and course types, particularly in confined spaces that require precise team motion. See https://jinxxo-j.github.io/TeamField/ for more information.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Humanoid",
+      "Collision",
+      "Benchmark",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.01696",
+    "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+    "paper_url": "https://arxiv.org/abs/2612.01696",
+    "project_url": null,
+    "repository_url": "https://github.com/Alice-in-oven/PoolBot",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 24 source files; examples: poolbot/cue.py, poolbot/frames.py, poolbot/game/env.py, poolbot/game/planner.py, poolbot/game/world.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:04.742839+00:00",
+    "authors": [
+      "Haotian Meng",
+      "Ting Huang",
+      "Mingju Gao",
+      "Hao Tang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk to a spot from which it can strike without the cue touching the table or other balls. To address these challenges, we present PoolBot, a hierarchical framework that integrates an execution-aware shot planner with reinforcement learning (RL) policies for walking and striking. The planner determines the next shot, specified by the launch direction and speed of the cue ball, together with the base pose from which the robot plays it. It keeps only shots that pass a kinematic feasibility check and ranks them by Monte Carlo simulation under launch errors larger than those of the striking policy. A goal-conditioned walking policy moves the robot to the planned base pose, and a striking policy, trained as an RL residual on a scripted stroke, executes the commanded launch with a forearm-mounted cue. On a simulated Unitree G1, the striking policy achieves median launch errors of 0.10 degrees in direction and 5 mm/s in speed, and the full system clears all eight object balls in 79.1% of 512 held-out random layouts. To our knowledge, this is the first system in which a humanoid robot plays complete games of pool, walking between shots. Code: https://github.com/Alice-in-oven/PoolBot",
+    "categories": [
+      "Locomotion",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Whole-Body Control",
+      "Locomotion",
+      "Humanoid",
+      "Walking",
+      "Goal-Conditioned",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": true,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.00607",
+    "title": "Perceptive whole-body loco-manipulation in the wild",
+    "paper_url": "https://arxiv.org/abs/2612.00607",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "17 pages, 7 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:05.890435+00:00",
+    "authors": [
+      "Aravind Elanjimattathil Vijayan",
+      "Emilio Palma",
+      "Andrei Cramariuc",
+      "Christian Gehring",
+      "Marco Hutter"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Legged manipulators have the promise to excel in unstructured environments, yet existing systems remain confined to flat ground, stationary tasks, or suffer from low precision. We present a perceptive whole-body policy that unifies the capabilities of the best existing rough-terrain locomotion policies with precise task-space end-effector twist tracking. Precision is achieved through a combination of the following techniques: expressing manipulation references in a terrain-adaptive control frame, training with constant-twist trajectories via screw linear interpolation, and compensating for base motion in end-effector twist commands. By abstracting terrain traversal and dynamic coordination into a unified control interface, we expand the horizon of future task-level planners and foundation models to execute manipulation tasks anywhere in the wild. Our approach is validated through the execution of multiple high-level skills on rough terrain, from writing cursive text while climbing outdoor stairs with a mean error of 4.9 cm, throwing objects from rough ground at end-effector speeds of up to 7.7 ms$^{-1}$, and to reaching timed targets on wet stairs with a median error of 3.4 cm. Under teleoperation, the same controller opened a high-torque industrial valve and pushed a 30 kg package, demonstrating high-force capability and an understanding of environmental interactions. All the while, we maintain an average end-effector precision of 1.58 cm and 0.91$^\\circ$ on hardware. We show that our method applies equally well to quadruped robots with an arm and humanoid robots, and thus serves as a basis for moving these platforms to rough-terrain manipulation tasks.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation",
+      "Teleoperation"
+    ],
+    "tags": [
+      "Teleoperation",
+      "Locomotion",
+      "Manipulation",
+      "Humanoid",
+      "Foundation Model",
+      "Adaptive Control",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.01678",
+    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+    "paper_url": "https://arxiv.org/abs/2612.01678",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "26 pages [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:05.946052+00:00",
+    "authors": [
+      "Tengjie Zhu",
+      "Guanzhu Ren",
+      "Tianshuo Yang",
+      "Fulong Liu",
+      "Yuyao Zhu",
+      "Jiancong Ma",
+      "Jiacheng Yang",
+      "Guanyu Cai",
+      "Quanbao Lin",
+      "Zhongshan Liu",
+      "Ru Ying",
+      "Ping Luo",
+      "Xiaokang Yang",
+      "Liang Xu",
+      "Yichao Yan",
+      "Yao Mu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Whole-body humanoid loco-manipulation is crucial and challenging for general-purpose embodied intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these coordinated behaviors or narrow task suites, hindering systematic assessment of humanoid capabilities. We introduce LocoMan, a large-scale dataset and benchmark comprising 121 tasks across six capability categories, emphasizing active lower-body engagement, coordinated manipulation, and long-horizon execution. With immersive whole-body teleoperation, we collect 14,510 human demonstration trajectories involving 301 objects and totaling 42.37 hours of motion. LocoMan is further enriched with diverse visual observations through hybrid rendering across 384 3D Gaussian Splatting scenes and domain randomization. We systematically design and benchmark four downstream evaluation tasks: humanoid policy capability assessment, high- and low-level policy integration, sim-to-real transfer, and unseen-task generalization. Extensive evaluation on representative policies reveals persistent challenges for whole-body coordination, long-horizon execution, and policy-controller compatibility. Real-world evaluation on established corresponding simulated and physical tasks demonstrates zero-shot sim-to-real transfer. The evaluated policies also achieve modest success on unseen tasks involving novel objects and goal combinations. Our benchmark and dataset provide a unified resource for learning whole-body skills and systematically assessing humanoid capabilities and generalization.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark",
+      "Manipulation",
+      "Teleoperation",
+      "Sim-to-Real"
+    ],
+    "tags": [
+      "Sim-to-Real",
+      "Teleoperation",
+      "Locomotion",
+      "Manipulation",
+      "Zero-Shot",
+      "Domain Randomization",
+      "Human Demonstration",
+      "Humanoid",
+      "Gaussian Splatting",
+      "Benchmark",
+      "Dataset",
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.01632",
+    "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
+    "paper_url": "https://arxiv.org/abs/2612.01632",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:06.008480+00:00",
+    "authors": [
+      "Zhuo Chen",
+      "Yuyu Yang",
+      "Heyang Zhang",
+      "Chengkun Li",
+      "Chenglei Li",
+      "Zhongxing Ren",
+      "Haoyu Lei",
+      "Ling Ding",
+      "Yi Gu",
+      "Peng Su",
+      "Jin Pan"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data engine that re-enacts human videos at the task level instead of reconstructing them. From a first- or third-person video, a coding agent writes a task specification that a physics-aligned compiler synthesizes and repairs into verified whole-body dexterous motion before rendering. Rendering synchronized multi-view images and multimodal annotations from this single motion ensures exact image-label alignment in simulation. Each demonstration is diversified at two label-preserving levels: re-verified specification edits vary objects, layouts, and timing, while depth-conditioned sim-to-real transfer varies visual appearance. Using RGB alone without 3D scene or object priors, ReEnact produces physically feasible demonstrations across household tasks where 4D reconstruction fails, and supports closed-loop humanoid VLA post-training across unseen scenes without teleoperation.",
+    "categories": [
+      "Teleoperation"
+    ],
+    "tags": [
+      "Sim-to-Real",
+      "Teleoperation",
+      "Humanoid",
+      "PPO"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Teleoperation"
+  },
+  {
+    "arxiv_id": "2612.01475",
+    "title": "PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution",
+    "paper_url": "https://arxiv.org/abs/2612.01475",
+    "project_url": "https://matraix-ai.github.io/PersonaRobotBench-website/",
+    "repository_url": "https://github.com/MatrAIx-ai/PersonaRobotBench-release",
+    "comments": "Project website at https://matraix-ai.github.io/PersonaRobotBench-website/",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 3169 source files; examples: examples/persona_bridge/fake_gr00t.py, examples/persona_bridge/gr00t_runner_policy.py, examples/persona_bridge/inspect_policy.py, home_backgrounds/assemble_persona_previews.py, home_backgrounds/build_home_rooms.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:06.107017+00:00",
+    "authors": [
+      "Haodi Hu",
+      "Haichao Zhang",
+      "Cong Wang",
+      "Zongtan Li",
+      "Qisen Cheng",
+      "Zhiwen Qiu",
+      "Yi Ge",
+      "Lixin Tu",
+      "Xihang Yu",
+      "Mengzhao Jia",
+      "Pengsong Zhang",
+      "Yixuan Wang",
+      "Xiang Shi",
+      "Zheyuan Deng",
+      "Jingwen Zhang",
+      "Taoran Li",
+      "Chang Shi",
+      "Pengyi Liao",
+      "Yu Wang",
+      "Haixin Wang",
+      "Yuan Zhuang",
+      "Dihong Huang",
+      "Zhibin Li",
+      "Robert Joseph George",
+      "Yueying Li",
+      "Yun Fu",
+      "Yijun Wang",
+      "Xiaomin Li",
+      "Yuexing Hao"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "In the same scene and under the same command, serving different users often requires different physical behaviors in both final outcomes and execution processes, yet embodied benchmarks largely assume user invariance and only score generic completion of a single canonical goal. We introduce PersonaRobotBench, a benchmark for personalized robot execution that pairs 1,000 shared user profiles (20 MatrAIx background-and-habit attributes and multi-session HRI histories) with 100 daily tasks and 217 fixed-scene counterfactual personas on a Unitree G1 humanoid in NVIDIA Isaac Sim across five outcome-and-process criteria. To separate misunderstanding the user from understanding the preference but failing to execute it, PersonaRobotBench couples Stage 1 preference inference, Stage 2 oracle-persona execution with joint outcome-and-process verification, and cross-persona trajectory scoring. Future work can use this design to test how richer histories or clarification affect inference and to define verifiable outcomes and processes for new tasks. Benchmarking five frontier model families reveals three conclusions. (1) Generic task completion can overstate true-user fulfillment. Grounding preferences via HRI raises the correctly matched contribution to true-user fulfillment from 7.4-15.4% to 14.4-31.2%. (2) Across all five models, preference inference is reliable when user evidence is identifiable (98.3-100%), but collapses to uneven habit defaults under missing or conflicting cues. (3) Even with the ground-truth preference supplied, every planner exhibits severe within-task execution asymmetry across personas (14.9-32.9% strict success and 11.4-20.9 pp within-task persona gaps). Together, these diagnostics establish PersonaRobotBench as a standardized testbed for building robot policies that both understand whom they serve and reliably execute how each user requires a task to be done.",
+    "categories": [
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Isaac Sim",
+      "Humanoid",
+      "Benchmark",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": true,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2612.01427",
+    "title": "DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation",
+    "paper_url": "https://arxiv.org/abs/2612.01427",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 5 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.454336+00:00",
+    "authors": [
+      "Xinyi Liao",
+      "Yibo Wang",
+      "Hongyi Chen",
+      "Kairan Yao",
+      "Jincheng Fu",
+      "Xiaoyu Ren",
+      "Xueyun Wang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Humanoid loco-manipulation requires a robot to coordinate object manipulation with whole-body motions, which continuously change the viewpoint and body configuration, making it challenging for visuomotor policies to maintain reliable execution. To address these challenges, we present an integrated framework that couples a hybrid whole-body execution interface with \\textbf{DQ-Flow}, a depth-supervised visuomotor policy for reference generation. The execution interface combines RL-based tracking of root and knee/ankle references with direct waist-arm and gripper commands, and synchronizes these control paths during asynchronous replanning. DQ-Flow predicts references for this interface from RGB observations and proprioception. During training, learnable depth and action queries interact over a shared RGB-proprioceptive spatiotemporal representation, while auxiliary depth supervision encourages query features to capture geometric information useful for action generation. The resulting query representation conditions a flow-matching U-Net through a residual adapter. Depth is only used for training, and we just need a single head-mounted RGB stream and proprioception at deployment. We evaluate the full system on four real-world loco-manipulation tasks using a 27-DoF humanoid, with task-specific policies trained from 100 demonstrations per task. DQ-Flow achieves 61/80 strict successes (76.25\\%), compared to 36/80 (45.00\\%) for FM U-Net (Base) under the same control and execution settings. A matched $2\\times2$ ablation shows complementary benefits from depth supervision and query conditioning, with their combination achieving the best overall performance. Experiments demonstrate reliable whole-body execution under asynchronous replanning across the evaluated real-world humanoid loco-manipulation tasks.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Proprioception",
+      "Flow Matching",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Figure",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.01397",
+    "title": "SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion",
+    "paper_url": "https://arxiv.org/abs/2612.01397",
+    "project_url": "https://genrobo.github.io/SOLE/",
+    "repository_url": null,
+    "comments": "Project page: https://genrobo.github.io/SOLE/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.518764+00:00",
+    "authors": [
+      "Shivam Sood",
+      "Viswesh Nagaswamy Rajesh",
+      "Somnath Sendhil Kumar",
+      "Sangkyung Kwak",
+      "Jeric Lew",
+      "Srujan Deolasee",
+      "JungEun Kim",
+      "Chengyang He",
+      "Jonathan Huang",
+      "Guillaume Sartoretti"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "What should a legged robot's perception tell its policy about the terrain ahead? Most methods provide only geometric observations, leaving the policy to implicitly discover which footholds offer reliable support. We show that simulation can predict which footholds will hold before a policy is trained. We present SOLE, where we drop the robot's foot and ankle across simulated terrain under random loads and pushes, and estimate, for every part of a terrain, the probability that the foot holds there, the foothold affordance. We use these labels to supervise a small recurrent encoder that predicts the affordance and the terrain height from onboard LiDAR and depth. In downstream reinforcement learning, the same labels steer locomotion toward higher-affordance footholds. With SOLE, the policy learns twice as fast as a policy trained on height maps alone. Across 34 terrain types, our Unitree G1 policy achieves a 95% success rate, compared to 89% with height maps alone and 84% for the current state-of-the-art baseline. On the most challenging terrains, including stepping stones, beams, and pallet gaps, our policy achieves a 75% success rate, compared to 47% and 51%, respectively. It even outperforms the baseline's privileged teacher model, conditioned on the ground-truth terrain. SOLE runs zero-shot on hardware in challenging and dynamic terrains, including walking up a moving escalator, using only onboard sensing.",
+    "categories": [
+      "Locomotion",
+      "State Estimation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Locomotion",
+      "Zero-Shot",
+      "Humanoid",
+      "Walking",
+      "PPO",
+      "State Estimation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.01123",
+    "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
+    "paper_url": "https://arxiv.org/abs/2612.01123",
+    "project_url": "https://ldt29.github.io/DexIC/",
+    "repository_url": null,
+    "comments": "Project page at https://ldt29.github.io/DexIC/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.597387+00:00",
+    "authors": [
+      "Dongting Li",
+      "Shilong Tao",
+      "Tianyi Zhang",
+      "Jie Hu",
+      "Zipeng Ye",
+      "Yuchen Xie"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-01",
+    "abstract": "Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill registry, a 50 Hz state-preserving executor with stage-boundary feedback, and automatic SE(2) cyclic locomotion retrieval with seam blending. Trained on 4,881 curated interaction trajectories across eight categories, DexIC outperforms model-free PPO under matched budgets, boosts held-out multi-finger lift completion from 21.9% to 87.5% via contact objectives, and solves 3-10 m multi-object rearrangement where finite-horizon controllers fail. Finally, physical humanoid deployment achieves successful multi-stage lift-and-place trials on a box.",
+    "categories": [
+      "Manipulation"
+    ],
+    "tags": [
+      "Locomotion",
+      "World Model",
+      "Humanoid",
+      "PPO",
+      "Manipulation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Manipulation"
+  },
+  {
+    "arxiv_id": "2612.00551",
+    "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot",
+    "paper_url": "https://arxiv.org/abs/2612.00551",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "34 pages (13-page paper plus 21-page supplement). Code, per-motion data and a video are in the ancillary files [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.718502+00:00",
+    "authors": [
+      "Saeed Ghorbani"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Text-to-motion generators are judged by kinematic metrics such as foot skating, ground penetration and floating, and their output now drives humanoid robots. We test whether these metrics predict which generated motions a simulated Unitree G1 can execute. We send 7,920 motions from four generators through one retargeting pipeline to two independently trained tracking controllers, which agree on most verdicts (Cohen's kappa 0.82 overall, 0.62 to 0.78 within bands of flight length). Under these controllers and their height-based rule, execution depends mostly on how intense a motion is, above all how high it rises: the success rate falls from 87 to 91% for flights under 0.2 s to 23 to 26% for flights of 0.4 s or more. Neither controller leaves the ground on long, high flights, so this part describes the controllers rather than the robot. Once intensity is held fixed, the metrics add little: computed on joints, none raises the AUROC of four intensity descriptors by more than 0.013. Judged instead by how closely the robot follows the motions it executes, skating and jerk add a little (at most 0.03 in rank correlation). Most of what remains is pose validity. Motions whose feet point backwards relative to the trunk fail 84% and 95% of the time, against 30% for the others. Nearly all are skeletons with left and right swapped; with the labels put back, they execute as often as comparable motions (63% and 65%). A balance metric adds little beyond such a check. Because failure follows intensity, best-of-N selection mostly keeps the sample that asks least of the robot, and part of the differences between generators comes from how much their motions ask. We recommend reporting success per intensity band. The findings hold for the simulated robot, controllers, pipeline and criterion studied here.",
+    "categories": [
+      "State Estimation"
+    ],
+    "tags": [
+      "Humanoid",
+      "State Estimation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "State Estimation"
+  },
+  {
+    "arxiv_id": "2612.00188",
+    "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+    "paper_url": "https://arxiv.org/abs/2612.00188",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.819649+00:00",
+    "authors": [
+      "Sri Aditya Deevi",
+      "Guillem Casadesus Vila",
+      "Grace X. Gao"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley, or a chair. A common design pairs a learned locomotion policy with a separate upper-body controller, which is convenient as long as the hands carry nothing. Once the hands close on such an object, the arms stay in a posture the locomotion policy may never have seen, and the object pushes back with forces that depend on how the robot moves. We study this coupling in simulation on the Fauna Sprout humanoid, which pulls a wheeled frame while walking backward. We keep the robot, the policy family, and the frame's geometry fixed and change one ingredient at a time. A velocity policy that tracks backward commands well with its arms free stops walking backward when its arms are held in the grasp pose. Fine-tuning it for the grasp posture recovers 87% of the commanded speed. Pulling a 2.5 kg frame lowers this to 75%, and a 10 kg frame on the same floor stalls the robot. Forces that oppose the hands' motion slow the robot toward a stall, as the frame does, while randomly directed forces do not slow it. Training with such drag loads raises the speed with a rigidly grasped 5 kg frame from 51% to 85% of the command, although the gain depends on how the grasp is modeled. A feedback loop on the velocity command then restores speed and heading on light frames for every policy. On the rigidly grasped 10 kg frame that stalled the robot, the loop brings the policies trained with hand loads to the commanded speed, but the one trained without loads to only 41% of it.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation",
+      "Locomotion"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Locomotion",
+      "Manipulation",
+      "Humanoid",
+      "Walking",
+      "Fine-tuning",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.41803",
+    "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+    "paper_url": "https://arxiv.org/abs/2611.41803",
+    "project_url": "https://alvinyh.github.io/Art2Sim/",
+    "repository_url": "https://github.com/AlvinYH/Art2Sim",
+    "comments": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 65 source files; examples: cli/art2sim.py, pipeline/data_manager.py, pipeline/hoi_reconstructor.py, pipeline/object_assets/articulated_loader.py, pipeline/object_assets/articulated_types.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:09.889187+00:00",
+    "authors": [
+      "Hang Ye",
+      "Yuan Xu",
+      "Baiting Zhan",
+      "Jinlu Zhang",
+      "Tianshu Wu",
+      "Qin Xu",
+      "Hao Dong",
+      "Yizhou Wang"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and coordinate its whole body to drive the passive joint. We present Art2Sim, a complete video-to-physics pipeline that turns monocular interaction videos paired with articulated assets into physically executable humanoid skills. Contact-Aware Articulated Reconstruction tracks the articulation at the trajectory level and aligns the arm and hand with the moving link using vision-language contact cues and a grasp prior on the link surface. It recovers more accurate hand-link contact and smoother motion than prior articulated HOI reconstruction methods, while optimizing nearly 10 times faster on generated videos. Articulation-Guided Physics Refinement then learns a residual policy on top of a frozen pretrained whole-body tracker, allowing each per-asset policy to focus on contact and actuation across diverse trajectories of that object. Fine-grained contact and phase-grounded progress rewards keep the fingers on the moving link and pace the passive joint along the reference. On real videos, Art2Sim improves execution success from 38.6% for the strongest physics-based HOI baseline to 68.1%, while also leading on generated videos and motion-captured references. Moreover, under the same physics refiner, our reconstructions consistently outperform those of the strongest reconstruction baseline. Preliminary experiments on policy distillation and humanoid-robot retargeting suggest potential for downstream embodied applications.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Humanoid",
+      "Vision-Language",
+      "Distillation",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": true,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.41697",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "paper_url": "https://arxiv.org/abs/2611.41697",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "21 pages, 5 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.099634+00:00",
+    "authors": [
+      "Yutian Zhang",
+      "Siyuan Ma",
+      "Runhan Huang",
+      "Hanyu Zhu",
+      "Yudong Gao",
+      "Boshi Zhang",
+      "Fenghua Zhang",
+      "Yuhang Ming",
+      "Haozhen Chi",
+      "Dibo Hou",
+      "Xiaojin Huang",
+      "Qiaojun Yu"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \\textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.41658",
+    "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+    "paper_url": "https://arxiv.org/abs/2611.41658",
+    "project_url": "https://song-kun.github.io/RAPID/",
+    "repository_url": null,
+    "comments": "15 pages, 12 figures. Project website: https://song-kun.github.io/RAPID/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.214131+00:00",
+    "authors": [
+      "Kun Song",
+      "Luyao Zhang",
+      "Wenqi Ge",
+      "Yin Zhang",
+      "Zejia Liu",
+      "Tengye Xu",
+      "Dongjie Yu",
+      "Zhen Fu",
+      "Hua Chen",
+      "Jia Pan"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades sharply under real-world distribution shifts. Yet adapting foundation policies on physical hardware remains bottlenecked by prohibitive fine-tuning compute, inaccessible weights in proprietary models, and non-differentiable hybrid architectures. We present RAPID, an architecture-agnostic post-training framework that transforms arbitrary black-box teacher policies into compact, high-performing whole-body student controllers without accessing teacher parameters or internal features. Grounded in a theoretical adaptation bound, RAPID unifies three synergistic stages: offline distillation establishes safe behavioral priors; on-policy distillation (OPD) with teacher takeover and counterfactual masked-action alignment eliminates compounding state-distribution shift; and Intervention-guided Policy Refinement (IPR) couples chunk-level implicit Q-learning (IQL) with jump-free whole-body human corrections to surpass the teacher ceiling. With approximately one hour of post-training per task on a single consumer GPU, RAPID elevates the mean success rate across four real-world humanoid tasks from 20.51% to 89.72%, reduces deployment compute by 98.68%, and generalizes seamlessly across VLA, WAM, and agentic teachers. Project website: https://song-kun.github.io/RAPID/.",
+    "categories": [
+      "Manipulation"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Vision-Language",
+      "Fine-tuning",
+      "Distillation",
+      "Q-Learning"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Figure",
+    "summary": "",
+    "primary_category": "Manipulation"
+  },
+  {
+    "arxiv_id": "2611.41643",
+    "title": "HoloMotion-2 Technical Report",
+    "paper_url": "https://arxiv.org/abs/2611.41643",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "Publication/project page: code and model will be released"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.345956+00:00",
+    "authors": [
+      "Liu Liu",
+      "Xihan Ma",
+      "Lulu Cao",
+      "Xuyuan Miao",
+      "Bo Zhang",
+      "Zhengchen Wu",
+      "Min Du",
+      "Kaihui Wang",
+      "Yucheng Wang",
+      "Zhizhong Su"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "World Model",
+      "Robustness",
+      "Humanoid",
+      "Foundation Model",
+      "Benchmark",
+      "Behavior Cloning",
+      "DAgger",
+      "Locomotion"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.41600",
+    "title": "FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion",
+    "paper_url": "https://arxiv.org/abs/2611.41600",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "10 pages, 3 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.443956+00:00",
+    "authors": [
+      "Savio Williams",
+      "Siddhanth Ramesh",
+      "Daan Visser"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion policies can represent this multimodality, but they need tens of sequential network evaluations per control step, and their stochastic sampling can switch gaits from one step to the next. We present FlowStride, a conditional flow-matching policy for bipedal locomotion that maps a proprioceptive history to short chunks of joint-position targets with a few Euler steps of a deterministic ODE. Its velocity field is parameterised through a denoiser, and a warm-started receding-horizon variant reuses the shifted previous chunk. We prove three properties. A single cold-start Euler step collapses to behaviour cloning. With fixed noise the policy is a Lipschitz feedback law, whereas fresh-noise samplers have an action-jitter floor. The distributional error of warm-starting is bounded in Wasserstein distance. We evaluate on a multi-gait distillation task on the Unitree G1 in MuJoCo, in which a fast and a slow gait expert are pooled into 500,000 offline samples without the signal that distinguishes them. With four network evaluations(14.6x fewer floating-point operations than a 60-step DDPM policy), FlowStride walks in all flat-ground episodes, including at held-out and extrapolated speeds. It tracks velocity best among the learned policies, reproduces both gaits, and switches gait 3.1x less often within an episode than DDPM. Behaviour cloning falls in 18% of the episodes and collapses mostly onto one gait. Under severe unseen perturbations, all distilled policies fail where the experts partially succeed, a limitation we analyse.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "MuJoCo",
+      "Biped",
+      "Humanoid",
+      "Gait",
+      "Distillation",
+      "Diffusion",
+      "Flow Matching"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.41517",
+    "title": "Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation",
+    "paper_url": "https://arxiv.org/abs/2611.41517",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.546133+00:00",
+    "authors": [
+      "Yifei Zhao",
+      "Qiwen Xiao",
+      "Haozhe Xu",
+      "Wenhao Feng",
+      "Chenhui Dong",
+      "Zhen Yin",
+      "Zhipeng Wang",
+      "Bin He"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Learning from human motion data has enabled diverse embodied behaviors on flat ground, yet motion-only recordings omit the 3D geometry behind stairs, obstacles, and seats, forcing existing pipelines to filter out such clips or rely on costly scene capture. Taking a terrain-as-mimic view that sculpts terrain alongside an imitation policy to match the motion, we introduce Mimic-T-Gen to ground motion-only clips in physics without scene observations or templates via physical execution feedback and contact consistency. Since support surfaces remain imperfect during co-optimization, updating the imitation policy from physics rollout outcomes lets it learn alternative foot placements when reference footholds fail. This adaptation keeps coupled training reliable, letting Mimic-T-Gen scale across 75.2 hours of Nymeria+ and LAFAN1 obstacle motion to yield Mimic-T-Data, pairing motion-only clips with sculpted terrains, specialist policies, and rollout-voted contact labels. Adapting a pretrained foundation motion tracker into SONIC-T on Mimic-T-Data substantially improves terrain-interactive execution under a unified control interface.",
+    "categories": [
+      "Physics-Based Character Animation"
+    ],
+    "tags": [
+      "Imitation Learning",
+      "Humanoid",
+      "PPO",
+      "Physics-Based Character Animation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Physics-Based Character Animation"
+  },
+  {
+    "arxiv_id": "2611.41507",
+    "title": "RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation",
+    "paper_url": "https://arxiv.org/abs/2611.41507",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "17 pages, 15 figures, shortened public version [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.637755+00:00",
+    "authors": [
+      "Yu Bai",
+      "Ziyi Bai",
+      "Ming-Ming Yu",
+      "Chaojie Li",
+      "Chaoyi Xu",
+      "Jintao Li",
+      "Siqi Li",
+      "Boyu Li",
+      "Xinrun Xu",
+      "Shuyi Lin",
+      "Heng Wang",
+      "Zhiwei Yu",
+      "Börje F. Karlsson"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of individually learned tasks. RoboNoid investigates scalable humanoid intelligence that meets the demands of dynamic real-world environments. Our approach is grounded in two complementary principles: reducing the constraints on data acquisition and reducing the reliance on precision and predictability during execution. The former motivates an RGB-centric approach to learning, making use of visual data that can be acquired at scale across diverse sources and embodiments. The latter calls for agents capable of adapting not only to unfamiliar environments and tasks, but also to noisy observations, imperfect execution, and their own mistakes. Situated experience is essential both to improving individual capabilities and to understanding how they should work together. To this end, we propose a composable agent architecture that allows capabilities to be independently developed, jointly evaluated, and progressively co-evolved. Realistic end-to-end scenarios bringing together locomotion, manipulation, physical reasoning, and human interaction expose challenges that are difficult to anticipate through isolated, task-specific experiments. This report presents the resulting architecture, empirical findings from complementary investigations, and open challenges that inform its evolution.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "Manipulation",
+      "Humanoid",
+      "Foundation Model"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Figure",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.41337",
+    "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+    "paper_url": "https://arxiv.org/abs/2611.41337",
+    "project_url": "https://symbiosis-robotics.github.io/HUMANO/",
+    "repository_url": null,
+    "comments": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.716298+00:00",
+    "authors": [
+      "Jiajun Fu",
+      "Shuanghao Bai",
+      "Youyi Kou",
+      "Changjing He",
+      "Baohua Yin",
+      "Hengtao Li",
+      "Jiacheng Liu",
+      "Peiyang Li",
+      "Yulong Wu",
+      "Zijian Yang",
+      "Qishen Wang",
+      "Mingyang Sun",
+      "Junyu Wu",
+      "Yao Mu",
+      "Badong Chen",
+      "Pengxiang Ding"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Recent advances in vision-language-action models and whole-body control have rapidly expanded the capabilities of humanoid loco-manipulation, enabling generalist policies to perform increasingly diverse tasks with a single model. However, existing benchmarks often focus on individual tasks or small task suites, making it difficult to systematically evaluate multi-task capabilities and generalization. To fill this gap, we present HUMANO, a large-scale benchmark for generalist humanoid loco-manipulation. HUMANO contains 100 tasks organized into eight complementary suites, spanning 90 interactive scenes and over 2K object assets, with 5K in-distribution whole-body demonstrations. The benchmark covers fundamental skills, goal-directed loco-manipulation, generalization across spatial configurations, objects, robot configurations, and goals, as well as long-horizon skill composition and state-dependent reasoning. HUMANO further provides 30K OOD demonstrations covering six non-linguistic distribution shifts (distractors, lighting, background, camera viewpoint, sensor noise, and robot initialization), along with 17.5K evaluation episodes across all seven OOD settings, including language variation. All policies operate through a shared SONIC-based motion-latent interface, enabling standardized comparison under a common whole-body execution framework. Experiments with representative imitation and vision-language-action policies demonstrate the emerging potential of generalist models for multi-task humanoid loco-manipulation. Although multi-task learning remains more challenging than single-task training, performance continues to improve with increasing demonstration scale. Preliminary sim-to-real results show that policies trained on HUMANO simulation data can transfer executable whole-body behaviors to a physical humanoid robot.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark",
+      "Manipulation"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Sim-to-Real",
+      "Manipulation",
+      "Multi-Task",
+      "Humanoid",
+      "Vision-Language",
+      "Benchmark",
+      "GAN",
+      "Loco-Manipulation and Whole-Body Control",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.40646",
+    "title": "Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation",
+    "paper_url": "https://arxiv.org/abs/2611.40646",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.820509+00:00",
+    "authors": [
+      "Zhaoyuan Gu"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Humanoid robotics is advancing at an unprecedented pace, raising public expectations that robots may soon operate in human-centered environments and relieve people from dull, dirty, and dangerous tasks. Yet this promise remains limited by a persistent gap between the laboratory demonstrations and the reliability required for real-world deployment. To operate beyond controlled settings, humanoid robots must withstand unexpected disturbances and reason through uncertain contact. These challenges also reveal a central opportunity: robustness to disturbances provides the foundation for deploying humanoid robots at scale, while versatile and autonomous manipulation delivers their practical real-world value. This dissertation advances humanoid robots along these two complementary dimensions: strengthening robust locomotion as a foundation for reliability and enhancing versatile manipulation as a source of practical value.   The core strategy of pursuing reliable humanoid autonomy is to unify locomotion and manipulation capabilities, but divide the framework into a planner-controller hierarchy. Guided by this strategy, this dissertation advances humanoid capability along three thrusts: robust locomotion, tactile-based whole-body manipulation, and autonomous loco-manipulation. The first thrust quantifies and enhances locomotion robustness through formal methods. The second thrust extends traditional table-top finger-tip manipulation to force-aware whole-body manipulation through large-area tactile sensing. The third thrust enhances unified loco-manipulation through reinforcement learning fine-tuning.   Together, these contributions strengthen locomotion robustness, enable learning of contact-rich manipulation from human demonstrations, and improve autonomous loco-manipulation, advancing humanoid robots that move reliably and interact with the world through rich physical contact.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Locomotion",
+      "Manipulation",
+      "Human Demonstration",
+      "Robustness",
+      "Humanoid",
+      "Tactile Sensing",
+      "Fine-tuning",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.40488",
+    "title": "X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2611.40488",
+    "project_url": "https://sites.google.com/view/x-box-humanoid",
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:11.893112+00:00",
+    "authors": [
+      "Kaige Liu",
+      "Wentao Dong",
+      "Kangning Yin",
+      "Yiming Sun",
+      "Yang Tang",
+      "Yang Li",
+      "Ming Zhou",
+      "Weinan Zhang"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "High-dynamic robot-to-robot interaction, exemplified by boxing, remains a major challenge for fully autonomous humanoid operation. Existing adversarial policies are typically learned via self-play on a single humanoid embodiment. Although this paradigm has made significant progress, extending such capabilities to cross-embodiment scenarios remains an open challenge due to the diverse morphologies and dynamic constraints of different humanoid embodiments. To bridge this gap, we present X-Box, a hierarchical framework that decouples cross-embodiment motion tracking from adversarial strategy learning while sharing a single parameter set across all participating embodiments. The framework features a low-level morphology-aware whole-body tracker that injects skeletal topology via a graph neural network to generalize dynamic skills across diverse humanoid embodiments, and leverages a high-level policy-space response oracle (PSRO) module to learn distinct, transferable counter-strategies. Extensive experiments across four humanoid embodiments show that our method substantially improves cross-embodiment skill transfer and achieves a 97.6\\% win rate against the state-of-the-art method. Furthermore, real-world deployments on physical A3 and G1 robots confirm the framework's robustness, achieving stable, zero-fall autonomous combat despite real-world sensing occlusions. Project page: https://sites.google.com/view/x-box-humanoid.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Graph Neural Network",
+      "Robustness",
+      "Humanoid",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.40277",
+    "title": "TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2611.40277",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "13 pages, 11 figures, 4 tables [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.272819+00:00",
+    "authors": [
+      "Lurui Wang",
+      "Yilin Chen",
+      "Pengjie Xu",
+      "Zhaojun Deng"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Imitation learning efficiently reproduces expert behavior. However, embodiment-mismatched demonstrations create a gap between human data and a half-body robot. Human full-body trajectories do not transfer to the robot directly. Many recent methods hard-learn from such mismatched data. They force-fit policies and accept brittle performance. This work takes a different route. This paper proposes an end-to-end framework that bridges embodiment mismatch in imitation learning. The projection stage aligns cross-embodiment kinematics and structure and generates pseudo-expert trajectories. The training stage performs adversarial imitation learning and policy optimization on these trajectories. The procedure integrates resampling to refine data quality. It also applies terrain-parameter randomization to improve robustness and generalization. The method is evaluated in MuJoCo under multi-terrain settings. Results show stable walking, consistent foot placement, and a low fall rate.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Imitation Learning",
+      "Robustness",
+      "MuJoCo",
+      "Humanoid",
+      "Walking",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.40248",
+    "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
+    "paper_url": "https://arxiv.org/abs/2611.40248",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.333216+00:00",
+    "authors": [
+      "Jinkun Cao",
+      "Shibo Zhao",
+      "Adam Setapen",
+      "Guanya Shi",
+      "Karen Liu",
+      "Pieter Abbeel",
+      "Rocky Duan",
+      "Carmelo Sferrazza"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Whole-body motion trackers turn human motion into commands for humanoid robots, and have become a core tool for teleoperation and data collection. In this work, we present Holosoma-Tracker, an open, reproducible, and deployable whole-body tracker for the Unitree G1. Holosoma-Tracker is open, as it is trained exclusively on public motion data, about 850 hours from five datasets, and the tracker is released with its code, checkpoints, and evaluation protocol. It is reproducible, as a single fixed protocol evaluates our trackers and nine released baselines under the same conditions. It is deployable, as we evaluate it on the real robot, both under motion capture and in a teleoperation study across operators and tasks. Its local version, Holosoma-Local, supports high-throughput teleoperation with a high success rate on the tasks that we test. Its global version, Holosoma-Global, additionally observes the world pose of the robot, and, on hardware, reduces the root drift of the local trackers about tenfold with motion capture and fivefold with lidar-inertial odometry. Finally, the recipe is general, as it trains a tracker not only with PPO, but also with the off-policy FastSAC and with the world-model-based SuperMimic.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Teleoperation",
+      "Human Motion Analysis and Synthesis"
+    ],
+    "tags": [
+      "Teleoperation",
+      "Real Robot",
+      "Humanoid",
+      "Dataset",
+      "PPO",
+      "SAC",
+      "Loco-Manipulation and Whole-Body Control",
+      "Human Motion Analysis and Synthesis"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.40244",
+    "title": "QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation",
+    "paper_url": "https://arxiv.org/abs/2611.40244",
+    "project_url": "https://quadarm-vla.github.io/",
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.393443+00:00",
+    "authors": [
+      "Zhiming Xu",
+      "Xu Li",
+      "Yi Zou",
+      "Lei Zhao",
+      "Jiawei He"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-30",
+    "abstract": "Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending humanoid vision-language-action (VLA) pipelines is not straightforward, as this composite embodiment has no direct kinematic counterpart from which motion references can be retargeted. This raises two open questions: how an arm-body-coordinated whole-body controller should be derived, and how it should be bridged with a VLA policy using an appropriate action representation. Our key insight is that coordination discovery and execution can be separated. We first train a whole-body controller that discovers arm-body coordination and serves as the teleoperation interface, then re-express this coordination in a decoupled controller whose structured interface enables precise execution. We subsequently adapt a pretrained VLA to predict this interface, and the resulting system, QuadArm-VLA, reaches 91% average task progress across five mobile, contact-rich, and constrained manipulation tasks. Real-world demonstrations are available at https://quadarm-vla.github.io/. Our results provide practical guidance for acquiring coordinated motion and constructing VLA action interfaces for embodiments without a natural kinematic counterpart, and we will open-source our code to aid future research on relevant systems.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation",
+      "Teleoperation"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Teleoperation",
+      "Manipulation",
+      "Humanoid",
+      "Vision-Language",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.39991",
+    "title": "Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation",
+    "paper_url": "https://arxiv.org/abs/2611.39991",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.622673+00:00",
+    "authors": [
+      "Rajmeet Singh",
+      "Bater Makhabel"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "This paper presents a hierarchical control framework for language-guided locomotion of a small-scale bipedal robot. We address three interrelated challenges on the MicroDuck platform, a 25 cm, 800 g, 14-DOF biped actuated by Dynamixel XL330 servos with 0.60 Nm stall torque: (1) training stable walking policies under severe torque constraints using Proximal Policy Optimization (PPO) with terrain curriculum and domain randomization in MuJoCo Warp, (2) autonomous maze navigation through a decoupled two-layer architecture combining an RL-trained navigator with the walking policy, and (3) natural language and voice control via a local Large Language Model (LLM) that translates human commands into velocity primitives. The walking policy achieves a mean reward of 6.96 and generalizes to slopes up to 10 degrees. Systematic ablation studies show that removing terrain curriculum degrades reward by 34% and removing domain randomization by 22%. The trained navigation policy achieves 100% maze-solving success rate (7/7 runs, mean 43.3 s). The LLM interface maps diverse natural language commands including voice input to stable bipedal locomotion with 88% parse accuracy and 2.6 s end-to-end latency. We further document the negative result that XL330 servos are insufficient for vertical jumping. All experiments use the Battery Actuator Model (BAM) for high-fidelity servo dynamics. To our knowledge, this is the first demonstration of voice-controlled, LLM-guided hierarchical locomotion on a sub-1 kg bipedal robot.",
+    "categories": [
+      "Locomotion",
+      "Navigation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Locomotion",
+      "Navigation",
+      "Domain Randomization",
+      "MuJoCo",
+      "Biped",
+      "Walking",
+      "Large Language Model",
+      "PPO"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.39976",
+    "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
+    "paper_url": "https://arxiv.org/abs/2611.39976",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "18 pages, 6 figures, 6 tables. Revised the abstract and conclusion, clarified the three-stage training framework, and added HoloDeploy runtime measurements [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.707186+00:00",
+    "authors": [
+      "Yucheng Wang",
+      "Min Du",
+      "Liu Liu",
+      "Zhizhong Su"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained on over 2,000 hours of motion. Training required about 9,200 GPU-hours, limiting adaptation to new applications. To make large-scale tracker training more accessible, HoloMotion-1.5 introduces a three-stage framework that separates shared control, residual specialization, and global routing. Groups learn residual specialists in parallel on the same frozen generalist and evaluate only their own experts during imagined rollouts. We fix expert weights and fit a global router and gate that read only the reference. Compact streaming supports roughly five times as much motion data, over 10,000 hours. Training from prepared references is budgeted at 83 active GPU-hours, less than 1% of the previous GPU time. The tracker sets new bests on all three benchmark tracks. It achieves 90.36% success on held-out HumanTracker, highest among compared policies without global pose inputs. Full-motion XY-aligned errors on MotionChallenge are 25.88 mm on LAFAN1 and 17.66 mm on BONES-SEED, 53% and 36% below prior published bests.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Transformer",
+      "Zero-Shot",
+      "Humanoid",
+      "Benchmark",
+      "PPO",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.39503",
+    "title": "$\\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients",
+    "paper_url": "https://arxiv.org/abs/2611.39503",
+    "project_url": "https://sailab.ai/nablapo/",
+    "repository_url": "https://github.com/sailab-ai/NablaPO",
+    "comments": "26 pages, 12 figures, 29 tables. Project page: https://sailab.ai/nablapo/",
+    "code_status": "available",
+    "code_evidence": [
+      "Detected 115 source files; examples: baselines/ppo.py, baselines/shac.py, src/nablapo/cli/eval.py, src/nablapo/cli/export.py, src/nablapo/cli/setup_warp.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
+    ],
+    "code_checked_at": "2026-12-03T08:35:12.771272+00:00",
+    "authors": [
+      "Weyl Lu",
+      "Gao Zhu",
+      "Weijie Lai",
+      "Zaishuo Xia",
+      "Yubei Chen"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "Zeroth-order reinforcement learning methods such as PPO treat the simulator as a black box and require hours to days of compute for whole-body robot control, while existing first-order methods fail on contact-rich dynamics due to exploding gradients and slow differentiable simulators. We introduce NablaPO ($\\nabla$PO), a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, our GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs. Training a single policy across all 40 LAFAN1 humanoid motion clips on one GPU, NablaPO matches the plateau return of a 6-hour PPO run in 1.5 minutes (200x faster), SuperMimic's reported 3-hour score in 5.3 minutes (34x faster), and InstantTrack's 2.6-hour plateau in 17 minutes (9x faster), while achieving a higher asymptotic return (0.929 vs. 0.890) with zero falls and 2.1-7.6x lower root drift over 200 s horizons; the tracker deploys directly from simulation to a physical Unitree G1 without real-world fine-tuning. Across 16 DeepMind Control and Brax benchmarks, NablaPO reaches 80% of peak return faster than PPO on 14 of 16 tasks, achieves the highest final return on 13 of 16, and exceeds the final return of prior first-order methods on every task they were run on (SHAC: 16, AHAC: 15). The same learner acquires humanoid velocity tracking in 3 minutes, 2 kg box lifting in 10 minutes, joint joystick-and-motion control in 11 minutes, and 10-terrain traversal in 20 minutes. By collapsing multi-hour training into minutes on a single GPU, NablaPO removes the compute bottleneck in whole-body robot learning and makes systematic scaling studies practical.",
+    "categories": [
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Simulator",
+      "MuJoCo",
+      "Humanoid",
+      "Fine-tuning",
+      "Benchmark",
+      "PPO",
+      "Simulation Benchmark"
+    ],
+    "real_robot": true,
+    "open_source": true,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2611.39480",
+    "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+    "paper_url": "https://arxiv.org/abs/2611.39480",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:14.093032+00:00",
+    "authors": [
+      "Wenshuo Chen",
+      "Zhuo Chen",
+      "Honglin Chu",
+      "Shaofeng Liang",
+      "Lei Wang",
+      "Shang Gao",
+      "Jianfei Song",
+      "Shiming Li",
+      "Xiucheng Wang",
+      "Le Yang",
+      "Bowen Tian",
+      "Jiemin Wu",
+      "Songning Lai",
+      "Yutao Yue"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "Trustworthy humanoids must follow a command however it is phrased. Changes in wording or syntax can leave a physical robot stalled in place or cause a fall during simulated tracking. How can a generator preserve an action when its wording changes and alter that action when its meaning changes? STRIDE combines motion-conditioned attribution with relation-conditioned trajectory anchoring. During training, it pools token features by reconstruction sensitivity (Grad x Input) on a shared noisy motion state to align paraphrases of different lengths and word orders. At a state reached under the paired command, the student learns to match its own original-command prediction for a paraphrase (PRE) or a frozen reference model's edited-command prediction for a semantic edit (EDIT). On ECHO Lite, STRIDE raises motion embedding similarity across paraphrases (RepCos) from 0.571 to 0.835. Compared with same-input on-policy distillation under matched training, STRIDE reduces the motion distribution distance across rewordings (FID_D) by 30.0% and raises paired MuJoCo tracking completion from 91.7% to 92.9%. Adding edit anchoring raises paired left/right accuracy from 54.9% to 76.9%. On a physical Unitree G1, STRIDE crosses its forearms and walks forward under reworded commands. ECHO Lite stalls on the walking task. Inference retains the original sampler and requires no relation labels.",
+    "categories": [
+      "Physics-Based Character Animation",
+      "Locomotion"
+    ],
+    "tags": [
+      "MuJoCo",
+      "Humanoid",
+      "Walking",
+      "Distillation",
+      "Physics-Based Character Animation",
+      "Locomotion"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Physics-Based Character Animation"
+  },
+  {
+    "arxiv_id": "2611.39407",
+    "title": "A Multi-Level Multimodal Dialogue System for Humanoid Robots",
+    "paper_url": "https://arxiv.org/abs/2611.39407",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 5 figures. Accepted for publication in the proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:14.225791+00:00",
+    "authors": [
+      "Yifan Shen",
+      "Xiaoyu Mo",
+      "Peifeng Wu",
+      "Bertram E. Shi"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "Humanoid robots are promising embodiments for social tasks, such as informational support. Their human-like appearance enables them to use a variety of cues other than speech, such as gaze, gesture and expression to communicate. Properly coordinating these behaviors is important in ensuring effectiveness and avoiding the uncanny valley. Human behaviors in dialogue interactions can be explained by multi-level states driving behavior updates on different timescales. Coordination across behavior modalities and top-down modulation across levels lead to rich behavior patterns. Most dialogue systems update system behaviors at state transitions of a single level and often suffer a trade-off between responsiveness and task performance. Multi-level architectures update behavior by multiple control loops tracking states at different levels, but they often study different behavior modalities in isolation and follow a fixed turn-taking pattern independent of high-level task context. We propose a dialogue system architecture where three control loops track task, turn and speech level states to drive multimodal behaviors simultaneously. Our architecture enables flexible, task-based turn-taking patterns supported by multimodal cues signaling system states. Experiments on a mock interview task show that, compared to a state-of-the-art baseline, the proposed architecture made the robot more responsive, coordinated more natural turn-taking, and achieved better task outcome, highlighting the functional benefit of multi-level, multimodal behavior control.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Humanoid",
+      "PPO",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.39356",
+    "title": "Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport",
+    "paper_url": "https://arxiv.org/abs/2611.39356",
+    "project_url": "https://intent-aware-transport.github.io/",
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "Publication/project page: Code Coming soon"
+    ],
+    "code_checked_at": "2026-12-03T08:35:14.338849+00:00",
+    "authors": [
+      "Zhiyuan Song",
+      "Dezhi Qin",
+      "Zhihai Bi",
+      "Jinglan Xu",
+      "Kai Chen",
+      "Hang Zhao",
+      "Jun Ma"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-29",
+    "abstract": "Human-humanoid collaborative transport combines human guidance with robotic load support to alleviate the physical demands of object transport. However, human partners convey motion intent through interaction forces, which also increase their physical burden and make reliable intent inference with reduced guiding force challenging. Furthermore, the robot must translate the inferred intent into coordinated whole-body motion to achieve object translation and tilting while maintaining balance under varying payloads. To address these limitations, we propose a hierarchical learning framework for human-humanoid collaborative transport. First, we train a privileged teacher with auxiliary intent supervision using a velocity-dependent virtual-impedance model of human guidance. The teacher is then distilled via dataset aggregation into a recurrent student that generates task-level commands from proprioceptive histories alone. Second, to execute these inferred commands, we develop an object-centric whole-body controller that incorporates object-consistent kinematic guidance and load-dependent posture guidance into policy training, enabling grasp-consistent object tilting and balanced whole-body motion across varying payloads. Experimental results demonstrate improved motion tracking and task success across varying payloads, substantially reduced human guiding force during sustained transport, and versatile collaborative transport combining planar motion and object tilting in real-world tasks such as narrow-doorway traversal and container dumping. Our project page is available at: https://intent-aware-transport.github.io.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Humanoid",
+      "Dataset",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2611.38630",
+    "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
+    "paper_url": "https://arxiv.org/abs/2611.38630",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:14.666173+00:00",
+    "authors": [
+      "Jin Cheng",
+      "Fatemeh Zargarbashi",
+      "Yijiang Huang",
+      "Taerim Yoon",
+      "Stelian Coros"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-28",
+    "abstract": "Rewards for a whole-body humanoid skill are often defined by its outcome, but such rewards do not determine the intermediate motion that leads to it. A tennis return, for example, can be rewarded by where the ball lands, leaving the approach, the preparation of the swing, and the follow-through unspecified. Our goal is to use human motion data to provide a motion prior that explicitly guides the policy toward movements that are both natural and appropriate to the task at each moment. We propose Flow-Matching Motion Prior (FMP), a motion prior that guides policy training with an explicit, task-conditioned reference, obtained by projecting the robot's motion onto the data manifold of a pretrained flow-matching model. Unlike in motion tracking, no clip has to be selected or time-aligned, and unlike with adversarial and score-matching priors, the reward has an explicit reference, so it can be inspected, tuned term by term, and restricted to parts of the body. We evaluate FMP on locomotion, stylized locomotion, box carrying, and tennis, both in simulation and on a real Unitree G1 humanoid. In tennis, a single policy trained with the task-conditioned prior learns both forehand and backhand strokes, while neither an unconditional prior nor the task reward alone achieves this. All policies transfer to the robot without fine-tuning and use neither a reference motion nor the prior at deployment.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "Humanoid",
+      "Fine-tuning"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.38538",
+    "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+    "paper_url": "https://arxiv.org/abs/2611.38538",
+    "project_url": "https://juunghyeon.github.io/hold-before-you-step/",
+    "repository_url": null,
+    "comments": "8 pages, 4 figures, 2 tables. Project page and videos: https://juunghyeon.github.io/hold-before-you-step/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:14.758726+00:00",
+    "authors": [
+      "Jeonghyeon Kim",
+      "Jaesang Kim",
+      "Shinsuk Park"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-28",
+    "abstract": "In-place push recovery preserves a humanoid's task stance. Without force/torque sensors, the controller must decide whether to hold using a delayed and noisy estimate, but how much delay and error it can tolerate is unclear. We measure this information requirement on a simulated Unitree G1 by feeding a fixed hold-or-step controller the true push force, delayed and corrupted. In boundary tests, the initial loss of holdable force agreed with the pendulum rate of about 3.7 % per 10 ms; actuation delay drew on the same budget, and slow errors of 30 N were tolerated while 20 N errors on the push's time scale were not. The requirement guides an estimate that resolves the pelvis inertial measurement unit through the floating-base model, retains the joint accelerations and needs no upper-body torques; for three of four estimators, hold-entry latency predicted the normalised holdable force within 0.02 (registered tolerance 0.08). The resulting controller met its pre-registered recovery criterion against a stepping baseline with 49 % fewer steps and, on holdable pushes that both controllers recovered from, 96 % less base displacement. On the real G1, the estimate followed a load cell by 29 ms, against 57 ms for a momentum observer, and with steps disabled, the largest lateral push held per block had a median of 69 N with the hold layer, whereas without it no block held a push (12 blocks each). Disturbance estimates for balance should therefore be judged by the recovery they preserve.",
+    "categories": [
+      "Locomotion",
+      "State Estimation"
+    ],
+    "tags": [
+      "Humanoid",
+      "Push Recovery",
+      "Locomotion",
+      "State Estimation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2611.38331",
+    "title": "AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations",
+    "paper_url": "https://arxiv.org/abs/2611.38331",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-03T08:35:15.063435+00:00",
+    "authors": [
+      "Yashuai Yan",
+      "Tobias Egle",
+      "Grazia Zambella",
+      "Christian Ott",
+      "Dongheui Lee"
+    ],
+    "published": "2026-11",
+    "published_date": "2026-11-27",
+    "abstract": "This paper presents AnSER, an end-to-end reinforcement learning (RL) framework for robust bipedal locomotion that unifies footstep planning and whole-body control within a single policy. The policy jointly predicts stepping parameters, including foot placement and timing, together with leg-joint target positions. These stepping parameters are used to generate the desired foot and Divergent Component of Motion (DCM) trajectories, while a joint-level PD controller tracks the resulting motions, yielding a unified locomotion pipeline. To guide policy learning, we use the Ankle Recovery Condition (ARC), an analytical criterion derived from DCM and Center of Pressure (CoP) dynamics that identifies disturbances recoverable through CoP modulation. ARC encourages the policy to exploit ground reaction forces (GRFs) for balancing control whenever possible and to adapt foot placement and timing only when stepping becomes necessary. In addition, AnSER optimizes the footstep planning by incorporating DCM endpoints into the reward shaping, promoting rapid recovery and convergence to the desired motion. Furthermore, AnSER uses the reduced-order representations as the robot state, comprising the robot's legs and center of mass (CoM) quantities. By regulating the robot's CoM solely through leg joints, AnSER naturally permits arbitrary upper-body motions without requiring task-specific training. Extensive simulation and hardware experiments demonstrate that AnSER achieves natural and robust locomotion by exploiting GRFs to reduce unnecessary stepping, while outperforming both purely model-based and end-to-end learning baselines under challenging disturbances.",
+    "categories": [
+      "Locomotion",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Whole-Body Control",
+      "Locomotion",
+      "Biped",
+      "Humanoid",
+      "Footstep Planning",
+      "Policy Learning",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
     "arxiv_id": "2611.37799",
     "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
     "paper_url": "https://arxiv.org/abs/2611.37799",
@@ -10,7 +1860,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:18.588008+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.197120+00:00",
     "authors": [
       "Haihong Hao",
       "Hui Zhu",
@@ -58,7 +1908,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:18.706831+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.263254+00:00",
     "authors": [
       "Amir Hossain Raj",
       "Dibyendu Das",
@@ -96,7 +1946,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:18.750483+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.354326+00:00",
     "authors": [
       "Xinzhe Chen",
       "Liangming Zhao",
@@ -144,7 +1994,7 @@
     "code_evidence": [
       "Publication/project page: Code (Coming Soon"
     ],
-    "code_checked_at": "2026-11-30T20:06:18.924134+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.490643+00:00",
     "authors": [
       "Fan Lu",
       "Wentao Zhu",
@@ -180,7 +2030,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.146840+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.751922+00:00",
     "authors": [
       "Junyi Li"
     ],
@@ -217,7 +2067,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.199118+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.824267+00:00",
     "authors": [
       "Yiming Ren",
       "Yichuan Yu",
@@ -263,7 +2113,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.247534+00:00",
+    "code_checked_at": "2026-12-03T08:35:15.897496+00:00",
     "authors": [
       "Guanyu Cai",
       "Zheng Cao",
@@ -306,7 +2156,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.297680+00:00",
+    "code_checked_at": "2026-12-03T08:35:16.021983+00:00",
     "authors": [
       "Zhenyu Wei",
       "Haoyang Luo",
@@ -351,7 +2201,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.345034+00:00",
+    "code_checked_at": "2026-12-03T08:35:16.096978+00:00",
     "authors": [
       "Yibo Xia",
       "Rui Li",
@@ -388,7 +2238,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.393662+00:00",
+    "code_checked_at": "2026-12-03T08:35:16.150034+00:00",
     "authors": [
       "Zikun Zhuang",
       "Ming Lei",
@@ -427,7 +2277,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.561952+00:00",
+    "code_checked_at": "2026-12-03T08:35:16.267719+00:00",
     "authors": [
       "Jinxian Zhou",
       "Lin Wu",
@@ -475,7 +2325,7 @@
       "README: Code will be released",
       "Detected 0 source files"
     ],
-    "code_checked_at": "2026-11-30T20:06:19.757083+00:00",
+    "code_checked_at": "2026-12-03T08:35:16.450291+00:00",
     "authors": [
       "Yujia Zeng",
       "Yuxin Chen",
@@ -515,7 +2365,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:20.848191+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.021925+00:00",
     "authors": [
       "Yinglei Zhu",
       "Qin Li",
@@ -564,7 +2414,7 @@
     "code_evidence": [
       "Publication/project page: Code (Coming Soon"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.074671+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.272783+00:00",
     "authors": [
       "Shuai Yuan",
       "Yuwei Gui",
@@ -606,7 +2456,7 @@
       "Project page inspection failed: HTTPError",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.254591+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.425239+00:00",
     "authors": [
       "Xuewu Lin",
       "Jiahao Wang",
@@ -655,7 +2505,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.391803+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.537630+00:00",
     "authors": [
       "Mingkang Long",
       "Rong Su",
@@ -690,7 +2540,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.441264+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.610729+00:00",
     "authors": [
       "Rikuto Hidaka",
       "Tsung-Yuan Chen",
@@ -731,7 +2581,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.611672+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.793986+00:00",
     "authors": [
       "Chaoyue Xing",
       "Linyi Huang",
@@ -774,7 +2624,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.659067+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.878857+00:00",
     "authors": [
       "Sichen Wu",
       "Qian Sun",
@@ -816,7 +2666,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.702141+00:00",
+    "code_checked_at": "2026-12-03T08:35:18.949738+00:00",
     "authors": [
       "Zihao Li",
       "Tong Chen",
@@ -856,7 +2706,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.749855+00:00",
+    "code_checked_at": "2026-12-03T08:35:19.021065+00:00",
     "authors": [
       "Yiming Zeng",
       "Jiangyuxuan Dai",
@@ -907,7 +2757,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-30T20:06:21.803004+00:00",
+    "code_checked_at": "2026-12-03T08:35:19.097982+00:00",
     "authors": [
       "Furui Xu",
       "Weishuai Zeng",
@@ -23804,11 +25654,10 @@
     "comments": "Accepted to RSS2026",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/TeleHuman/humanoid_skateboarding",
-      "Implementation examples: rsl_rl/algorithms/amp_ppo.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 43 source files; examples: rsl_rl/algorithms/amp_ppo.py, rsl_rl/algorithms/distillation.py, rsl_rl/algorithms/ppo.py, rsl_rl/env/vec_env.py, rsl_rl/modules/actor_critic.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:12.560706+00:00",
+    "code_checked_at": "2026-12-03T08:35:22.729252+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -23864,14 +25713,13 @@
     "paper_url": "https://arxiv.org/abs/2602.02473",
     "project_url": "https://wyhuai.github.io/human-x/",
     "repository_url": "https://github.com/wyhuai/humanx",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/wyhuai/humanx",
-      "Implementation examples: xgen/xgen_editor/hoi_editor/convert_g1_motion.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 90 source files; examples: xgen/xgen_editor/hoi_editor/convert_g1_motion.py, xgen/xgen_editor/hoi_editor/convert_motion_pkl.py, xgen/xgen_editor/hoi_editor/server.py, xmimic/humanoidverse/agents/AMP/amp_ppo.py, xmimic/humanoidverse/agents/base_algo/base_algo.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:15.121231+00:00",
+    "code_checked_at": "2026-12-03T08:35:24.134333+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -23955,11 +25803,10 @@
     "comments": "Project page: https://dreamdojo-world.github.io/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/NVIDIA/DreamDojo",
-      "Implementation examples: conftest.py, sitecustomize.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 492 source files; examples: conftest.py, cosmos_predict2/__about__.py, cosmos_predict2/_src/imaginaire/attention/backends.py, cosmos_predict2/_src/imaginaire/attention/checks.py, cosmos_predict2/_src/imaginaire/attention/cudnn/checks.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:18.776300+00:00",
+    "code_checked_at": "2026-12-03T08:35:25.724396+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24134,11 +25981,10 @@
     "comments": "Project Website: https://apex-humanoid.github.io/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/apex-humanoid/APEX-humanoid",
-      "Implementation examples: source/extensions/omni.isaac.lab/omni/isaac/lab/actuators/actuator_base.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 252 source files; examples: source/extensions/omni.isaac.lab/omni/isaac/lab/actuators/actuator_base.py, source/extensions/omni.isaac.lab/omni/isaac/lab/actuators/actuator_cfg.py, source/extensions/omni.isaac.lab/omni/isaac/lab/actuators/actuator_net.py, source/extensions/omni.isaac.lab/omni/isaac/lab/actuators/actuator_pd.py, source/extensions/omni.isaac.lab/omni/isaac/lab/app/app_launcher.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:23.937521+00:00",
+    "code_checked_at": "2026-12-03T08:35:27.213649+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24281,14 +26127,13 @@
     "paper_url": "https://arxiv.org/abs/2602.04412",
     "project_url": "https://tonywang-0517.github.io/hord/",
     "repository_url": "https://github.com/hong-labs/hord",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/hong-labs/hord",
-      "Implementation examples: examples/benchmark/genesis_bench.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 107 source files; examples: examples/benchmark/genesis_bench.py, examples/benchmark/isaacgym_bench.py, examples/benchmark/isaaclab_bench.py, examples/genesis_h1.py, examples/isaacgym_complex_terrain.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:26.801635+00:00",
+    "code_checked_at": "2026-12-03T08:35:28.660134+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24377,7 +26222,7 @@
     "code_evidence": [
       "Multiple repository candidates require review: https://github.com/wty-yy/go2_rl_gym, https://github.com/wty-yy/RoboGauge, https://github.com/wty-yy/unitree_cpp_deploy"
     ],
-    "code_checked_at": "2026-11-13T01:44:27.517539+00:00",
+    "code_checked_at": "2026-12-03T08:35:30.108007+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24431,14 +26276,13 @@
     "paper_url": "https://arxiv.org/abs/2602.01515",
     "project_url": "https://humphreymunn.github.io/RAPT/",
     "repository_url": "https://github.com/humphreymunn/RAPT",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/humphreymunn/RAPT",
-      "Implementation examples: deploy/cpp/main.cpp",
-      "Completeness and reproducibility have not been verified"
+      "Detected 55 source files; examples: deploy/cpp/main.cpp, deploy/cpp/rapt_monitor.hpp, deploy/cpp/reference/anomaly_detector_fdm.h, deploy/python/rapt_monitor.py, deploy/python/replay_example.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:28.523036+00:00",
+    "code_checked_at": "2026-12-03T08:35:30.212610+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24553,11 +26397,10 @@
     "comments": "Webpage: https://sirui-xu.github.io/InterPrior/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/Sirui-Xu/InterPrior",
-      "Implementation examples: interprior/envs/base_task.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 18 source files; examples: interprior/envs/base_task.py, interprior/envs/humanoid.py, interprior/envs/task.py, interprior/envs/torch_utils.py, interprior/examples.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:34.595410+00:00",
+    "code_checked_at": "2026-12-03T08:35:31.770235+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24613,7 +26456,7 @@
     "code_evidence": [
       "Publication/project page: Code (Coming Soon"
     ],
-    "code_checked_at": "2026-11-13T01:44:37.545993+00:00",
+    "code_checked_at": "2026-12-03T08:35:33.113893+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -24724,14 +26567,13 @@
     "paper_url": "https://arxiv.org/abs/2601.16035",
     "project_url": "https://axian12138.github.io/CAT/",
     "repository_url": "https://github.com/GalaxyGeneralRobotics/Click-and-Traverse",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/GalaxyGeneralRobotics/Click-and-Traverse",
-      "Implementation examples: train_batch.py, train_dagger_batch.py, train_ppo.py, train_ppo_dagger.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 348 source files; examples: cat_ppo/constant.py, cat_ppo/envs/g1/base.py, cat_ppo/envs/g1/constants.py, cat_ppo/envs/g1/env_cat.py, cat_ppo/envs/g1/env_cat_dagger.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:38.361071+00:00",
+    "code_checked_at": "2026-12-03T08:35:33.272955+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -24754,14 +26596,14 @@
     "arxiv_id": "2601.12799",
     "title": "FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions",
     "paper_url": "https://arxiv.org/abs/2601.12799",
-    "project_url": "https://openmoss.github.io/FRoM-W1",
+    "project_url": "https://openmoss.ai/FRoM-W1/",
     "repository_url": null,
     "comments": "Project Page: https://openmoss.github.io/FRoM-W1",
     "code_status": "unknown",
     "code_evidence": [
       "Multiple repository candidates require review: https://github.com/HansZ8/RoboJuDo, https://github.com/OpenMOSS/FRoM-W1"
     ],
-    "code_checked_at": "2026-11-13T01:44:40.552899+00:00",
+    "code_checked_at": "2026-12-03T08:35:34.738942+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -24814,16 +26656,15 @@
     "arxiv_id": "2601.07718",
     "title": "Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids",
     "paper_url": "https://arxiv.org/abs/2601.07718",
-    "project_url": "https://project-instinct.github.io/hiking-in-the-wild",
+    "project_url": "https://project-instinct.github.io/hiking-in-the-wild/",
     "repository_url": "https://github.com/project-instinct/InstinctLab",
     "comments": "Project Page: https://project-instinct.github.io/hiking-in-the-wild",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/project-instinct/InstinctLab",
-      "Implementation examples: .vscode/tools/setup_vscode.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 150 source files; examples: .vscode/tools/setup_vscode.py, scripts/GMR_to_instinct.py, scripts/amass_filter.py, scripts/amass_visualize.py, scripts/instinct_rl/cli_args.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:41.210922+00:00",
+    "code_checked_at": "2026-12-03T08:35:35.395992+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -24845,16 +26686,15 @@
     "arxiv_id": "2601.07701",
     "title": "Deep Whole-body Parkour",
     "paper_url": "https://arxiv.org/abs/2601.07701",
-    "project_url": "https://project-instinct.github.io/deep-whole-body-parkour",
+    "project_url": "https://project-instinct.github.io/deep-whole-body-parkour/",
     "repository_url": "https://github.com/project-instinct/InstinctLab",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/project-instinct/InstinctLab",
-      "Implementation examples: .vscode/tools/setup_vscode.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 150 source files; examples: .vscode/tools/setup_vscode.py, scripts/GMR_to_instinct.py, scripts/amass_filter.py, scripts/amass_visualize.py, scripts/instinct_rl/cli_args.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:42.272675+00:00",
+    "code_checked_at": "2026-12-03T08:35:38.104272+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -24908,14 +26748,13 @@
     "paper_url": "https://arxiv.org/abs/2601.09031",
     "project_url": null,
     "repository_url": "https://github.com/xtli12/RGMP-S",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/xtli12/RGMP-S",
-      "Implementation examples: user_solution.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 181 source files; examples: Real-robot/RASNet.py, Real-robot/asm_sdk/group_bulk_read.py, Real-robot/asm_sdk/group_bulk_write.py, Real-robot/asm_sdk/group_sync_read.py, Real-robot/asm_sdk/group_sync_write.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:43.239385+00:00",
+    "code_checked_at": "2026-12-03T08:35:39.545218+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -24942,11 +26781,10 @@
     "comments": "12 pages, 12 figures",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/PKU-MoCCA/dextercap",
-      "Implementation examples: Dataset/generate_dataset.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 65 source files; examples: Dataset/generate_dataset.py, Dataset/visualize.py, Dataset/visualize_2bvh.py, Dataset/visualize_blender.py, HandReconstruction/Data/MocapData/Cuboid_00/config.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:44.599432+00:00",
+    "code_checked_at": "2026-12-03T08:35:40.865760+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -25147,11 +26985,10 @@
     "comments": "ICLR 2026",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/bigai-ai/LIFT-humanoid",
-      "Implementation examples: convert_jax_to_torch_nn.py, eval_in_brax.py, finetune.py, lift_configs.py, train_in_mujoco_playground.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 336 source files; examples: brax_env/brax/actuator.py, brax_env/brax/actuator_test.py, brax_env/brax/base.py, brax_env/brax/com.py, brax_env/brax/com_test.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:52.359383+00:00",
+    "code_checked_at": "2026-12-03T08:35:42.186779+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -25209,7 +27046,7 @@
     "code_evidence": [
       "Multiple repository candidates require review: https://github.com/x-robotics-lab/modular-teleop, https://github.com/x-robotics-lab/minbc"
     ],
-    "code_checked_at": "2026-11-13T01:44:53.356028+00:00",
+    "code_checked_at": "2026-12-03T08:35:43.763451+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25237,11 +27074,10 @@
     "comments": "Project page: https://jnnan.github.io/uniact/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/jnnan/uniact-code",
-      "Implementation examples: fsq.py, infer_fsq_ar.py, infer_robot.py, mujoco_utils.py, proxy.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 29 source files; examples: fsq.py, infer_fsq_ar.py, infer_robot.py, isaac_utils/maths.py, isaac_utils/rotations.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:54.379489+00:00",
+    "code_checked_at": "2026-12-03T08:35:43.888901+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25446,11 +27282,10 @@
     "comments": "https://doorman-humanoid.github.io/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/NVlabs/GR00T-VisualSim2Real",
-      "Implementation examples: gr00t/rl/agents/base_algo/base_algo.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 73 source files; examples: gr00t/rl/agents/base_algo/base_algo.py, gr00t/rl/agents/modules/data_utils.py, gr00t/rl/agents/modules/encoder_modules.py, gr00t/rl/agents/modules/modules.py, gr00t/rl/agents/modules/ppo_modules.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:56.362235+00:00",
+    "code_checked_at": "2026-12-03T08:35:45.568510+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25566,11 +27401,10 @@
     "comments": "Accepted at 28th RoboCup International Symposium",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/utra-robosoccer/unified-humanoid-getup",
-      "Implementation examples: collect_data.py, enjoy_sbx.py, export_inference.py, multi_train.py, rename_models.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 13 source files; examples: analysis/plots.ipynb, collect_data.py, enjoy_sbx.py, export_inference.py, multi_train.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:57.370108+00:00",
+    "code_checked_at": "2026-12-03T08:35:46.901125+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25598,11 +27432,10 @@
     "comments": "https://github.com/SuspensionRailway/symphony",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/SuspensionRailway/symphony",
-      "Implementation examples: symphony.py, train.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 10 source files; examples: symphony.py, symphony_ED/symphony.py, symphony_ED/train.py, symphony_S2/symphony.py, symphony_S2/train.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:44:58.854195+00:00",
+    "code_checked_at": "2026-12-03T08:35:48.346825+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25683,16 +27516,15 @@
     "arxiv_id": "2512.01996",
     "title": "Learning Sim-to-Real Humanoid Locomotion in 15 Minutes",
     "paper_url": "https://arxiv.org/abs/2512.01996",
-    "project_url": "https://younggyo.me/fastsac-humanoid",
+    "project_url": "https://younggyo.me/fastsac-humanoid/",
     "repository_url": "https://github.com/amazon-far/holosoma",
     "comments": "Project website: https://younggyo.me/fastsac-humanoid",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/amazon-far/holosoma",
-      "Implementation examples: conftest.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 766 source files; examples: conftest.py, demo_scripts/ros2_velocity_publisher.py, src/holosoma/holosoma/agents/base_algo/base_algo.py, src/holosoma/holosoma/agents/base_algo/tests/test_eval_hooks.py, src/holosoma/holosoma/agents/callbacks/base_callback.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:01.106269+00:00",
+    "code_checked_at": "2026-12-03T08:35:49.625313+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25747,14 +27579,13 @@
     "paper_url": "https://arxiv.org/abs/2512.00077",
     "project_url": null,
     "repository_url": "https://github.com/heyzbw/HuSLs",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/heyzbw/HuSLs",
-      "Implementation examples: eval.py, exp_info.py, experiment.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 71 source files; examples: algorithms/common/base_algorithm.py, algorithms/common/dataclasses.py, algorithms/common/networks.py, algorithms/ppo_jax.py, core/control_functions/base.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:02.097043+00:00",
+    "code_checked_at": "2026-12-03T08:35:51.860339+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25778,14 +27609,13 @@
     "paper_url": "https://arxiv.org/abs/2506.01046",
     "project_url": null,
     "repository_url": "https://github.com/yzwfromk/STATE-NAV",
-    "comments": "Accepted to IEEE Robotics and Automation Letters (RA-L)",
+    "comments": "Accepted to IEEE Robotics and Automation Letters (RA-L) [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/yzwfromk/STATE-NAV",
-      "Implementation examples: examples/demo_mppi/demo_map_provider.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 46 source files; examples: examples/demo_mppi/demo_map_provider.py, examples/demo_mppi/demo_mppi_tracking.py, examples/demo_mppi/demo_result_plot.py, examples/demo_mppi/flat_demo_map.py, examples/demo_mppi/global_path_publisher_node.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:03.356177+00:00",
+    "code_checked_at": "2026-12-03T08:35:53.270171+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25865,16 +27695,15 @@
     "arxiv_id": "2512.08920",
     "title": "OSMO: Open-Source Tactile Glove for Human-to-Robot Skill Transfer",
     "paper_url": "https://arxiv.org/abs/2512.08920",
-    "project_url": "https://jessicayin.github.io/osmo_tactile_glove/",
+    "project_url": "https://www.jessicayin.com/osmo_tactile_glove/",
     "repository_url": "https://github.com/jessicayin/osmo_tactile_glove",
     "comments": "Project website: https://jessicayin.github.io/osmo_tactile_glove/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/jessicayin/osmo_tactile_glove",
-      "Implementation examples: firmware/BowieGlove/Core/Inc/comms/bowie.pb.h",
-      "Completeness and reproducibility have not been verified"
+      "Detected 728 source files; examples: firmware/BowieGlove/Core/Inc/comms/bowie.pb.h, firmware/BowieGlove/Core/Inc/comms/cobs.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb_common.h, firmware/BowieGlove/Core/Inc/comms/protobuf/pb_decode.h",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:04.974273+00:00",
+    "code_checked_at": "2026-12-03T08:35:54.690176+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25961,7 +27790,7 @@
     "code_evidence": [
       "Multiple repository candidates require review: https://github.com/Z1hanW/CRISP-Real2Sim, https://github.com/Z1hanW/holosoma-crisp"
     ],
-    "code_checked_at": "2026-11-13T01:45:07.353437+00:00",
+    "code_checked_at": "2026-12-03T08:35:56.563870+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -25984,14 +27813,13 @@
     "paper_url": "https://arxiv.org/abs/2512.08500",
     "project_url": "https://jiann-li.github.io/mimic2dm/",
     "repository_url": "https://github.com/jiann-li/mimic2dm_release",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/jiann-li/mimic2dm_release",
-      "Implementation examples: mimic2dm/env/tasks/base_task.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 166 source files; examples: mimic2dm/env/tasks/base_task.py, mimic2dm/env/tasks/humanoid.py, mimic2dm/env/tasks/humanoid_amp.py, mimic2dm/env/tasks/humanoid_amp_task.py, mimic2dm/env/tasks/humanoid_amp_tracking.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:08.414234+00:00",
+    "code_checked_at": "2026-12-03T08:35:56.727274+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -26017,11 +27845,10 @@
     "comments": "Project page: https://von31.github.io/MAGNet/ ; Code: https://github.com/Von31/MAGNet-code",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/Von31/MAGNet-code",
-      "Implementation examples: demo_inference.ipynb",
-      "Completeness and reproducibility have not been verified"
+      "Detected 40 source files; examples: demo_inference.ipynb, libs/dataloaders/calc_stats.py, libs/dataloaders/collate.py, libs/dataloaders/dataclass.py, libs/dataloaders/dataset.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:16.094324+00:00",
+    "code_checked_at": "2026-12-03T08:35:58.262596+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -26045,14 +27872,13 @@
     "paper_url": "https://arxiv.org/abs/2512.00960",
     "project_url": null,
     "repository_url": "https://github.com/wenboran2002/open4dhoi_code",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected public GitHub page: https://github.com/wenboran2002/open4dhoi_code",
-      "Implementation examples: 4dhoi_annotator/app.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 538 source files; examples: 4dhoi_annotator/app.py, 4dhoi_annotator/geometry.py, 4dhoi_annotator/ivd_predictor.py, 4dhoi_annotator/solver/config.py, 4dhoi_annotator/solver/hoi_solver.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:45:18.630209+00:00",
+    "code_checked_at": "2026-12-03T08:35:59.667337+00:00",
     "authors": [],
     "published": "2025-12",
     "published_date": "2025-12-01",
@@ -26080,7 +27906,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-11-13T01:45:20.217330+00:00",
+    "code_checked_at": "2026-12-03T08:36:01.095319+00:00",
     "authors": [],
     "published": "2025-11",
     "published_date": "2025-11-01",

@@ -48,12 +48,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (351)",
+            "text": "Loco-Manipulation and Whole-Body Control (364)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/loco-manipulation-and-whole-body-control/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/loco-manipulation-and-whole-body-control/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -186,12 +190,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Manipulation (87)",
+            "text": "Manipulation (90)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/manipulation/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/manipulation/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -304,12 +312,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Teleoperation (51)",
+            "text": "Teleoperation (52)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/teleoperation/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/teleoperation/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -386,12 +398,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (272)",
+            "text": "Locomotion (293)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/locomotion/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/locomotion/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -614,12 +630,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "State Estimation (33)",
+            "text": "State Estimation (35)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/state-estimation/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/state-estimation/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -820,12 +840,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Simulation Benchmark (49)",
+            "text": "Simulation Benchmark (51)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/simulation-benchmark/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/simulation-benchmark/2026-12"
                   },
                   {
                         "text": "2026-11",
@@ -906,7 +930,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Physics-Based Character Animation (55)",
+            "text": "Physics-Based Character Animation (57)",
             "collapsed": true,
             "items": [
                   {

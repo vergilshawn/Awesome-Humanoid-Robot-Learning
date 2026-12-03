@@ -1,10 +1,11 @@
 # Manipulation
 
-**87 papers** in this category.
+**90 papers** in this category.
 
 ## Months
 
-- [2026-11](/manipulation/2026-11) (7 papers)
+- [2026-12](/manipulation/2026-12) (2 papers)
+- [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
 - [2026-08](/manipulation/2026-08) (2 papers)
@@ -36,10 +37,98 @@
 
 ## Recent Papers
 
+## 🌟 EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.03948)
+- **Project:** [Project page](https://rcl-robotics.github.io/emr-project/)
+- **Repository:** [Code](https://github.com/Beat-in-our-hearts/EMR)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 187 source files; examples: extreme_motion_retargeting/array_cache.py, extreme_motion_retargeting/contact/_segments.py, extreme_motion_retargeting/contact/anchor_depth.py, extreme_motion_retargeting/contact/anchors.py, extreme_motion_retargeting/contact/force_balance.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Zuxing Lu, Jinyi Sun, Han Zhou, Changyin Sun, Xingxing Zuo
+- **Published:** 2026-12
+- **Tags:**
+  - Motion Retargeting
+  - Locomotion
+  - Manipulation
+  - Human Demonstration
+  - Humanoid
+  - Collision
+  - Dataset
+  - Policy Learning
+
+### Summary
+
+Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second.
+
+---
+
+## DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.01123)
+- **Project:** [Project page](https://ldt29.github.io/DexIC/)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Dongting Li, Shilong Tao, Tianyi Zhang, Jie Hu, Zipeng Ye, Yuchen Xie
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - World Model
+  - Humanoid
+  - PPO
+  - Manipulation
+
+### Summary
+
+Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition.
+
+---
+
+## RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2611.41658)
+- **Project:** [Project page](https://song-kun.github.io/RAPID/)
+- **Code checked:** 2026-12-03
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Kun Song, Luyao Zhang, Wenqi Ge, Yin Zhang, Zejia Liu, Tengye Xu et al. (10 authors)
+- **Published:** 2026-11
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Vision-Language
+  - Fine-tuning
+  - Distillation
+  - Q-Learning
+
+### Summary
+
+Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades sharply under real-world distribution shifts.
+
+---
+
 ## DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.35954)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -69,7 +158,7 @@ Humanoid whole-body loco-manipulation requires scalable and physically reliable 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34884)
 - **Project:** [Project page](https://finedex.github.io/)
 - **Repository:** [Code](https://github.com/zyjOrz/FineDex)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -95,7 +184,7 @@ Dexterity is, at its core, finger-level control, yet existing dexterous manipula
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34449)
 - **Project:** [Project page](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -124,7 +213,7 @@ We present HoloBrain-0.5, a family of vision-language-action (VLA) models for ma
 ## A general-purpose safe manipulator planning framework for diverse environments without retraining
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.33721)
-- **Code checked:** 2026-11-30
+- **Code checked:** 2026-12-03
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -501,82 +590,5 @@ Learning dexterous humanoid loco-manipulation from human demonstrations requires
 ### Summary
 
 A humanoid with 5-DoF arms cannot track generic bimanual end-effector trajectories with its arms alone; pelvis and waist motion must be recruited, but which motion, and when, is not uniquely determined. On a Unitree R1 in fixed double support, the set of dynamically valid recruitment strategies (pelvis pose and waist trajectories) for a task is a diverse continuous manifold, and a deterministic regressor trained on it mode-averages into strategies valid only 35% of the time, against 52% for a conditional variational autoencoder (CVAE) and 82% for the best of 16 CVAE samples.
-
----
-
-## Q-WAM: 4-Bit Quantization of World Action Models with Action-Subspace Protection
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.33269)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Arash Akbari, Arman Akbari, Jingwu Luo, Yuhao Lei, Yi Gao, Weiwei Chen et al. (10 authors)
-- **Published:** 2026-09
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - Benchmark
-  - Diffusion
-  - Simulation Benchmark
-
-### Summary
-
-World Action Models (WAMs) jointly generate video and robot actions through iterative diffusion and perform strongly in robotic manipulation. However, their prohibitive compute and memory costs pose substantial deployment challenges.
-
----
-
-## Humanoids for Robot-Assisted Surgery: Bimanual Base Placement and Tool-Mount Optimization via Capability Maps
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.33096)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Peihan Zhang, Zekai Liang, Florian Richter, Nikita Thareja, Ryan Broderick, Shanglei Liu et al. (7 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Humanoid
-  - Manipulation
-
-### Summary
-
-Rapid advances in humanoid robotics have motivated growing interest in the application of humanoids for healthcare and clinical tasks. However, it remains unclear how close contemporary humanoids are to meeting the kinematic demands of robot-assisted laparoscopic surgery.
-
----
-
-## Praxis: Distilling Physical Interaction Priors from Egocentric Videos for Generalizable Whole-Body Manipulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.30735)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Shuliang He, Ruiyan Xu, Bo Yue, Hengming Zhang, Huayi Zhou, Shuai Wang et al. (8 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Manipulation
-  - Navigation
-  - Human Demonstration
-  - Humanoid
-  - Vision-Language
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Mobile humanoid manipulation requires both reaching a usable workspace and preserving precise hand-object interactions as object poses and contact conditions change. Learning these behaviors from limited task-specific data remains challenging.
 
 ---
