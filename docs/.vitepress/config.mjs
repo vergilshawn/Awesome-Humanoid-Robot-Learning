@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (364)",
+            "text": "Loco-Manipulation and Whole-Body Control (369)",
             "collapsed": true,
             "items": [
                   {
@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (293)",
+            "text": "Locomotion (295)",
             "collapsed": true,
             "items": [
                   {
@@ -840,7 +840,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Simulation Benchmark (51)",
+            "text": "Simulation Benchmark (52)",
             "collapsed": true,
             "items": [
                   {
@@ -930,12 +930,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Physics-Based Character Animation (57)",
+            "text": "Physics-Based Character Animation (58)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/physics-based-character-animation/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/physics-based-character-animation/2026-12"
                   },
                   {
                         "text": "2026-11",

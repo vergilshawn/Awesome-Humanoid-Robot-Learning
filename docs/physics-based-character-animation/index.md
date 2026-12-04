@@ -1,9 +1,10 @@
 # Physics-Based Character Animation
 
-**57 papers** in this category.
+**58 papers** in this category.
 
 ## Months
 
+- [2026-12](/physics-based-character-animation/2026-12) (1 papers)
 - [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
@@ -38,10 +39,40 @@
 
 ## Recent Papers
 
+## RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.06159)
+- **Project:** [Project page](https://robo-mo.github.io/)
+- **Code checked:** 2026-12-04
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Chenhui Dong, Zhipeng Wang, Haozhe Xu, Wenhao Feng, Yifei Zhao, Yanmin Zhou et al. (7 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Teleoperation
+  - World Model
+  - Humanoid
+  - Motion Prediction
+  - PPO
+  - Diffusion
+  - Physics-Based Character Animation
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation.
+
+---
+
 ## Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41517)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -66,7 +97,7 @@ Learning from human motion data has enabled diverse embodied behaviors on flat g
 ## Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39480)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -95,7 +126,7 @@ Trustworthy humanoids must follow a command however it is phrased. Changes in wo
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34519)
 - **Project:** [Project page](https://syuan8889.github.io/AGLR-project/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -560,29 +591,5 @@ General-purpose humanoid trackers can execute diverse references, but their zero
 ### Summary
 
 Text-conditioned motion generation is a promising interface for programming humanoid robots, yet current generators are often trained on human motion datasets retargeted to robot morphologies. Although such data provides rich semantic and kinematic priors, it fails to capture the nuances of whole-body tracking controllers, including balance, contact dynamics, actuation limits, and controller-specific failure modes.
-
----
-
-## PhysDrift: Bridging the Embodiment Gap in Humanoid Co-Speech Motion Generation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2606.19935)
-- **Code checked:** 2026-11-22
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Zhangzhao Liang, Xiaofen Xing, Mingyue Yang, Wenlve Zhou, Xiangmin Xu
-- **Published:** 2026-06
-- **Tags:**
-  - Humanoid
-  - Dataset
-  - Physics-Based Character Animation
-
-### Summary
-
-Humanoid robots require co-speech motions that are not only expressive and speech-aligned, but also physically executable under embodiment constraints. Existing co-speech generation pipelines are predominantly human-centric: motions are first generated in human-body representations such as SMPL-X and subsequently retargeted to humanoid robots.
 
 ---

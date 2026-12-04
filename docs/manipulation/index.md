@@ -42,7 +42,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03948)
 - **Project:** [Project page](https://rcl-robotics.github.io/emr-project/)
 - **Repository:** [Code](https://github.com/Beat-in-our-hearts/EMR)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +73,7 @@ Large-scale human motion datasets offer a scalable path toward general-purpose h
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01123)
 - **Project:** [Project page](https://ldt29.github.io/DexIC/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -100,7 +100,7 @@ Humanoid object interaction demands tightly coupled control of whole-body balanc
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41658)
 - **Project:** [Project page](https://song-kun.github.io/RAPID/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -128,7 +128,7 @@ Humanoid robots promise versatile deployment across domestic and industrial sett
 ## DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.35954)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -158,7 +158,7 @@ Humanoid whole-body loco-manipulation requires scalable and physically reliable 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34884)
 - **Project:** [Project page](https://finedex.github.io/)
 - **Repository:** [Code](https://github.com/zyjOrz/FineDex)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -184,7 +184,7 @@ Dexterity is, at its core, finger-level control, yet existing dexterous manipula
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.34449)
 - **Project:** [Project page](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -213,7 +213,7 @@ We present HoloBrain-0.5, a family of vision-language-action (VLA) models for ma
 ## A general-purpose safe manipulator planning framework for diverse environments without retraining
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.33721)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 

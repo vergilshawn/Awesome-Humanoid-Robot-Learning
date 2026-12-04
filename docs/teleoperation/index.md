@@ -31,7 +31,7 @@
 ## Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01632)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 

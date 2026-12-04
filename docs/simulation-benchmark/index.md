@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**51 papers** in this category.
+**52 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (1 papers)
+- [2026-12](/simulation-benchmark/2026-12) (2 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,12 +29,41 @@
 
 ## Recent Papers
 
+## HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
+- **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
+- **Code checked:** 2026-12-04
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Project page inspection failed: HTTPError
+- Link discovery incomplete; absence of code cannot be confirmed
+
+</details>
+
+- **Authors:** Yeongjae Choi, Woo-han Yun, Jaeho Shin, Jaehong Kim, ByungOk Han
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Benchmark
+  - Dataset
+  - Simulation Benchmark
+
+### Summary
+
+Natural-language instructions for robot manipulation can vary in behavioral specificity, from specifying only a task goal to additionally describing execution details such as hand choice or handover. This raises two questions: how well does a policy transfer across instruction granularities, and how reliably does it follow specified execution details? We introduce HuGEM, a real-world humanoid manipulation dataset containing 33,365 demonstrations across four task families.
+
+---
+
 ## 🌟 PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +91,7 @@ In the same scene and under the same command, serving different users often requ
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
 - **Project:** [Project page](https://sailab.ai/nablapo/)
 - **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -94,7 +123,7 @@ Zeroth-order reinforcement learning methods such as PPO treat the simulator as a
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.37012)
 - **Project:** [Project page](https://embodiedhuman.github.io/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -118,7 +147,7 @@ The ability to simulate humanoid agents with human-like daily behavior is a cruc
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.35752)
 - **Project:** [Project page](https://perceptive-sonic.github.io/)
-- **Code checked:** 2026-12-03
+- **Code checked:** 2026-12-04
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -559,36 +588,5 @@ Large Language Models (LLMs) are increasingly employed to orchestrate robot beha
 ### Summary
 
 This paper presents an experimental design for constructing a multimodal dataset to analyze user engagement in human-robot interaction (HRI). Prior studies have mainly relied on observable behavioral cues, with limited frameworks integrating physiological signals.
-
----
-
-## GOLEM: Modular Humanoid Autonomy Towards Electric Vehicle Battery Disassembly
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.21550)
-- **Project:** [Project page](https://golem-humanoid.github.io/)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: Code coming soon
-
-</details>
-
-- **Authors:** Max Conway, William Xie, Allen Devaraj, Yutong Zhang, Niraj Pudasaini, Mateo Feit et al. (17 authors)
-- **Published:** 2026-08
-- **Real Robot:** ✅ — Unitree H1
-- **Tags:**
-  - MPC
-  - Manipulation
-  - Navigation
-  - MuJoCo
-  - Humanoid
-  - Walking
-  - Sampling-Based
-  - Simulation Benchmark
-
-### Summary
-
-Disassembling end-of-life electric vehicle (EV) battery packs is dull and dangerous work, performed almost entirely by humans. We present GOLEM (Generalized Open Library of Embodied Modules), an end-to-end, open-source system architecture for EV battery disassembly with the Unitree H1-2 humanoid robot in which walking, manipulation, dynamic stability, navigation, and spatial memory are independent modules with abstract interfaces, so that methods are easily developed, interchanged, and compared.
 
 ---
