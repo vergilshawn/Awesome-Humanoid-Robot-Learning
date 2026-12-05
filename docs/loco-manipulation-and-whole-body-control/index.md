@@ -46,7 +46,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05833)
 - **Project:** [Project page](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -71,7 +71,7 @@ A humanoid working among people must adjust its motion as the scene changes and 
 ## Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05666)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -101,7 +101,7 @@ Humanoid robots performing contact-rich tasks must maintain motion tracking accu
 ## MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05191)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -127,7 +127,7 @@ Recent advances in multimodal motion generation and whole-body control have enab
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05294)
 - **Project:** [Project page](https://zero-tracker.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -155,7 +155,7 @@ Prevailing cross-embodiment humanoid trackers directly predict black-box joint-p
 ## QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04860)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -182,7 +182,7 @@ Equipping quadruped robots with manipulators significantly expands their operati
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04358)
 - **Project:** [Project page](https://wang-yinxi.github.io/SomaWAM/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -211,7 +211,7 @@ Humanoid loco-manipulation requires understanding whole-body motion and physical
 ## Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03218)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -236,7 +236,7 @@ Effective use of force feedback is essential for reliable humanoid manipulation 
 ## Perceptive whole-body loco-manipulation in the wild
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.00607)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -264,7 +264,7 @@ Legged manipulators have the promise to excel in unstructured environments, yet 
 ## LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01678)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -293,7 +293,7 @@ Whole-body humanoid loco-manipulation is crucial and challenging for general-pur
 ## DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01427)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -320,7 +320,7 @@ Humanoid loco-manipulation requires a robot to coordinate object manipulation wi
 ## Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.00188)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -351,7 +351,7 @@ Humanoids sent to disaster sites, remote facilities, or space habitats will need
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41803)
 - **Project:** [Project page](https://alvinyh.github.io/Art2Sim/)
 - **Repository:** [Code](https://github.com/AlvinYH/Art2Sim)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -377,7 +377,7 @@ Videos offer a scalable source of whole-body human-object interactions, yet visu
 ## WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41697)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -402,7 +402,7 @@ Humanoid robots deployed for whole-body manipulation should improve from their o
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41337)
 - **Project:** [Project page](https://symbiosis-robotics.github.io/HUMANO/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -431,7 +431,7 @@ Recent advances in vision-language-action models and whole-body control have rap
 ## Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40646)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -460,7 +460,7 @@ Humanoid robotics is advancing at an unprecedented pace, raising public expectat
 ## Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40248)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -491,7 +491,7 @@ Whole-body motion trackers turn human motion into commands for humanoid robots, 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40244)
 - **Project:** [Project page](https://quadarm-vla.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -519,7 +519,7 @@ Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39356)
 - **Project:** [Project page](https://intent-aware-transport.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -546,7 +546,7 @@ Human-humanoid collaborative transport combines human guidance with robotic load
 ## Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.37799)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -575,7 +575,7 @@ Humanoid robots hold promise for general-purpose embodied intelligence, yet thei
 ## PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.36906)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 

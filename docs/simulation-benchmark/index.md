@@ -33,7 +33,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +63,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +91,7 @@ In the same scene and under the same command, serving different users often requ
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
 - **Project:** [Project page](https://sailab.ai/nablapo/)
 - **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -123,7 +123,7 @@ Zeroth-order reinforcement learning methods such as PPO treat the simulator as a
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.37012)
 - **Project:** [Project page](https://embodiedhuman.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -147,7 +147,7 @@ The ability to simulate humanoid agents with human-like daily behavior is a cruc
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.35752)
 - **Project:** [Project page](https://perceptive-sonic.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 

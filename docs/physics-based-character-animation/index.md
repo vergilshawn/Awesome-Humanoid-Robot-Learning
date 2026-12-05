@@ -43,7 +43,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06159)
 - **Project:** [Project page](https://robo-mo.github.io/)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -72,7 +72,7 @@ Humanoid robots have made significant progress in motion control and whole-body 
 ## Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41517)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +97,7 @@ Learning from human motion data has enabled diverse embodied behaviors on flat g
 ## Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39480)
-- **Code checked:** 2026-12-04
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -499,12 +499,11 @@ Generalized robots must learn from diverse, large-scale human-object interaction
 - **Paper:** [arXiv](https://arxiv.org/abs/2508.07863)
 - **Project:** [Project page](https://beingbeyond.github.io/Being-M0.5/)
 - **Repository:** [Code](https://github.com/BeingBeyond/Being-M0.5)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-05
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected public GitHub page: https://github.com/BeingBeyond/Being-M0.5
-- Inspected repository contains no detected implementation files
+- No implementation files detected (documentation/assets only); review required
 
 </details>
 

@@ -460,9 +460,9 @@ A curated and automatically updated collection of humanoid robot learning resear
 - [Learning Motion Skills with Adaptive Assistive Curriculum Force in Humanoid Robots](https://arxiv.org/abs/2506.23125) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [A Survey of Behavior Foundation Model: Next-Generation Whole-Body Control System of Humanoid Robots](https://arxiv.org/abs/2506.20487), [code](https://github.com/yuanmingqi/awesome-bfm-papers) — `Whole-Body Control`, `Humanoid`, `Foundation Model`, `Loco-Manipulation and Whole-Body Control`
 - [TACT: Humanoid Whole-body Contact Manipulation through Deep Imitation Learning with Tactile Modality](https://arxiv.org/abs/2506.15146) — `Imitation Learning`, `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
-- [GMT: General Motion Tracking for Humanoid Whole-Body Control](https://arxiv.org/abs/2506.14770), [website](https://gmt-humanoid.github.io), [code](https://github.com/zixuan417/humanoid-general-motion-tracking) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [GMT: General Motion Tracking for Humanoid Whole-Body Control](https://arxiv.org/abs/2506.14770), [website](https://gmt-humanoid.github.io/), [code](https://github.com/zixuan417/humanoid-general-motion-tracking) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction](https://arxiv.org/abs/2506.13751), [website](https://ember-lab-berkeley.github.io/LeVERB-Website/) — `Whole-Body Control`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
-- 🌟 [KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills](https://arxiv.org/abs/2506.12851), [website](https://kungfubot.github.io), [code](https://github.com/TeleHuman/PBHC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
+- 🌟 [KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills](https://arxiv.org/abs/2506.12851), [website](https://kungfubot.github.io/), [code](https://github.com/TeleHuman/PBHC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - [From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots](https://arxiv.org/abs/2506.12779), [website](https://beingbeyond.github.io/BumbleBee/), [code](https://github.com/BeingBeyond/BumbleBee) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending](https://arxiv.org/abs/2506.09366), [website](https://psi-lab.ai/SkillBlender-web/), [code](https://github.com/Humanoid-SkillBlender/SkillBlender) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - 🌟 [SLAC: Simulation-Pretrained Latent Action Space for Whole-Body Real-World Reinforcement Learning](https://arxiv.org/abs/2506.04147), [website](https://robo-rl.github.io/), [code](https://github.com/JiahengHu/SLAC) — `Reinforcement Learning`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
@@ -684,7 +684,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 #### [2025-05](/manipulation/2025-05)
 
-- 🌟 [DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories](https://arxiv.org/abs/2505.12705), [website](https://research.nvidia.com/labs/gear/dreamgen), [code](https://github.com/nvidia/GR00T-dreams) — `Manipulation`, `Code Available`
+- 🌟 [DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories](https://arxiv.org/abs/2505.12705), [website](https://research.nvidia.com/labs/gear/dreamgen/), [code](https://github.com/nvidia/GR00T-dreams) — `Manipulation`, `Code Available`
 - 🌟 [EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video](https://arxiv.org/abs/2505.11709), [code](https://github.com/apple/ml-egodex) — `Manipulation`, `Code Available`
 
 #### [2025-03](/manipulation/2025-03)
@@ -1307,7 +1307,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 - [Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications](https://arxiv.org/abs/2508.06779) — `Navigation`
 - [LookOut: Real-World Humanoid Egocentric Navigation](https://arxiv.org/abs/2508.14466), [website](https://sites.google.com/stanford.edu/lookout) — `Navigation`, `Humanoid`
-- [INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM](https://arxiv.org/abs/2508.04931), [website](https://robo-intention.github.io) — `Humanoid`, `Navigation`
+- [INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM](https://arxiv.org/abs/2508.04931), [website](https://robo-intention.github.io/) — `Humanoid`, `Navigation`
 - [Hand-Eye Autonomous Delivery: Learning Humanoid Navigation, Locomotion and Reaching](https://arxiv.org/abs/2508.03068) — `Locomotion`, `Navigation`, `Humanoid`
 
 #### [2025-07](/navigation/2025-07)
@@ -1320,7 +1320,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 #### [2025-05](/navigation/2025-05)
 
-- 🌟 [NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance](https://arxiv.org/abs/2505.08712), [website](https://wzcai99.github.io/navigation-diffusion-policy.github.io), [code](https://github.com/wzcai99/NavDP) — `Diffusion Policy`, `Sim-to-Real`, `Navigation`, `Diffusion`, `Code Available`
+- 🌟 [NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance](https://arxiv.org/abs/2505.08712), [website](https://wzcai99.github.io/navigation-diffusion-policy.github.io/), [code](https://github.com/wzcai99/NavDP) — `Diffusion Policy`, `Sim-to-Real`, `Navigation`, `Diffusion`, `Code Available`
 
 #### [2025-03](/navigation/2025-03)
 
@@ -1643,7 +1643,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 #### [2025-06](/simulation-benchmark/2025-06)
 
 - [DualTHOR: A Dual-Arm Humanoid Simulation Platform for Contingency-Aware Planning](https://arxiv.org/abs/2506.16012), [code](https://github.com/ds199895/DualTHOR) — `Humanoid`, `Simulation Benchmark`
-- 🌟 [Learning with pyCub: A Simulation and Exercise Framework for Humanoid Robotics](https://arxiv.org/abs/2506.01756), [website](https://rustlluk.github.io/pyCub), [code](https://github.com/rustlluk/pycub) — `Humanoid`, `Simulation Benchmark`, `Code Available`
+- 🌟 [Learning with pyCub: A Simulation and Exercise Framework for Humanoid Robotics](https://arxiv.org/abs/2506.01756), [website](https://lukasrustler.cz/pyCub/), [code](https://github.com/rustlluk/pycub) — `Humanoid`, `Simulation Benchmark`, `Code Available`
 - [Humanoid World Models: Open World Foundation Models for Humanoid Robotics](https://arxiv.org/abs/2506.01182) — `World Model`, `Humanoid`, `Foundation Model`, `Simulation Benchmark`
 
 #### [2024-12](/simulation-benchmark/2024-12)
@@ -1745,7 +1745,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 #### [2025-08](/physics-based-character-animation/2025-08)
 
 - 🌟 [FARM: Frame-Accelerated Augmentation and Residual Mixture-of-Experts for Physics-Based High-Dynamic Humanoid Control](https://arxiv.org/abs/2508.19926), [code](https://github.com/Colin-Jing/FARM) — `Humanoid`, `Physics-Based Character Animation`, `Code Available`
-- [SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and RL](https://arxiv.org/abs/2508.14120), [website](https://xingxingzuo.github.io/simgen_hoi) — `Humanoid`, `Physics-Based Character Animation`
+- [SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and RL](https://arxiv.org/abs/2508.14120), [website](https://xingxingzuo.github.io/simgen_hoi/) — `Humanoid`, `Physics-Based Character Animation`
 - [Humanoid Robot Acrobatics Utilizing Complete Articulated Rigid Body Dynamics](https://arxiv.org/abs/2508.08258) — `Humanoid`, `Physics-Based Character Animation`
 
 #### [2025-07](/physics-based-character-animation/2025-07)
