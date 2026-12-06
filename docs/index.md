@@ -10,7 +10,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 - **Total Papers:** 1061
 - **Real Robot Papers:** 174
-- **Code Availability:** 221
+- **Code Availability:** 222
 - **Latest Month:** 2026-12
 
 ### Categories
@@ -498,14 +498,14 @@ A curated and automatically updated collection of humanoid robot learning resear
 - [Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills](https://arxiv.org/abs/2503.12533), [website](https://beingbeyond.github.io/being-0/) — `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
 - [Trinity: A Modular Humanoid Robot AI System](https://arxiv.org/abs/2503.08338) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities](https://arxiv.org/abs/2503.05652), [website](https://behavior-robot-suite.github.io/) — `Manipulation`, `Loco-Manipulation and Whole-Body Control`
-- 🌟 [Whole-Body Model-Predictive Control of Legged Robots with MuJoCo](https://arxiv.org/abs/2503.04613), [website](https://johnzhang3.github.io/mujoco_ilqr), [code](https://github.com/johnzhang3/mujoco_mpc_deploy) — `MuJoCo`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
+- 🌟 [Whole-Body Model-Predictive Control of Legged Robots with MuJoCo](https://arxiv.org/abs/2503.04613), [website](https://johnzhang3.github.io/mujoco_ilqr/), [code](https://github.com/johnzhang3/mujoco_mpc_deploy) — `MuJoCo`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 
 #### [2025-02](/loco-manipulation-and-whole-body-control/2025-02)
 
 - [HiFAR: Multi-Stage Curriculum Learning for High-Dynamics Humanoid Fall Recovery](https://arxiv.org/abs/2502.20061) — `Humanoid`, `Curriculum Learning`, `Loco-Manipulation and Whole-Body Control`
-- [HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit](https://arxiv.org/abs/2502.13013), [website](https://homietele.github.io/), [code](https://github.com/OpenRobotLab/OpenHomie) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- 🌟 [HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit](https://arxiv.org/abs/2502.13013), [website](https://homietele.github.io/), [code](https://github.com/OpenRobotLab/OpenHomie) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - 🌟 [Learning Getting-Up Policies for Real-World Humanoid Robots](https://arxiv.org/abs/2502.12152), [website](https://humanoid-getup.github.io/), [code](https://github.com/RunpeiDong/humanup) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
-- [Learning Humanoid Standing-up Control across Diverse Postures](https://arxiv.org/abs/2502.08378), [website](https://taohuang13.github.io/humanoid-standingup.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [Learning Humanoid Standing-up Control across Diverse Postures](https://arxiv.org/abs/2502.08378), [website](https://taohuang13.github.io/humanoid-standingup.github.io/), [code](https://github.com/OpenRobotLab/HoST) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - 🌟 [HugWBC: A Unified and General Humanoid Whole-Body Controller](https://arxiv.org/abs/2502.03206), [website](https://hugwbc.github.io/), [code](https://github.com/apexrl/HugWBC) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - 🌟 [SPARK: A Toolbox for Safe Humanoid Autonomy and Teleoperation](https://arxiv.org/abs/2502.03132), [website](https://intelligent-control-lab.github.io/spark/), [code](https://github.com/intelligent-control-lab/spark) — `Teleoperation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - [Embrace Collisions: Humanoid Shadowing for Deployable Contact-Agnostics Motions](https://arxiv.org/abs/2502.01465), [website](https://project-instinct.github.io/) — `Humanoid`, `Collision`, `Loco-Manipulation and Whole-Body Control`
@@ -690,7 +690,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 #### [2025-03](/manipulation/2025-03)
 
 - [Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation](https://arxiv.org/abs/2503.24361), [website](https://co-training.github.io/) — `Manipulation`
-- 🌟 [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734), [website](https://developer.nvidia.com/isaac/gr00t), [code](https://github.com/NVIDIA/Isaac-GR00T) — `Humanoid`, `Foundation Model`, `Manipulation`, `Code Available`
+- 🌟 [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734), [website](https://www.nvidia.com/en-us/industries/robotics/isaac-groot/), [code](https://github.com/NVIDIA/Isaac-GR00T) — `Humanoid`, `Foundation Model`, `Manipulation`, `Code Available`
 - 🌟 [Humanoid Policy ~ Human Policy](https://arxiv.org/abs/2503.13441), [website](https://human-as-robot.github.io/), [code](https://github.com/RogerQi/human-policy) — `Humanoid`, `Manipulation`, `Code Available`
 - [Humanoids in Hospitals: A Technical Study of Humanoid Surrogates for Dexterous Medical Interventions](https://arxiv.org/abs/2503.12725) — `Humanoid`, `Manipulation`
 - 🌟 [Unified Video Action Model](https://arxiv.org/abs/2503.00200), [website](https://unified-video-action-model.github.io/), [code](https://github.com/ShuangLI59/unified_video_action) — `Manipulation`, `Code Available`
@@ -1178,7 +1178,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 #### [2025-04](/locomotion/2025-04)
 
-- 🌟 [SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings](https://arxiv.org/abs/2504.20808), [website](https://bit-bots.github.io/SoccerDiffusion), [code](https://github.com/bit-bots/SoccerDiffusion) — `Humanoid`, `Diffusion`, `Locomotion`, `Code Available`
+- 🌟 [SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings](https://arxiv.org/abs/2504.20808), [website](https://bit-bots.github.io/SoccerDiffusion/), [code](https://github.com/bit-bots/SoccerDiffusion) — `Humanoid`, `Diffusion`, `Locomotion`, `Code Available`
 - 🌟 [Robust Humanoid Walking on Compliant and Uneven Terrain with Deep RL](https://arxiv.org/abs/2504.13619), [code](https://github.com/rohanpsingh/LearningHumanoidWalking) — `Humanoid`, `Walking`, `Locomotion`, `Code Available`
 - [PPF: Pre-training and Preservative Fine-tuning of Humanoid Locomotion](https://arxiv.org/abs/2504.09833) — `Locomotion`, `Humanoid`, `Pre-training`, `Fine-tuning`
 - [Spectral Normalization for Lipschitz-Constrained Policies on Learning Humanoid Locomotion](https://arxiv.org/abs/2504.08246) — `Locomotion`, `Humanoid`
@@ -1195,7 +1195,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 #### [2025-02](/locomotion/2025-02)
 
-- [Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning](https://arxiv.org/abs/2502.17219), [website](https://whole-body-loco.github.io) — `Reinforcement Learning`, `Locomotion`, `Humanoid`
+- [Humanoid Whole-Body Locomotion on Narrow Terrain via Dynamic Balance and Reinforcement Learning](https://arxiv.org/abs/2502.17219), [website](https://whole-body-loco.github.io/) — `Reinforcement Learning`, `Locomotion`, `Humanoid`
 - [Learning Humanoid Locomotion with World Model Reconstruction](https://arxiv.org/abs/2502.16230) — `Locomotion`, `World Model`, `Humanoid`
 - [VB-Com: Learning Vision-Blind Composite Humanoid Locomotion Against Deficient Perception](https://arxiv.org/abs/2502.14814), [website](https://renjunli99.github.io/vbcom.github.io/) — `Locomotion`, `Humanoid`
 - [BeamDojo: Learning Agile Humanoid Locomotion on Sparse Footholds](https://arxiv.org/abs/2502.10363), [website](https://why618188.github.io/beamdojo/) — `Locomotion`, `Humanoid`
@@ -1460,7 +1460,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 #### [2025-02](/sim-to-real/2025-02)
 
-- 🌟 [Bridging the Sim-to-Real Gap for Athletic Loco-Manipulation](https://arxiv.org/abs/2502.10894), [website](http://uan.csail.mit.edu), [code](https://github.com/nolie-rolie/athletic-loco-manipulation) — `Sim-to-Real`, `Manipulation`, `Code Available`
+- 🌟 [Bridging the Sim-to-Real Gap for Athletic Loco-Manipulation](https://arxiv.org/abs/2502.10894), [website](http://uan.csail.mit.edu/), [code](https://github.com/nolie-rolie/athletic-loco-manipulation) — `Sim-to-Real`, `Manipulation`, `Code Available`
 
 #### [2019-01](/sim-to-real/2019-01)
 
@@ -1881,12 +1881,12 @@ A curated and automatically updated collection of humanoid robot learning resear
 #### [2025-04](/human-motion-analysis-and-synthesis/2025-04)
 
 - 🌟 [HUMOTO: A 4D Dataset of Mocap Human Object Interactions](https://arxiv.org/abs/2504.10414), [website](https://jiaxin-lu.github.io/humoto/), [code](https://github.com/Jiaxin-Lu/humoto) — `Dataset`, `Human Motion Analysis and Synthesis`, `Code Available`
-- 🌟 [PICO: Reconstructing 3D People In Contact with Objects](https://arxiv.org/abs/2504.17695), [website](https://pico.is.tue.mpg.de), [code](https://github.com/alparius/pico) — `Human Motion Analysis and Synthesis`, `Code Available`
+- 🌟 [PICO: Reconstructing 3D People In Contact with Objects](https://arxiv.org/abs/2504.17695), [website](https://pico.is.tue.mpg.de/), [code](https://github.com/alparius/pico) — `Human Motion Analysis and Synthesis`, `Code Available`
 
 #### [2025-03](/human-motion-analysis-and-synthesis/2025-03)
 
 - 🌟 [FRAME: Floor-aligned Representation for Avatar Motion from Egocentric Video](https://arxiv.org/abs/2503.23094), [website](https://vcai.mpi-inf.mpg.de/projects/FRAME/), [code](https://github.com/abcamiletto/frame) — `Human Motion Analysis and Synthesis`, `Code Available`
-- 🌟 [PRIMAL Physically Reactive and Interactive Motor Model for Avatar Learning](https://arxiv.org/abs/2503.17544), [website](https://yz-cnsdqz.github.io/eigenmotion/PRIMAL), [code](https://github.com/yz-cnsdqz/primal-release) — `Human Motion Analysis and Synthesis`, `Code Available`
+- 🌟 [PRIMAL Physically Reactive and Interactive Motor Model for Avatar Learning](https://arxiv.org/abs/2503.17544), [website](https://yz-cnsdqz.github.io/eigenmotion/PRIMAL/), [code](https://github.com/yz-cnsdqz/primal-release) — `Human Motion Analysis and Synthesis`, `Code Available`
 - [ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate](https://arxiv.org/abs/2503.21268), [website](http://www.lidarhumanmotion.net/climbingcap/) — `Dataset`, `Multi-Modal`, `Human Motion Analysis and Synthesis`
 
 #### [2024-10](/human-motion-analysis-and-synthesis/2024-10)
