@@ -1,10 +1,10 @@
 # Locomotion
 
-**295 papers** in this category.
+**297 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (12 papers)
+- [2026-12](/locomotion/2026-12) (14 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,11 +43,65 @@
 
 ## Recent Papers
 
+## Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.06981)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Jonas Kiemel, Minoru Asada, Erhan Öztop, Tamim Asfour
+- **Published:** 2026-12
+- **Tags:**
+  - Safety
+  - Humanoid
+  - Vision-Language
+  - Collision
+  - Locomotion
+
+### Summary
+
+Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images.
+
+---
+
+## 🌟 Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.06920)
+- **Project:** [Project page](https://by-crux.github.io/thinking-faster/)
+- **Repository:** [Code](https://github.com/By-Crux/thinking-faster)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 83 source files; examples: appendix_page.py, build.py, code/bench/bench_g1.py, code/checks/arm3_final_tests.py, code/checks/arm3_page.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Sam Padilla
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Large Language Model
+  - PPO
+  - Locomotion
+
+### Summary
+
+Two reasons are usually given for why large language models do not control machines at the motor command level. The first is speed.
+
+---
+
 ## Autonomous Archery with a Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06032)
 - **Project:** [Project page](https://events.avisengine.com/conferences/summit26)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -70,7 +124,7 @@ This paper presents the development and evaluation of an autonomous archery syst
 ## Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05318)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +151,7 @@ Unlike model-free reinforcement learning, which relies on scalar returns, differ
 ## Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03794)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -121,7 +175,7 @@ Humanoid badminton requires more than accurate interception of an incoming shutt
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03747)
 - **Repository:** [Code](https://github.com/menloresearch/cyclotron)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -152,7 +206,7 @@ Humanoid locomotion policies trained with reinforcement learning in simulation a
 ## State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03166)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -179,7 +233,7 @@ Linkage mechanisms are commonly incorporated into humanoid robots to improve the
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03087)
 - **Project:** [Project page](https://amazon-far.github.io/safe_motion_tracking/)
 - **Repository:** [Code](https://github.com/amazon-far/safe_motion_tracking)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -207,7 +261,7 @@ Reinforcement learning has recently enabled humanoid robots to track agile refer
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03074)
 - **Project:** [Project page](https://aneeshc12.github.io/SplatSlopes/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -235,7 +289,7 @@ We aim to enable humanoid robot locomotion policies trained in simulation to gen
 ## ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02952)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -262,7 +316,7 @@ Agentic robot systems, in which multimodal large language models (MLLMs) plan an
 ## Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02168)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -288,7 +342,7 @@ This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion o
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01924)
 - **Project:** [Project page](https://jinxxo-j.github.io/TeamField/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -315,7 +369,7 @@ As a human needs collaboration to complete challenging tasks, a humanoid also ne
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01696)
 - **Repository:** [Code](https://github.com/Alice-in-oven/PoolBot)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -345,7 +399,7 @@ Humanoid robots have made rapid progress in locomotion and whole-body control, b
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01397)
 - **Project:** [Project page](https://genrobo.github.io/SOLE/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -373,7 +427,7 @@ What should a legged robot's perception tell its policy about the terrain ahead?
 ## HoloMotion-2 Technical Report
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41643)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -403,7 +457,7 @@ Achieving general purpose humanoid control requires moving beyond rigid, single 
 ## FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41600)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -432,7 +486,7 @@ Humanoid robots often come with several locomotion controllers, and distilling t
 ## RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41507)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -459,7 +513,7 @@ Despite considerable advances in robotics and foundation models, there is still 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40488)
 - **Project:** [Project page](https://sites.google.com/view/x-box-humanoid)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -484,7 +538,7 @@ High-dynamic robot-to-robot interaction, exemplified by boxing, remains a major 
 ## TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40277)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -511,7 +565,7 @@ Imitation learning efficiently reproduces expert behavior. However, embodiment-m
 ## Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39991)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -534,56 +588,5 @@ Imitation learning efficiently reproduces expert behavior. However, embodiment-m
 ### Summary
 
 This paper presents a hierarchical control framework for language-guided locomotion of a small-scale bipedal robot. We address three interrelated challenges on the MicroDuck platform, a 25 cm, 800 g, 14-DOF biped actuated by Dynamixel XL330 servos with 0.60 Nm stall torque: (1) training stable walking policies under severe torque constraints using Proximal Policy Optimization (PPO) with terrain curriculum and domain randomization in MuJoCo Warp, (2) autonomous maze navigation through a decoupled two-layer architecture combining an RL-trained navigator with the walking policy, and (3) natural language and voice control via a local Large Language Model (LLM) that translates human commands into velocity primitives.
-
----
-
-## HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.39976)
-- **Code checked:** 2026-12-06
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yucheng Wang, Min Du, Liu Liu, Zhizhong Su
-- **Published:** 2026-11
-- **Tags:**
-  - Transformer
-  - Zero-Shot
-  - Humanoid
-  - Benchmark
-  - PPO
-  - Locomotion
-
-### Summary
-
-HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained on over 2,000 hours of motion. Training required about 9,200 GPU-hours, limiting adaptation to new applications.
-
----
-
-## A Multi-Level Multimodal Dialogue System for Humanoid Robots
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.39407)
-- **Code checked:** 2026-12-06
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yifan Shen, Xiaoyu Mo, Peifeng Wu, Bertram E. Shi
-- **Published:** 2026-11
-- **Tags:**
-  - Humanoid
-  - PPO
-  - Locomotion
-
-### Summary
-
-Humanoid robots are promising embodiments for social tasks, such as informational support. Their human-like appearance enables them to use a variety of cues other than speech, such as gaze, gesture and expression to communicate.
 
 ---

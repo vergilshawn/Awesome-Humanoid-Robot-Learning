@@ -8,10 +8,10 @@ Papers with real humanoid robot deployment and experiments.
 - **Atlas:** 1 papers
 - **Booster:** 2 papers
 - **Digit:** 4 papers
-- **Figure:** 26 papers
+- **Figure:** 27 papers
 - **HRP:** 1 papers
 - **NAO:** 1 papers
-- **Unitree G1:** 108 papers
+- **Unitree G1:** 109 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 27 papers
 - **iCub:** 1 papers
@@ -20,10 +20,70 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.07435)
+- **Project:** [Project page](https://agenthoi.github.io/)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yufei Liu, Xieyuanli Chen, Zilong Zhang, Ang Li, Hainan Pan, Kaihong Huang et al. (9 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Reinforcement Learning
+  - Manipulation
+  - Humanoid
+  - Proprioception
+  - Foundation Model
+  - PPO
+  - State Estimation
+
+### Summary
+
+Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse.
+
+---
+
+## CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.06923)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhixing Zhang, Yinhuai Wang, Zixuan Zhuang, Yansong Zhang, Qihan Zhao, Jiayang He et al. (8 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Manipulation
+  - Humanoid
+  - Proprioception
+  - Distillation
+  - Residual Learning
+  - Loco-Manipulation and Whole-Body Control
+  - State Estimation
+
+### Summary
+
+Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or policy distillation, or compress visual feedback into low-frequency motion commands that may respond slowly during dynamic interactions.
+
+---
+
 ## Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05666)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -50,16 +110,17 @@ Humanoid robots performing contact-rich tasks must maintain motion tracking accu
 
 ---
 
-## HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+## 🌟 HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
-- **Code checked:** 2026-12-06
+- **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Project page inspection failed: HTTPError
-- Link discovery incomplete; absence of code cannot be confirmed
+- Detected 4 source files; examples: examples/load_dataset.py, tests/test_paper_tables.py, tools/score_results.py, tools/validate_protocol.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -83,7 +144,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04361)
 - **Project:** [Project page](https://chloeqxq.github.io/egoco/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -113,7 +174,7 @@ Two humanoids carrying a long object through unfamiliar rooms must navigate narr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04358)
 - **Project:** [Project page](https://wang-yinxi.github.io/SomaWAM/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -143,7 +204,7 @@ Humanoid loco-manipulation requires understanding whole-body motion and physical
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03747)
 - **Repository:** [Code](https://github.com/menloresearch/cyclotron)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -175,7 +236,7 @@ Humanoid locomotion policies trained with reinforcement learning in simulation a
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03074)
 - **Project:** [Project page](https://aneeshc12.github.io/SplatSlopes/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -203,7 +264,7 @@ We aim to enable humanoid robot locomotion policies trained in simulation to gen
 ## ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02952)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -230,7 +291,7 @@ Agentic robot systems, in which multimodal large language models (MLLMs) plan an
 ## Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02168)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -255,7 +316,7 @@ This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion o
 ## DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01427)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -283,7 +344,7 @@ Humanoid loco-manipulation requires a robot to coordinate object manipulation wi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41658)
 - **Project:** [Project page](https://song-kun.github.io/RAPID/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -311,7 +372,7 @@ Humanoid robots promise versatile deployment across domestic and industrial sett
 ## HoloMotion-2 Technical Report
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41643)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -341,7 +402,7 @@ Achieving general purpose humanoid control requires moving beyond rigid, single 
 ## RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41507)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -367,7 +428,7 @@ Despite considerable advances in robotics and foundation models, there is still 
 ## Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.40248)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -399,7 +460,7 @@ Whole-body motion trackers turn human motion into commands for humanoid robots, 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
 - **Project:** [Project page](https://sailab.ai/nablapo/)
 - **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -430,7 +491,7 @@ Zeroth-order reinforcement learning methods such as PPO treat the simulator as a
 ## Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39480)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -459,7 +520,7 @@ Trustworthy humanoids must follow a command however it is phrased. Changes in wo
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39356)
 - **Project:** [Project page](https://intent-aware-transport.github.io/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 

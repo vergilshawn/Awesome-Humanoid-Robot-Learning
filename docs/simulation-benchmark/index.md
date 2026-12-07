@@ -29,16 +29,17 @@
 
 ## Recent Papers
 
-## HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+## 🌟 HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
-- **Code checked:** 2026-12-06
+- **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Project page inspection failed: HTTPError
-- Link discovery incomplete; absence of code cannot be confirmed
+- Detected 4 source files; examples: examples/load_dataset.py, tests/test_paper_tables.py, tools/score_results.py, tools/validate_protocol.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -63,7 +64,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +92,7 @@ In the same scene and under the same command, serving different users often requ
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
 - **Project:** [Project page](https://sailab.ai/nablapo/)
 - **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,10 +1,10 @@
 # State Estimation
 
-**35 papers** in this category.
+**37 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (1 papers)
+- [2026-12](/state-estimation/2026-12) (3 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -23,11 +23,68 @@
 
 ## Recent Papers
 
+## AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.07435)
+- **Project:** [Project page](https://agenthoi.github.io/)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yufei Liu, Xieyuanli Chen, Zilong Zhang, Ang Li, Hainan Pan, Kaihong Huang et al. (9 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Reinforcement Learning
+  - Manipulation
+  - Humanoid
+  - Proprioception
+  - Foundation Model
+  - PPO
+  - State Estimation
+
+### Summary
+
+Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse.
+
+---
+
+## Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.07133)
+- **Code checked:** 2026-12-07
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Haizhou Wang, Yiting He, Chaoyue Xing, Cailan Ling, Yulong Fu, Daqi Liu et al. (8 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Humanoid
+  - Proprioception
+  - Policy Learning
+  - State Estimation
+  - Physics-Based Character Animation
+
+### Summary
+
+Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts adaptation to new obstacle conditions.
+
+---
+
 ## EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04361)
 - **Project:** [Project page](https://chloeqxq.github.io/egoco/)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -56,7 +113,7 @@ Two humanoids carrying a long object through unfamiliar rooms must navigate narr
 ## Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.00551)
-- **Code checked:** 2026-12-06
+- **Code checked:** 2026-12-07
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -511,62 +568,5 @@ Learning executable motions from human videos offers a scalable solution for hum
 ### Summary
 
 Text-to-motion models generate plausible human motion but do not model a robot's dynamics; whole-body tracking controllers execute robot references reliably but cannot replan an infeasible one. Recent language-to-humanoid systems bridge this gap by training.
-
----
-
-## UniPoint: Unified Point-Level Sensor Fusion for Humanoid Locomotion Across Challenging Terrains
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.23666)
-- **Project:** [Project page](https://www.youtube.com/watch?v=Rd9YyfOxvmY&feature=youtu.be)
-- **Code checked:** 2026-11-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Sicen Li, Zhen Chu, Chao Li, Qiuguo Zhu, Jun Wu
-- **Published:** 2026-09
-- **Real Robot:** ✅
-- **Tags:**
-  - Locomotion
-  - Zero-Shot
-  - Domain Randomization
-  - Humanoid
-  - Proprioception
-  - Fine-tuning
-  - State Estimation
-
-### Summary
-
-Open-world deployment requires humanoid robots to cross highly heterogeneous terrain safely, with perception that simultaneously provides wide coverage, local accuracy, and redundancy against sensor failure. Existing approaches struggle to satisfy all three: one forward depth camera or nearby height sampling covers too little; odometry-corrected elevation maps drift under aggressive motion and miss thin vertical structures; image-level encoding costs grow with camera count.
-
----
-
-## PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.23610)
-- **Repository:** [Code](https://github.com/Agibot-Spatial-Intelligence/PRIMO)
-- **Code checked:** 2026-11-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No implementation files detected (documentation/assets only); review required
-
-</details>
-
-- **Authors:** Xu Han, Angsong Li, Shaopeng Zhang, Enyu Li, Peiwen Lin, Chuang Wang et al. (8 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Sim-to-Real
-  - Locomotion
-  - Humanoid
-  - PPO
-  - State Estimation
-
-### Summary
-
-Simulation-trained humanoid proprioceptive odometry faces two transfer challenges: training trajectories generated by specific robot control policies intended for deployment cover only a limited range of motions, while sim-to-real mismatch can make unconstrained predictions unreliable. We address both with Prior-Informed Odometry from Human-Motion Tracking (PRIMO).
 
 ---
