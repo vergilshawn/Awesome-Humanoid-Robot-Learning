@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**52 papers** in this category.
+**56 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (2 papers)
+- [2026-12](/simulation-benchmark/2026-12) (6 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,12 +29,127 @@
 
 ## Recent Papers
 
+## Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
+- **Project:** [Project page](https://humanoidworld.github.io/)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Kuangji Zuo, Jiaqi Bai, Zhuoyuan Yu, Wenqi Liang, Chuhao Zhou, Bofan Lyu et al. (19 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Sim-to-Real
+  - Teleoperation
+  - Locomotion
+  - Manipulation
+  - Few-Shot
+  - Zero-Shot
+  - Humanoid
+  - Gaussian Splatting
+
+### Summary
+
+Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation.
+
+---
+
+## Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.08939)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Kaiyan Zhang, Yumin Guo, Jinrui Han, Kai Han
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Human Demonstration
+  - Humanoid
+  - Benchmark
+  - Simulation Benchmark
+
+### Summary
+
+Humanoid robots commonly learn motor skills from human motion data and adapt them to specific tasks through reinforcement learning (RL). In racket sports, robots must decide which stroke to use, when to swing, and where to position themselves based on the incoming ball.
+
+---
+
+## 🌟 Who Moved the Robot? Humanoid Datasets Remember Their Operators
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.08583)
+- **Project:** [Project page](https://unveil-humanoid-operators.github.io/)
+- **Repository:** [Code](https://github.com/unveil-humanoid-operators/UNVEIL)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 32 source files; examples: Ablation/ablation_runner.py, Ablation/configs.py, Ablation/configs_gcn.py, Ablation/gcn_ablation_runner.py, Action_Recognition/eval_action_classifier.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Sihat Afnan, Unnat Jain, Habiba Farrukh
+- **Published:** 2026-12
+- **Tags:**
+  - Whole-Body Control
+  - Teleoperation
+  - Motion Retargeting
+  - Humanoid
+  - Foundation Model
+  - Dataset
+  - Policy Learning
+  - PPO
+
+### Summary
+
+Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data for whole-body controllers and foundation models. We report a surprising property of this transform: operator movement dynamics survive retargeting.
+
+---
+
+## BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.08389)
+- **Project:** [Project page](https://daydreamer-f.github.io/BeyondContact/)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code  (coming soon
+
+</details>
+
+- **Authors:** Yusu Fang, Zhenyu Wei, Jingze Zhang, Jingya Wang, Baoxiong Jia, Siyuan Huang
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Dataset
+  - Large Language Model
+  - Simulation Benchmark
+
+### Summary
+
+Teaching humanoid robots to interact with objects is bottlenecked by data, and motion capture of human-object interaction is the most scalable source of it. Yet each demonstration records one person with one object, whereas a robot has different proportions and meets objects that differ in shape, size and parts.
+
+---
+
 ## 🌟 HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -64,7 +179,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -92,7 +207,7 @@ In the same scene and under the same command, serving different users often requ
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
 - **Project:** [Project page](https://sailab.ai/nablapo/)
 - **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -479,115 +594,5 @@ As robotic hardware and learning methods advance, humanoids need tools to perfor
 ### Summary
 
 Many physical tasks in human environments require collaboration, from assisting a partner to jointly manipulating an object. Yet, existing humanoid benchmarks largely focus on single-humanoid skills and lack evaluation of multi-humanoid collaboration under egocentric visual observations.
-
----
-
-## Traceable Human-to-Humanoid Sign Language Benchmarking
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.33354)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Ao Liu, Shengeng Tang, Lechao Cheng, Yanbin Hao, Bingkun Bao, Richang Hong
-- **Published:** 2026-09
-- **Tags:**
-  - Teleoperation
-  - Humanoid
-  - Benchmark
-  - Dataset
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-Sign data collection is costly, and teleoperation scales poorly, motivating reuse of large video corpora. Humanoid signing requires converting video-derived human motion into robot trajectories while preserving linguistic motion cues.
-
----
-
-## 🌟 Fiatlux: A Long-Horizon Benchmark for Humanoid Ladder Climbing and Light-Bulb Replacement
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.38216)
-- **Project:** [Project page](https://fiatlux-bench.github.io/)
-- **Repository:** [Code](https://github.com/haw-ai-i/fiatlux)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 121 source files; examples: auto/pipeline/run_pipeline.py, auto/pipeline/stages/stage1_shape.py, auto/pipeline/usd/urdf_to_usd.py, auto/pipeline/usd/verify_usd.py, scripts/ablate_attach_forces.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Pavel Bushuyeu, Yujin Chen, Anton Nikolaev, Brian Shu, Igor Molybog
-- **Published:** 2026-09
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Whole-Body Control
-  - Locomotion
-  - Manipulation
-  - Zero-Shot
-  - Simulator
-  - Humanoid
-  - Vision-Language
-  - Benchmark
-
-### Summary
-
-Existing benchmarks evaluate tabletop manipulation, flat-floor household activity, or humanoid locomotion and manipulation as separate task groups; none scores vertical mobility and dexterous work on a fragile payload in one long-horizon episode. We present Fiatlux, a light-bulb replacement benchmark built on NVIDIA Isaac Lab.
-
----
-
-## How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.07288)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Aulon Bajrami, Mohamed Elshamouty, Werner Kraus
-- **Published:** 2026-09
-- **Tags:**
-  - Safety
-  - Humanoid
-  - Benchmark
-  - Large Language Model
-  - Simulation Benchmark
-
-### Summary
-
-Large Language Models (LLMs) are increasingly employed to orchestrate robot behavior through natural-language interfaces, yet no benchmark exists to evaluate their reliability as safety-aware decision makers in human-humanoid collaboration. Unlike deterministic safety systems that enforce binary allow/deny decisions, LLM-based orchestrators exhibit a compliance spectrum ranging from overcompliance (refusing safe actions) to full safety violations.
-
----
-
-## Establishing a Dynamic Multimodal HRI Dataset for Engagement Analysis with a Humanoid Robot
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.03255)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Buwan Kim, Wonse Jo
-- **Published:** 2026-09
-- **Tags:**
-  - Humanoid
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-This paper presents an experimental design for constructing a multimodal dataset to analyze user engagement in human-robot interaction (HRI). Prior studies have mainly relied on observable behavioral cues, with limited frameworks integrating physiological signals.
 
 ---

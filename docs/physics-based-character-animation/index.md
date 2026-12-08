@@ -1,10 +1,10 @@
 # Physics-Based Character Animation
 
-**58 papers** in this category.
+**59 papers** in this category.
 
 ## Months
 
-- [2026-12](/physics-based-character-animation/2026-12) (1 papers)
+- [2026-12](/physics-based-character-animation/2026-12) (2 papers)
 - [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
@@ -39,11 +39,37 @@
 
 ## Recent Papers
 
+## PhysBridge: Learning Humanoid Skill Transitions to Target Motion States
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.09024)
+- **Project:** [Project page](https://us03316-1.github.io/physbridge/)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Jeong tae Lee, Seokju Lee, Jeonghyeok Lim, Doo-Yeol Koh, Kyung-Soo Kim
+- **Published:** 2026-12
+- **Tags:**
+  - Simulator
+  - Humanoid
+  - Fine-tuning
+  - Physics-Based Character Animation
+
+### Summary
+
+To execute multiple skills seamlessly, humanoid robots must be able to enter the next skill not only at its initial frame but also at arbitrary phases, such as the flight phase of a jump. This requires a bridge, a transition motion connecting two skills.
+
+---
+
 ## RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06159)
 - **Project:** [Project page](https://robo-mo.github.io/)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -72,7 +98,7 @@ Humanoid robots have made significant progress in motion control and whole-body 
 ## Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41517)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +123,7 @@ Learning from human motion data has enabled diverse embodied behaviors on flat g
 ## Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.39480)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -560,36 +586,5 @@ A humanoid has infinitely many ways to stand up from sitting while maintaining b
 ### Summary
 
 General-purpose humanoid trackers can execute diverse references, but their zero-shot coverage depends on large embodied corpora that are costly to extend. Text-to-motion generators offer scalable supervision, yet models trained on human motion or retargeted data inherit a gap between kinematic plausibility and robot executability.
-
----
-
-## 🌟 TEXEDO : Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2606.22998)
-- **Project:** [Project page](https://jianuocao.github.io/TEXEDO/)
-- **Repository:** [Code](https://github.com/JianuoCao/TEXEDO)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 57 source files; examples: generator/demo.py, generator/scripts/prepare_dataset.py, generator/texedo_generator/archs/fsq_arch.py, generator/texedo_generator/archs/language_model.py, generator/texedo_generator/archs/motion_tokenizer.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Jianuo Cao, Yuxin Chen, Yuzhen Song, Masayoshi Tomizuka, Chenran Li, Thomas Tian
-- **Published:** 2026-06
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Language-Conditioned
-  - Contact Dynamics
-  - Dataset
-  - Physics-Based Character Animation
-  - Simulation Benchmark
-
-### Summary
-
-Text-conditioned motion generation is a promising interface for programming humanoid robots, yet current generators are often trained on human motion datasets retargeted to robot morphologies. Although such data provides rich semantic and kinematic priors, it fails to capture the nuances of whole-body tracking controllers, including balance, contact dynamics, actuation limits, and controller-specific failure modes.
 
 ---

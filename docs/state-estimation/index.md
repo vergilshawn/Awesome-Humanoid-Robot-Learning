@@ -1,10 +1,10 @@
 # State Estimation
 
-**37 papers** in this category.
+**38 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (3 papers)
+- [2026-12](/state-estimation/2026-12) (4 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -23,11 +23,37 @@
 
 ## Recent Papers
 
+## Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.08611)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Kai S. Yun, Andrea Goertzen, Zeyang Li, Sunbochen Tang, Navid Azizan
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Zero-Shot
+  - Humanoid
+  - Proprioception
+  - State Estimation
+
+### Summary
+
+Humanoids have achieved highly agile whole-body movements by tracking human reference motions, yet reacting effectively to rapidly approaching threats remains a critical challenge. Boxing defense is a demanding instance of this challenge, as a humanoid must evade a punch within roughly half a second and then quickly return to a balanced stance, ready for the next attack.
+
+---
+
 ## AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.07435)
 - **Project:** [Project page](https://agenthoi.github.io/)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -56,7 +82,7 @@ Humanoid robots for general-purpose applications must handle interactions beyond
 ## Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.07133)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -84,7 +110,7 @@ Humanoid parkour requires coordinated whole-body motion and precise physical int
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04361)
 - **Project:** [Project page](https://chloeqxq.github.io/egoco/)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -113,7 +139,7 @@ Two humanoids carrying a long object through unfamiliar rooms must navigate narr
 ## Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.00551)
-- **Code checked:** 2026-12-07
+- **Code checked:** 2026-12-08
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -541,32 +567,5 @@ Differentiable simulation provides analytic gradients of robot dynamics, enablin
 ### Summary
 
 Learning executable motions from human videos offers a scalable solution for humanoid robots to acquire demonstration motions. However, existing pipelines typically first construct an explicit human motion representation and then convert it into robot motions via motion retargeting.
-
----
-
-## Sample, Simulate, Select: Physics-in-the-Loop Text-to-Motion for Humanoids Without Training
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.26420)
-- **Code checked:** 2026-11-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Raphael Memmesheimer, Sven Behnke
-- **Published:** 2026-09
-- **Tags:**
-  - Simulator
-  - Humanoid
-  - Inverse Kinematics
-  - State Estimation
-  - Physics-Based Character Animation
-  - Human Motion Analysis and Synthesis
-
-### Summary
-
-Text-to-motion models generate plausible human motion but do not model a robot's dynamics; whole-body tracking controllers execute robot references reliably but cannot replan an infeasible one. Recent language-to-humanoid systems bridge this gap by training.
 
 ---

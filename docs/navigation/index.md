@@ -1,9 +1,10 @@
 # Navigation
 
-**29 papers** in this category.
+**30 papers** in this category.
 
 ## Months
 
+- [2026-12](/navigation/2026-12) (1 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -27,6 +28,37 @@
 ---
 
 ## Recent Papers
+
+## LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.08956)
+- **Project:** [Project page](https://yangning-k.github.io/LoopVLN/)
+- **Repository:** [Code](https://github.com/Yangning-k/LoopVLN_Code)
+- **Code checked:** 2026-12-08
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Repository inspection failed (404); API and public page unavailable
+
+</details>
+
+- **Authors:** Ning Yang, Ziheng He, Jianhua Yang, Jiabing Yang, Qisen Ma, Bing Wang et al. (9 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Navigation
+  - Zero-Shot
+  - Robustness
+  - Humanoid
+  - Vision-Language
+  - Foundation Model
+  - Fine-tuning
+
+### Summary
+
+Recent agentic vision-and-language navigation (VLN) methods improve the flexibility of conventional VLN by invoking general-purpose foundation models to interpret observations, select actions, and revise routes. However, relying on the same high-level reasoner for primitive-action control requires frequent, expensive model invocations even for routine local movements.
+
+---
 
 ## X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot
 
@@ -521,28 +553,5 @@ Classical reinforcement learning (RL) methods often struggle in complex, high-di
 ### Summary
 
 Bipedal robots demonstrate potential in navigating challenging terrains through dynamic ground contact. However, current frameworks often depend solely on proprioception or use manually designed visual pipelines, which are fragile in real-world settings and complicate real-time footstep planning in unstructured environments.
-
----
-
-## LookOut: Real-World Humanoid Egocentric Navigation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2508.14466)
-- **Project:** [Project page](https://sites.google.com/stanford.edu/lookout)
-- **Code checked:** 2026-11-13
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2025-08
-- **Tags:**
-  - Navigation
-  - Humanoid
-
-### Summary
-
-The ability to predict collision-free future trajectories from egocentric observations is crucial in applications such as humanoid robotics, VR / AR, and assistive navigation. In this work, we introduce the challenging problem of predicting a sequence of future 6D head poses from an egocentric video.
 
 ---

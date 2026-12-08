@@ -1,13 +1,13 @@
 {
-  "Loco-Manipulation and Whole-Body Control": 372,
-  "Locomotion": 297,
+  "Loco-Manipulation and Whole-Body Control": 377,
+  "Locomotion": 300,
   "Manipulation": 90,
-  "Physics-Based Character Animation": 58,
-  "Simulation Benchmark": 52,
+  "Physics-Based Character Animation": 59,
+  "Simulation Benchmark": 56,
   "Teleoperation": 52,
-  "State Estimation": 37,
+  "State Estimation": 38,
   "Hardware Design": 34,
   "Human Motion Analysis and Synthesis": 33,
-  "Navigation": 29,
+  "Navigation": 30,
   "Sim-to-Real": 14
 }

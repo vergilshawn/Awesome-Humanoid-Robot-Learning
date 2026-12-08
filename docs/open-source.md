@@ -5,8 +5,15 @@ Code availability grouped by inspection status. Source-file detection does not v
 ## Unverified / 未核验 (0)
 
 
-## No project/code link found / 未发现项目或代码链接 (542)
+## No project/code link found / 未发现项目或代码链接 (548)
 
+- [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355) — `Reinforcement Learning`, `Motion Retargeting`, `Locomotion`, `Manipulation`, `Humanoid`, `Gait`
+- [A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots](https://arxiv.org/abs/2612.11214) — `Humanoid`, `Locomotion`
+- [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940) — `Sim-to-Real`, `Locomotion`, `Manipulation`, `Zero-Shot`, `Humanoid`, `Proprioception`
+- [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702) — `Manipulation`, `Human Demonstration`, `Humanoid`, `Trajectory Optimization`, `Collision`, `Sampling-Based`
+- [Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot](https://arxiv.org/abs/2612.09601) — `Domain Randomization`, `Real Robot`, `Humanoid`, `Friction`, `Collision`, `Locomotion`
+- [Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports](https://arxiv.org/abs/2612.08939) — `Reinforcement Learning`, `Human Demonstration`, `Humanoid`, `Benchmark`, `Simulation Benchmark`
+- [Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense](https://arxiv.org/abs/2612.08611) — `Reinforcement Learning`, `Zero-Shot`, `Humanoid`, `Proprioception`, `State Estimation`
 - [Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour](https://arxiv.org/abs/2612.07133) — `Locomotion`, `Humanoid`, `Proprioception`, `Policy Learning`, `State Estimation`, `Physics-Based Character Animation`
 - [Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety](https://arxiv.org/abs/2612.06981) — `Safety`, `Humanoid`, `Vision-Language`, `Collision`, `Locomotion`
 - [AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments](https://arxiv.org/abs/2612.06980) — `Reinforcement Learning`, `Whole-Body Control`, `Manipulation`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
@@ -23,7 +30,6 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain](https://arxiv.org/abs/2612.02168) — `Locomotion`, `Humanoid`, `Walking`, `Real Robot`
 - [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607) — `Teleoperation`, `Locomotion`, `Manipulation`, `Humanoid`, `Foundation Model`, `Adaptive Control`
 - [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) — `Sim-to-Real`, `Teleoperation`, `Locomotion`, `Manipulation`, `Zero-Shot`, `Domain Randomization`
-- [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) — `Sim-to-Real`, `Teleoperation`, `Humanoid`, `PPO`
 - [DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.01427) — `Manipulation`, `Humanoid`, `Proprioception`, `Flow Matching`, `Loco-Manipulation and Whole-Body Control`, `Real Robot`
 - [Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot](https://arxiv.org/abs/2612.00551) — `Humanoid`, `State Estimation`
 - [Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads](https://arxiv.org/abs/2612.00188) — `Whole-Body Control`, `Locomotion`, `Manipulation`, `Humanoid`, `Walking`, `Fine-tuning`
@@ -550,8 +556,12 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Legged Robot State-Estimation Through Combined Forward Kinematic and Preintegrated Contact Factors](https://arxiv.org/abs/1712.05873) — `State Estimation`
 - [The invariant extended Kalman filter as a stable observer](https://arxiv.org/abs/1410.1465) — `State Estimation`
 
-## Project page only / 项目页未发现仓库 (170)
+## Project page only / 项目页未发现仓库 (173)
 
+- [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498), [website](https://humanoidworld.github.io/) — `Sim-to-Real`, `Teleoperation`, `Locomotion`, `Manipulation`, `Few-Shot`, `Zero-Shot`
+- [MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects](https://arxiv.org/abs/2612.10181), [website](https://muscleman-robot.github.io/) — `Whole-Body Control`, `Manipulation`, `Humanoid`, `Fine-tuning`, `Loco-Manipulation and Whole-Body Control`
+- [SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control](https://arxiv.org/abs/2612.09664), [website](https://chongyang-99.github.io/SparseToBody/) — `Whole-Body Control`, `Manipulation`, `MuJoCo`, `Biped`, `Humanoid`, `Inverse Kinematics`
+- [PhysBridge: Learning Humanoid Skill Transitions to Target Motion States](https://arxiv.org/abs/2612.09024), [website](https://us03316-1.github.io/physbridge/) — `Simulator`, `Humanoid`, `Fine-tuning`, `Physics-Based Character Animation`
 - [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](https://arxiv.org/abs/2612.07435), [website](https://agenthoi.github.io/) — `Reinforcement Learning`, `Manipulation`, `Humanoid`, `Proprioception`, `Foundation Model`, `PPO`
 - [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159), [website](https://robo-mo.github.io/) — `Teleoperation`, `World Model`, `Humanoid`, `Motion Prediction`, `PPO`, `Diffusion`
 - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032), [website](https://events.avisengine.com/conferences/summit26) — `Humanoid`, `Locomotion`
@@ -657,7 +667,6 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [CWI: Composite Humanoid Whole-Body Imitation System for Loco-manipulation](https://arxiv.org/abs/2606.27676), [website](https://cwi-ral.github.io/CWI-RAL-Webpage/) — `Whole-Body Control`, `Teleoperation`, `Locomotion`, `Manipulation`, `Humanoid`, `Walking`
 - [HumanoidUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2606.27239), [website](https://arxiv.org/abs/2605.03452) — `Whole-Body Control`, `Teleoperation`, `Locomotion`, `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots](https://arxiv.org/abs/2606.26425), [website](https://www.youtube.com/playlist?list=PLJK5CTyotYqsfgfnXb-09YNFeBose6uEY) — `Whole-Body Control`, `Locomotion`, `Manipulation`, `Humanoid`, `Walking`, `PPO`
-- [Stubborn: A Streamlined and Unified Reinforcement Learning Framework for Robust Motion Tracking and Fall Recovery for Humanoids](https://arxiv.org/abs/2606.12814), [website](https://aislab-sustech.github.io/Stubborn/) — `Reinforcement Learning`, `Robustness`, `Humanoid`, `Actor-Critic`, `Locomotion`
 - [GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains](https://arxiv.org/abs/2606.10449), [website](https://guide-walk.github.io/GuideWalk/) — `Reinforcement Learning`, `Locomotion`, `Navigation`, `Robustness`, `Humanoid`, `Distillation`
 - [VAIC: Vision-Guided Humanoid Agile Object Interaction Control via Decoupled Commands](https://arxiv.org/abs/2606.09286), [website](https://vaic-humanoid.github.io/) — `Humanoid`, `Proprioception`, `Distillation`, `Locomotion`
 - [PTDL:Multi-Terrain Fall Recovery via Phase-Terrain Decoupled Learning](https://arxiv.org/abs/2606.08922), [website](https://vsislab.github.io/UniReLo/) — `Locomotion`, `Humanoid`, `Walking`, `Proprioception`, `State Estimation`
@@ -666,8 +675,8 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos](https://arxiv.org/abs/2605.23762), [website](https://gepetto.github.io/robot-motion/ddr/) — `Imitation Learning`, `Simulator`, `Humanoid`, `Sampling-Based`, `Locomotion`
 - [Learning Humanoid Navigation from Human Data](https://arxiv.org/abs/2604.00416), [website](https://egonav.weizhuowang.com/) — `Navigation`, `Zero-Shot`, `Humanoid`, `Walking`, `Diffusion`, `Locomotion`
 - [ZeroWBC: Learning Natural Visuomotor Humanoid Control Directly from Human Egocentric Video](https://arxiv.org/abs/2603.09170), [website](https://zerowbc.github.io/) — `Whole-Body Control`, `Teleoperation`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
+- [X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation](https://arxiv.org/abs/2603.03733), [website](https://x-loco-humanoid.github.io/) — `Locomotion`, `Humanoid`, `Distillation`
 - [SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating](https://arxiv.org/abs/2603.23983), [website](https://hanbyelcho.info/safeflow/) — `Whole-Body Control`, `Safety`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
-- [LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations](https://arxiv.org/abs/2602.21723), [website](https://yzhu.io/preprint/humanoid2026lessmimic/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations](https://arxiv.org/abs/2602.06643), [website](https://humanoid-manipulation-interface.github.io/) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Embodiment-Aware Generalist Specialist Distillation for Unified Humanoid Whole-Body Control](https://arxiv.org/abs/2602.02960), [website](https://eagle-wbc.github.io/) — `Whole-Body Control`, `Humanoid`, `Distillation`, `Loco-Manipulation and Whole-Body Control`
 - [TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour](https://arxiv.org/abs/2602.02331), [website](https://ttt-parkour.github.io/) — `Loco-Manipulation and Whole-Body Control`
@@ -675,9 +684,9 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [A Closed-Form Geometric Retargeting Solver for Upper Body Humanoid Robot Teleoperation](https://arxiv.org/abs/2602.01632), [website](https://sew-mimic.com/) — `Teleoperation`, `Humanoid`
 - [ECO: Energy-Constrained Optimization with Reinforcement Learning for Humanoid Walking](https://arxiv.org/abs/2602.06445), [website](https://sites.google.com/view/eco-humanoid) — `Reinforcement Learning`, `Humanoid`, `Walking`, `Locomotion`
 - [Gait-Adaptive Perceptive Humanoid Locomotion with Real-Time Under-Base Terrain Reconstruction](https://arxiv.org/abs/2512.07464), [website](https://ga-phl.github.io/) — `Locomotion`, `Humanoid`, `Gait`
-- [Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2511.11218), [website](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning/) — `Reinforcement Learning`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots](https://arxiv.org/abs/2511.03996), [website](https://humanoid-kick.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System](https://arxiv.org/abs/2511.02832), [website](https://twist-data.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations](https://arxiv.org/abs/2511.00153), [website](https://egocentric-manipulation-interface.github.io/) — `Manipulation`, `Human Demonstration`
 - [SoftMimic: Learning Compliant Whole-body Control from Examples](https://arxiv.org/abs/2510.17792), [website](https://gmargo11.github.io/softmimic/) — `Whole-Body Control`, `Loco-Manipulation and Whole-Body Control`
 - [Learning a Vision-Based Footstep Planner for Hierarchical Walking Control](https://arxiv.org/abs/2510.12215), [website](https://chanwookim971024.github.io/PioneeR/) — `Walking`, `Locomotion`
 - [Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation](https://arxiv.org/abs/2510.08807), [website](https://humanoideveryday.github.io/) — `Manipulation`, `Humanoid`, `Dataset`, `Simulation Benchmark`
@@ -723,9 +732,11 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Hierarchical visuomotor control of humanoids](https://arxiv.org/abs/1811.09656), [website](https://www.youtube.com/watch?v=7GISvfbykLE&feature=youtu.be) — `Humanoid`, `Physics-Based Character Animation`
 - [Learning Symmetric and Low-energy Locomotion](https://arxiv.org/abs/1801.08093), [website](https://www.youtube.com/watch?v=zkH90rU-uew&feature=youtu.be) — `Locomotion`, `Physics-Based Character Animation`
 
-## Coming soon / 代码待发布 (55)
+## Coming soon / 代码待发布 (60)
 
+- [BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects](https://arxiv.org/abs/2612.08389), [website](https://daydreamer-f.github.io/BeyondContact/) — `Humanoid`, `Dataset`, `Large Language Model`, `Simulation Benchmark`
 - [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294), [website](https://zero-tracker.github.io/) — `Transformer`, `Zero-Shot`, `Humanoid`, `Compliant Control`, `Admittance Control`, `Impact`
+- [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632), [website](https://bigdraw.github.io/ReEnact/) — `Sim-to-Real`, `Teleoperation`, `Humanoid`, `PPO`
 - [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) — `World Model`, `Robustness`, `Humanoid`, `Foundation Model`, `Benchmark`, `Behavior Cloning`
 - [Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2611.39356), [website](https://intent-aware-transport.github.io/) — `Whole-Body Control`, `Humanoid`, `Dataset`, `PPO`, `Loco-Manipulation and Whole-Body Control`, `Real Robot`
 - [Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model](https://arxiv.org/abs/2611.35752), [website](https://perceptive-sonic.github.io/) — `Humanoid`, `Foundation Model`, `Distillation`, `Dataset`, `PPO`, `Simulation Benchmark`
@@ -766,12 +777,15 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Learning Context-Aware Motion Priors for Humanoid Control](https://arxiv.org/abs/2608.03234) — `Humanoid`, `Dataset`, `Policy Learning`, `Locomotion`
 - [SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction](https://arxiv.org/abs/2606.27581), [website](https://ericcsr.github.io/scenebot/) — `Locomotion`, `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [WT-UMI: Tactile-based Whole-Body Manipulation via Force-Supervised Contact-Aware Planning](https://arxiv.org/abs/2606.13232), [website](https://wt-umi.github.io/WTUMI/) — `Teleoperation`, `Manipulation`, `Human Demonstration`, `Humanoid`, `Admittance Control`, `Loco-Manipulation and Whole-Body Control`
+- [Stubborn: A Streamlined and Unified Reinforcement Learning Framework for Robust Motion Tracking and Fall Recovery for Humanoids](https://arxiv.org/abs/2606.12814), [website](https://aislab-sustech.github.io/Stubborn/) — `Reinforcement Learning`, `Robustness`, `Humanoid`, `Actor-Critic`, `Locomotion`
 - [Bionic Human-Motion Style Transfer for Physically Executable Whole-Body Control of Humanoid Robots](https://arxiv.org/abs/2606.03536), [website](https://huangtc233.github.io/bionic-style-transfer/) — `Whole-Body Control`, `Humanoid`, `Gait`, `Diffusion`, `Loco-Manipulation and Whole-Body Control`
 - [Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots](https://arxiv.org/abs/2606.03476), [website](https://huangtc233.github.io/human2humanoid_website/) — `Imitation Learning`, `Teleoperation`, `Motion Retargeting`, `Humanoid`, `GAN`, `Real Robot`
 - [MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control](https://arxiv.org/abs/2605.26006), [website](https://binlee26.github.io/MIND_page/) — `Humanoid`, `Diffusion`, `Physics-Based Character Animation`
 - [Learning to Evolve: Multi-modal Interactive Fields for Robust Humanoid Navigation in Dynamic Environments](https://arxiv.org/abs/2605.21935), [website](https://ziya-jiang.github.io/MIF-homepage/) — `Locomotion`, `Manipulation`, `Navigation`, `Safety`, `Humanoid`, `Gait`
+- [LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations](https://arxiv.org/abs/2602.21723), [website](https://yzhu.io/publication/humanoid2026neurips/), [code](https://github.com/Yutang-Lin/LessMimic) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [WHOLE: World-Grounded Hand-Object Lifted from Egocentric Videos](https://arxiv.org/abs/2602.22209), [website](https://judyye.github.io/whole-www/) — `Human Motion Analysis and Synthesis`
 - [Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary](https://arxiv.org/abs/2511.22963), [website](https://humanoidlla.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- [Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2511.11218), [website](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning/) — `Reinforcement Learning`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning](https://arxiv.org/abs/2511.06371), [website](https://ahc-humanoid.github.io/) — `Humanoid`, `Fine-tuning`, `Distillation`, `Loco-Manipulation and Whole-Body Control`
 - [Traversing Narrow Paths: A Two-Stage RL Framework for Robust and Safe Humanoid Walking](https://arxiv.org/abs/2508.20661), [website](https://huangtc233.github.io/Traversing-the-Narrow-Path/) — `Humanoid`, `Walking`, `Locomotion`
 - [SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and RL](https://arxiv.org/abs/2508.14120), [website](https://xingxingzuo.github.io/simgen_hoi/) — `Humanoid`, `Physics-Based Character Animation`
@@ -816,8 +830,10 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [Learning Humanoid Standing-up Control across Diverse Postures](https://arxiv.org/abs/2502.08378), [website](https://taohuang13.github.io/humanoid-standingup.github.io/), [code](https://github.com/OpenRobotLab/HoST) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Taming Diffusion Probabilistic Models for Character Control](https://arxiv.org/abs/2404.15121), [website](https://aiganimation.github.io/CAMDM/), [code](https://github.com/AIGAnimation/CAMDM) — `Diffusion`, `Human Motion Analysis and Synthesis`
 
-## Implementation detected (completeness unverified) / 已检测到实现，完整性未核验 (224)
+## Implementation detected (completeness unverified) / 已检测到实现，完整性未核验 (226)
 
+- 🌟 [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741), [website](https://yuewangwe.github.io/WE-Dream/), [code](https://github.com/YueWangWE/WE-Dream) — `Whole-Body Control`, `Humanoid`, `Foundation Model`, `Benchmark`, `Dataset`, `Loco-Manipulation and Whole-Body Control`
+- 🌟 [Who Moved the Robot? Humanoid Datasets Remember Their Operators](https://arxiv.org/abs/2612.08583), [website](https://unveil-humanoid-operators.github.io/), [code](https://github.com/unveil-humanoid-operators/UNVEIL) — `Whole-Body Control`, `Teleoperation`, `Motion Retargeting`, `Humanoid`, `Foundation Model`, `Dataset`
 - 🌟 [Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics](https://arxiv.org/abs/2612.06920), [website](https://by-crux.github.io/thinking-faster/), [code](https://github.com/By-Crux/thinking-faster) — `Humanoid`, `Large Language Model`, `PPO`, `Locomotion`, `Code Available`
 - 🌟 [HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026), [website](https://scholarchoi-yjchoi.github.io/HuGEM/), [code](https://github.com/scholarchoi-yjchoi/HuGEM) — `Manipulation`, `Humanoid`, `Benchmark`, `Dataset`, `Simulation Benchmark`, `Real Robot`
 - 🌟 [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948), [website](https://rcl-robotics.github.io/emr-project/), [code](https://github.com/Beat-in-our-hearts/EMR) — `Motion Retargeting`, `Locomotion`, `Manipulation`, `Human Demonstration`, `Humanoid`, `Collision`
@@ -1043,8 +1059,9 @@ Code availability grouped by inspection status. Source-file detection does not v
 - 🌟 [AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control](https://arxiv.org/abs/2104.02180), [website](https://xbpeng.github.io/projects/AMP/index.html), [code](https://github.com/xbpeng/DeepMimic) — `Physics-Based Character Animation`, `Code Available`
 - 🌟 [DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills](https://arxiv.org/abs/1804.02717), [website](https://xbpeng.github.io/projects/DeepMimic/index.html), [code](https://github.com/xbpeng/DeepMimic) — `Reinforcement Learning`, `Physics-Based Character Animation`, `Code Available`
 
-## Needs review / 访问失败或证据不足 (48)
+## Needs review / 访问失败或证据不足 (47)
 
+- [LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.08956), [website](https://yangning-k.github.io/LoopVLN/), [code](https://github.com/Yangning-k/LoopVLN_Code) — `Navigation`, `Zero-Shot`, `Robustness`, `Humanoid`, `Vision-Language`, `Foundation Model`
 - [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449), [website](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/) — `Manipulation`, `Zero-Shot`, `Humanoid`, `Vision-Language`, `Benchmark`, `Diffusion`
 - [Fast and Accurate Body Estimation in Pixels, World Space and Scenes](https://arxiv.org/abs/2611.25801), [website](https://www.jinkuncao.com/FAB/) — `Humanoid`, `Benchmark`, `State Estimation`
 - [DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control](https://arxiv.org/abs/2611.09605), [website](https://robbyant-research.github.io/DKWBC/) — `Whole-Body Control`, `Humanoid`, `Dataset`, `PPO`, `Loco-Manipulation and Whole-Body Control`, `Simulation Benchmark`
@@ -1060,7 +1077,6 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [SPRINT: Efficient Spectral Priors for Humanoid Athletic Sprints](https://arxiv.org/abs/2605.28549), [website](https://anonymous.4open.science/w/SPRINT-138A/) — `Sim-to-Real`, `Locomotion`, `Zero-Shot`, `Humanoid`, `Gait`
 - [QuietWalk: Physics-Informed Reinforcement Learning for Ground Reaction Force-Aware Humanoid Locomotion Under Diverse Footwear](https://arxiv.org/abs/2604.23702), [website](http://generalization.We) — `Reinforcement Learning`, `Locomotion`, `Humanoid`, `Contact Dynamics`, `Impact`, `Dataset`
 - [RoSHI: Large-scale Motion Imitation in Humanoid Robots via World Models](https://arxiv.org/abs/2604.07331), [website](https://roshi-mocap.github.io/) — `World Model`, `Humanoid`, `Locomotion`
-- [X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation](https://arxiv.org/abs/2603.03733), [website](https://x-loco-humanoid.github.io/) — `Locomotion`, `Humanoid`, `Distillation`
 - [ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2603.03279), [website](https://ultra-humanoid.github.io/) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Learning Soccer Skills for Humanoid Robots:   A Progressive Perception-Action Framework](https://arxiv.org/abs/2602.05310), [website](https://soccer-humanoid.github.io/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion](https://arxiv.org/abs/2602.00678), [website](https://robogauge.github.io/complete/) — `Sim-to-Real`, `Locomotion`
@@ -1070,7 +1086,6 @@ Code availability grouped by inspection status. Source-file detection does not v
 - [CRISP: Contact-Guided Real2Sim from Monocular Video with Planar Scene Primitives](https://arxiv.org/abs/2512.14696), [website](https://crisp-real2sim.github.io/CRISP-Real2Sim/) — `Physics-Based Character Animation`
 - [Unified Humanoid Fall-Safety Policy from a Few Demonstrations](https://arxiv.org/abs/2511.07407), [website](https://firm2025.github.io/), [code](https://github.com/LeCAR-Lab/FIRM) — `Safety`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction](https://arxiv.org/abs/2511.04679), [website](https://gentle-humanoid.axell.top/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
-- [EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations](https://arxiv.org/abs/2511.00153), [website](https://egocentric-manipulation-interface.github.io) — `Manipulation`, `Human Demonstration`
 - [VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation](https://arxiv.org/abs/2509.20322), [website](https://visualmimic.github.io/) — `Manipulation`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Towards Proprioception-Aware Embodied Planning for Dual-Arm Humanoid Robots](https://arxiv.org/abs/2510.07882), [website](https://anonymous.4open.science/r/DualTHOR-5F3B) — `Humanoid`, `Proprioception`, `Manipulation`
 - [HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos](https://arxiv.org/abs/2509.16757), [website](https://hdmi-humanoid.github.io/) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
