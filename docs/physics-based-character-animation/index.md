@@ -43,7 +43,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09024)
 - **Project:** [Project page](https://us03316-1.github.io/physbridge/)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -69,7 +69,7 @@ To execute multiple skills seamlessly, humanoid robots must be able to enter the
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06159)
 - **Project:** [Project page](https://robo-mo.github.io/)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +98,7 @@ Humanoid robots have made significant progress in motion control and whole-body 
 ## Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.41517)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 

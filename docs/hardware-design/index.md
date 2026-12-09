@@ -447,7 +447,7 @@ CYJ Hand-0 is a 21-DOF humanoid dexterous hand featuring a hybrid tendon-driven 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2507.03227)
 - **Project:** [Project page](https://byte-dexter.github.io/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -471,7 +471,7 @@ Replicating human--level dexterity remains a fundamental robotics challenge, req
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2506.20343)
 - **Project:** [Project page](https://haraduka.github.io/pinn-body-schema/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 

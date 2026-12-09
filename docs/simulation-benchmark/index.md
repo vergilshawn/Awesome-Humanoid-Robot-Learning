@@ -33,7 +33,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +63,7 @@ Humanoid robots need to coordinate locomotion, posture, and dexterous hand actio
 ## Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08939)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +91,7 @@ Humanoid robots commonly learn motor skills from human motion data and adapt the
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08583)
 - **Project:** [Project page](https://unveil-humanoid-operators.github.io/)
 - **Repository:** [Code](https://github.com/unveil-humanoid-operators/UNVEIL)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -122,11 +122,12 @@ Human-to-humanoid motion retargeting is the central operation in teleoperation d
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08389)
 - **Project:** [Project page](https://daydreamer-f.github.io/BeyondContact/)
-- **Code checked:** 2026-12-08
+- **Repository:** [Code](https://github.com/Daydreamer-f/BeyondContact)
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Publication/project page: Code  (coming soon
+- No implementation files detected (documentation/assets only); review required
 
 </details>
 
@@ -149,7 +150,7 @@ Teaching humanoid robots to interact with objects is bottlenecked by data, and m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -179,7 +180,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 

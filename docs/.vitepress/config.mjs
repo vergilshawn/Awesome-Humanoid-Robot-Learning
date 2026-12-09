@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (377)",
+            "text": "Loco-Manipulation and Whole-Body Control (382)",
             "collapsed": true,
             "items": [
                   {
@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (300)",
+            "text": "Locomotion (305)",
             "collapsed": true,
             "items": [
                   {
@@ -544,7 +544,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Navigation (30)",
+            "text": "Navigation (31)",
             "collapsed": true,
             "items": [
                   {
@@ -1064,12 +1064,16 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Human Motion Analysis and Synthesis (33)",
+            "text": "Human Motion Analysis and Synthesis (34)",
             "collapsed": true,
             "items": [
                   {
                         "text": "Overview",
                         "link": "/human-motion-analysis-and-synthesis/"
+                  },
+                  {
+                        "text": "2026-12",
+                        "link": "/human-motion-analysis-and-synthesis/2026-12"
                   },
                   {
                         "text": "2026-11",

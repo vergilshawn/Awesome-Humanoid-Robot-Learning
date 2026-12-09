@@ -1,10 +1,10 @@
 # Navigation
 
-**30 papers** in this category.
+**31 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (1 papers)
+- [2026-12](/navigation/2026-12) (2 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,16 +29,46 @@
 
 ## Recent Papers
 
-## LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
+## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Wei Zhu, Zhongkai Gu, Irfan Tito Kurniawan, Mitsuhiro Hayashibe
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Sim-to-Real
+  - Locomotion
+  - Navigation
+  - Humanoid
+  - Gait
+  - Benchmark
+
+### Summary
+
+This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DRL) framework for HUman-aware HUmanoid Navigation over Uneven Terrain. Conventional humanoid navigation frameworks plan motions on simplified robot models, neglecting the low-level whole-body dynamics and the roughness of the terrain, while locomotion controllers trained with pure DRL tend to produce unnatural gaits.
+
+---
+
+## 🌟 LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08956)
 - **Project:** [Project page](https://yangning-k.github.io/LoopVLN/)
 - **Repository:** [Code](https://github.com/Yangning-k/LoopVLN_Code)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Repository inspection failed (404); API and public page unavailable
+- Detected 31 source files; examples: loopvln/__main__.py, loopvln/artifacts.py, loopvln/config.py, loopvln/diagnostics.py, loopvln/evaluation.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -532,26 +562,5 @@ Robust humanoid locomotion requires accurate and globally consistent perception 
 ### Summary
 
 Classical reinforcement learning (RL) methods often struggle in complex, high-dimensional environments because of their extensive parameter requirements and challenges posed by stochastic, non-deterministic settings. This study introduces quantum deep reinforcement learning (QDRL) to train humanoid agents efficiently.
-
----
-
-## Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2508.06779)
-- **Code checked:** 2026-11-28
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2025-08
-- **Tags:**
-  - Navigation
-
-### Summary
-
-Bipedal robots demonstrate potential in navigating challenging terrains through dynamic ground contact. However, current frameworks often depend solely on proprioception or use manually designed visual pipelines, which are fragile in real-world settings and complicate real-time footstep planning in unstructured environments.
 
 ---

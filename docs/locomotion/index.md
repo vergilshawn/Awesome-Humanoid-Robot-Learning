@@ -1,10 +1,10 @@
 # Locomotion
 
-**300 papers** in this category.
+**305 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (17 papers)
+- [2026-12](/locomotion/2026-12) (22 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,10 +43,146 @@
 
 ## Recent Papers
 
+## Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12968)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Gao Zhu, Weyl Lu, Weijie Lai, Yubei Chen
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Zero-Shot
+  - Robustness
+  - Humanoid
+  - Foundation Model
+  - Distillation
+
+### Summary
+
+Motion Atlas enables zero-shot humanoid control by coupling a promptable controller with execution-aware search. The controller is trained end to end on one GPU without distillation.
+
+---
+
+## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12774)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Nico Bohlinger, Jan Peters, Carmelo Sferrazza
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Locomotion
+  - Manipulation
+  - Transformer
+  - Humanoid
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Reinforcement Learning enables humanoids to learn agile whole-body skills directly from depth images. However, the real world is highly partially observable, so policies must be able to remember observations multiple seconds or even minutes ago.
+
+---
+
+## ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12375)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Chence Yang, Yuhao Lei, Xiaomeng Yang, Jingwu Luo, Yi Gao, Ci Zhang et al. (10 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Humanoid
+  - Vision-Language
+  - Locomotion
+
+### Summary
+
+Visual adversarial patches optimized through digital image overlays can lose effectiveness during physical robot execution, as they overlook perspective projection, spatial-frequency attenuation from image resampling, and dynamic occlusions in uncalibrated environments. We present ProxyPilot, a render-aware physical patch approach against vision-language-action (VLA) models and world action models (WAMs).
+
+---
+
+## Scalable Simulation of Humanoid Walking on Sand with Learned Contact
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12146)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Mohammad Amin Nabian, Mohammadmehdi Ataei, Junnosuke Kamohara, Clemens Schwarke, Yunrong Guo, Yashraj Narang et al. (8 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Zero-Shot
+  - Simulator
+  - Humanoid
+  - Walking
+  - Locomotion
+  - State Estimation
+  - Simulation Benchmark
+
+### Summary
+
+Training humanoid walking policies on sand requires predicting how yielding terrain changes foot contact forces. The material point method (MPM) resolves this interaction accurately, but simulating particles makes policy training expensive.
+
+---
+
+## Kinodynamic Motion Diffusion via Temporal-Difference Learning
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12040)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Firas Al-Hafez, Matteo Pirotta, Jan Peters, Alessandro Lazaric
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - World Model
+  - Real Robot
+  - Humanoid
+  - Goal-Conditioned
+  - Diffusion
+  - Locomotion
+
+### Summary
+
+Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute.
+
+---
+
 ## Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11355)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -76,7 +212,7 @@ Natural humanoid locomotion requires more than stable velocity tracking: upper-b
 ## A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11214)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -99,7 +235,7 @@ Developing expressive motion for non-humanoid companion robots is a growing area
 ## Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09601)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -127,7 +263,7 @@ We show that a whole-body motion tracking policy trained in 15 minutes on one GP
 ## Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06981)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -155,7 +291,7 @@ Anticipating physical harm is crucial for humanoid robots acting in unstructured
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06920)
 - **Project:** [Project page](https://by-crux.github.io/thinking-faster/)
 - **Repository:** [Code](https://github.com/By-Crux/thinking-faster)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -182,7 +318,7 @@ Two reasons are usually given for why large language models do not control machi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06032)
 - **Project:** [Project page](https://events.avisengine.com/conferences/summit26)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -205,7 +341,7 @@ This paper presents the development and evaluation of an autonomous archery syst
 ## Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05318)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -232,7 +368,7 @@ Unlike model-free reinforcement learning, which relies on scalar returns, differ
 ## Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03794)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -256,7 +392,7 @@ Humanoid badminton requires more than accurate interception of an incoming shutt
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03747)
 - **Repository:** [Code](https://github.com/menloresearch/cyclotron)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -287,7 +423,7 @@ Humanoid locomotion policies trained with reinforcement learning in simulation a
 ## State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03166)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -314,7 +450,7 @@ Linkage mechanisms are commonly incorporated into humanoid robots to improve the
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03087)
 - **Project:** [Project page](https://amazon-far.github.io/safe_motion_tracking/)
 - **Repository:** [Code](https://github.com/amazon-far/safe_motion_tracking)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -342,7 +478,7 @@ Reinforcement learning has recently enabled humanoid robots to track agile refer
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03074)
 - **Project:** [Project page](https://aneeshc12.github.io/SplatSlopes/)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -370,7 +506,7 @@ We aim to enable humanoid robot locomotion policies trained in simulation to gen
 ## ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02952)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -397,7 +533,7 @@ Agentic robot systems, in which multimodal large language models (MLLMs) plan an
 ## Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.02168)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -423,7 +559,7 @@ This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion o
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01924)
 - **Project:** [Project page](https://jinxxo-j.github.io/TeamField/)
-- **Code checked:** 2026-12-08
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -443,149 +579,5 @@ This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion o
 ### Summary
 
 As a human needs collaboration to complete challenging tasks, a humanoid also needs collaboration to expand its individual capabilities. Despite its importance, such collaboration remains underexplored in challenging environments.
-
----
-
-## 🌟 PoolBot: A Humanoid Robot for Playing Complete Racks of Pool
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.01696)
-- **Repository:** [Code](https://github.com/Alice-in-oven/PoolBot)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 24 source files; examples: poolbot/cue.py, poolbot/frames.py, poolbot/game/env.py, poolbot/game/planner.py, poolbot/game/world.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Haotian Meng, Ting Huang, Mingju Gao, Hao Tang
-- **Published:** 2026-12
-- **Tags:**
-  - Reinforcement Learning
-  - Whole-Body Control
-  - Locomotion
-  - Humanoid
-  - Walking
-  - Goal-Conditioned
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk to a spot from which it can strike without the cue touching the table or other balls.
-
----
-
-## SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.01397)
-- **Project:** [Project page](https://genrobo.github.io/SOLE/)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Shivam Sood, Viswesh Nagaswamy Rajesh, Somnath Sendhil Kumar, Sangkyung Kwak, Jeric Lew, Srujan Deolasee et al. (10 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Reinforcement Learning
-  - Locomotion
-  - Zero-Shot
-  - Humanoid
-  - Walking
-  - PPO
-  - State Estimation
-
-### Summary
-
-What should a legged robot's perception tell its policy about the terrain ahead? Most methods provide only geometric observations, leaving the policy to implicitly discover which footholds offer reliable support. We show that simulation can predict which footholds will hold before a policy is trained.
-
----
-
-## HoloMotion-2 Technical Report
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.41643)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: code and model will be released
-
-</details>
-
-- **Authors:** Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao, Bo Zhang, Zhengchen Wu et al. (10 authors)
-- **Published:** 2026-11
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - World Model
-  - Robustness
-  - Humanoid
-  - Foundation Model
-  - Benchmark
-  - Behavior Cloning
-  - DAgger
-  - Locomotion
-
-### Summary
-
-Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language.
-
----
-
-## FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.41600)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Savio Williams, Siddhanth Ramesh, Daan Visser
-- **Published:** 2026-11
-- **Tags:**
-  - Locomotion
-  - MuJoCo
-  - Biped
-  - Humanoid
-  - Gait
-  - Distillation
-  - Diffusion
-  - Flow Matching
-
-### Summary
-
-Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits.
-
----
-
-## RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.41507)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yu Bai, Ziyi Bai, Ming-Ming Yu, Chaojie Li, Chaoyi Xu, Jintao Li et al. (13 authors)
-- **Published:** 2026-11
-- **Real Robot:** ✅ — Figure
-- **Tags:**
-  - Locomotion
-  - Manipulation
-  - Humanoid
-  - Foundation Model
-
-### Summary
-
-Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of individually learned tasks.
 
 ---

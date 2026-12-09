@@ -182,7 +182,7 @@ Humanoid whole-body control (WBC) policies trained in simulation often suffer fr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2509.12858)
 - **Project:** [Project page](https://lu-yidan.github.io/cra-loco/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-09
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,9 +1,10 @@
 # Human Motion Analysis and Synthesis
 
-**33 papers** in this category.
+**34 papers** in this category.
 
 ## Months
 
+- [2026-12](/human-motion-analysis-and-synthesis/2026-12) (1 papers)
 - [2026-11](/human-motion-analysis-and-synthesis/2026-11) (2 papers)
 - [2026-10](/human-motion-analysis-and-synthesis/2026-10) (3 papers)
 - [2026-09](/human-motion-analysis-and-synthesis/2026-09) (4 papers)
@@ -29,6 +30,31 @@
 ---
 
 ## Recent Papers
+
+## MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.12622)
+- **Code checked:** 2026-12-09
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zejian Kang, Mingyu Ma, Zekai Chen, Boyang Shen, Jianjie Zhang, Fan Zhou et al. (12 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - MuJoCo
+  - Humanoid
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Monocular motion capture recovers 3D human movement from video, providing whole-body demonstrations that humanoid robots can imitate. The robot's controller tracks a reference motion, a sequence of target poses inferred from the video.
+
+---
 
 ## HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots
 
@@ -515,30 +541,5 @@ Generalized robots must learn from diverse, large-scale human-object interaction
 ### Summary
 
 Human motion generation has emerged as a critical technology with transformative potential for real-world applications. However, existing vision-language-motion models (VLMMs) face significant limitations that hinder their practical deployment.
-
----
-
-## 🌟 GENMO: A GENeralist Model for Human MOtion
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2505.01425)
-- **Project:** [Project page](https://research.nvidia.com/labs/dair/gem/)
-- **Repository:** [Code](https://github.com/NVlabs/GENMO)
-- **Code checked:** 2026-11-13
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Inspected public GitHub page: https://github.com/NVlabs/GENMO
-- Implementation examples: gem/callbacks/autoresume_callback.py
-- Completeness and reproducibility have not been verified
-
-</details>
-
-- **Published:** 2025-05
-- **Tags:**
-  - Human Motion Analysis and Synthesis
-
-### Summary
-
-Human motion modeling traditionally separates motion generation and estimation into distinct tasks with specialized models. Motion generation models focus on creating diverse, realistic motions from inputs like text, audio, or keyframes, while motion estimation models aim to reconstruct accurate motion trajectories from observations like videos.
 
 ---
