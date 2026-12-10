@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**56 papers** in this category.
+**58 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (6 papers)
+- [2026-12](/simulation-benchmark/2026-12) (8 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,66 @@
 
 ## Recent Papers
 
+## From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.14151)
+- **Project:** [Project page](https://aliarb.github.io/humanoid-ride/)
+- **Code checked:** 2026-12-10
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Aliasghar Arab, Farshad Khorrami
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Navigation
+  - MuJoCo
+  - Humanoid
+  - Simulation Benchmark
+
+### Summary
+
+Can a humanoid learn to ride a self-balancing wheel the way a person does: from a few vague rules in a manual, through supervised practice, to riding like a pro? The rider never commands the wheel; it leans to move and twists its hips to turn. We write the manual as goal and failure predicates, a safe set, and sign rules, and pose each new skill as a constrained problem: improve it while every earlier skill keeps its certificate.
+
+---
+
+## RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.14158)
+- **Code checked:** 2026-12-10
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Qilin Wang, Ziteng Feng, Yuming Chen, Yinghao Huang
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Benchmark
+  - Dataset
+  - PPO
+  - VAE
+  - Simulation Benchmark
+  - Physics-Based Character Animation
+
+### Summary
+
+Table tennis is a challenging testbed for embodied intelligence, requiring precise racket control, rapid responses to fast ball dynamics, diverse stroke execution, and opponent-aware decision-making. These capabilities require high-quality motion capture data.
+
+---
+
 ## Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +118,7 @@ Humanoid robots need to coordinate locomotion, posture, and dexterous hand actio
 ## Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08939)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +146,7 @@ Humanoid robots commonly learn motor skills from human motion data and adapt the
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08583)
 - **Project:** [Project page](https://unveil-humanoid-operators.github.io/)
 - **Repository:** [Code](https://github.com/unveil-humanoid-operators/UNVEIL)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -123,7 +178,7 @@ Human-to-humanoid motion retargeting is the central operation in teleoperation d
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08389)
 - **Project:** [Project page](https://daydreamer-f.github.io/BeyondContact/)
 - **Repository:** [Code](https://github.com/Daydreamer-f/BeyondContact)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -150,7 +205,7 @@ Teaching humanoid robots to interact with objects is bottlenecked by data, and m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -180,7 +235,7 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.01475)
 - **Project:** [Project page](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - **Repository:** [Code](https://github.com/MatrAIx-ai/PersonaRobotBench-release)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -536,64 +591,5 @@ Physically connected humanoids need consistent dynamics for internal actuator lo
 ### Summary
 
 Humanoid household manipulation requires the arms to act while the body balances, steps and changes posture. We present BiGym 2.0, an adaptation of BiGym for the Unitree G1 across 20 household tasks using a unified whole-body controller for demonstration and evaluation.
-
----
-
-## 🌟 HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.02089)
-- **Project:** [Project page](https://snu-pi.github.io/HumanoidToolBench/)
-- **Repository:** [Code](https://github.com/SNU-PI/HumanoidToolBench)
-- **Code checked:** 2026-11-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 80 source files; examples: examples/serve_policy.py, scripts/fetch_evaluation_assets.py, scripts/select_mujoco_device.py, scripts/setup_evaluation.py, scripts/verify_evaluation_assets.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Kyochul Jang, Seohyeon Park, Ohchul Kwon, Sangjun Park, Junhyeok Choi, Seungyeop Yi et al. (12 authors)
-- **Published:** 2026-10
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Locomotion
-  - Manipulation
-  - Real Robot
-  - Humanoid
-  - Benchmark
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-As robotic hardware and learning methods advance, humanoids need tools to perform tasks beyond their inherent physical limits. Successful tool use requires selecting a suitable tool and coordinating manipulation and, when needed, locomotion to complete the task.
-
----
-
-## CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.34782)
-- **Project:** [Project page](https://meat124.github.io/CoHuB/)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Hyunjin Park, Jebeom Chae, Minwoo Park, Sunghyun Park, Hanjun Yoo, Seoyeon Choi et al. (14 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Teleoperation
-  - Humanoid
-  - Benchmark
-  - Simulation Benchmark
-  - State Estimation
-
-### Summary
-
-Many physical tasks in human environments require collaboration, from assisting a partner to jointly manipulating an object. Yet, existing humanoid benchmarks largely focus on single-humanoid skills and lack evaluation of multi-humanoid collaboration under egocentric visual observations.
 
 ---

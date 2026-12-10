@@ -32,7 +32,7 @@
 ## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +63,7 @@ This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DR
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08956)
 - **Project:** [Project page](https://yangning-k.github.io/LoopVLN/)
 - **Repository:** [Code](https://github.com/Yangning-k/LoopVLN_Code)
-- **Code checked:** 2026-12-09
+- **Code checked:** 2026-12-10
 
 <details><summary>Code verification details / 核验依据</summary>
 
