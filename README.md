@@ -1437,6 +1437,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ## Hardware Design
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 ### 2026-11
 
 - [RAIPAL: A Powerful and Agile Humanoid Arm for Human Tasks](https://arxiv.org/abs/2611.04334), [website](https://www.youtube.com/watch?v=xVUWFICD5G0&feature=youtu.be) — `Humanoid`, `Impact`, `Hardware Design`
