@@ -26,7 +26,7 @@
 ## Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08611)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -53,7 +53,7 @@ Humanoids have achieved highly agile whole-body movements by tracking human refe
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.07435)
 - **Project:** [Project page](https://agenthoi.github.io/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -82,7 +82,7 @@ Humanoid robots for general-purpose applications must handle interactions beyond
 ## Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.07133)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -110,7 +110,7 @@ Humanoid parkour requires coordinated whole-body motion and precise physical int
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.04361)
 - **Project:** [Project page](https://chloeqxq.github.io/egoco/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -352,7 +352,7 @@ Humanoid robots have the potential to automate a wide range of physical tasks. P
 ## ReGATE: Recurrent Gated Visual Fusion for Reactive Humanoid-Object Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.02871)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 

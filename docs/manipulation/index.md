@@ -42,11 +42,11 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.03948)
 - **Project:** [Project page](https://rcl-robotics.github.io/emr-project/)
 - **Repository:** [Code](https://github.com/Beat-in-our-hearts/EMR)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 243 source files; examples: scripts/data/dexterous/oakink2_manifest.py, scripts/data/hoi/humoto_object_parts.py, scripts/data/hoi/humoto_to_smplx.py, scripts/data/locomotion/100style_to_smplx.py, scripts/data/locomotion/100style_to_soma.py
+- Detected 270 source files; examples: scripts/data/dexterous/oakink2_manifest.py, scripts/data/hoi/humoto_object_parts.py, scripts/data/hoi/humoto_to_smplx.py, scripts/data/locomotion/100style_to_smplx.py, scripts/data/locomotion/100style_to_soma.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -293,7 +293,7 @@ Vision-language-action (VLA) models pair a vision-language backbone with an acti
 ## ReContact: Reconstruct and Retarget Human Contacts from Video for Contact-Rich Humanoid Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.02968)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,9 +1,9 @@
 {
-  "Loco-Manipulation and Whole-Body Control": 383,
-  "Locomotion": 308,
+  "Loco-Manipulation and Whole-Body Control": 385,
+  "Locomotion": 312,
   "Manipulation": 90,
+  "Simulation Benchmark": 60,
   "Physics-Based Character Animation": 59,
-  "Simulation Benchmark": 58,
   "Teleoperation": 52,
   "State Estimation": 38,
   "Human Motion Analysis and Synthesis": 34,

@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**58 papers** in this category.
+**60 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (8 papers)
+- [2026-12](/simulation-benchmark/2026-12) (10 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,67 @@
 
 ## Recent Papers
 
+## UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
+- **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
+- **Code checked:** 2026-12-12
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Junyu Zhang, Sirui Xu, Margaret Kostyrko, Xiaohan Zhang, Shichen Liu, Kai Xu et al. (10 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Zero-Shot
+  - Generative Models
+  - Humanoid
+  - Trajectory Optimization
+  - Dataset
+  - PPO
+  - Simulation Benchmark
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. Reusing them on different body shapes introduces further mismatches in reach and contact.
+
+---
+
+## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
+- **Code checked:** 2026-12-12
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhen Yang, Peizhong Ge, Muzi Wang, Yihan Fang, Ruixiang Wang, Hengyan Liu et al. (11 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - Humanoid
+  - Vision-Language
+  - Benchmark
+  - Simulation Benchmark
+
+### Summary
+
+Enabling humanoid robots to perform diverse real-world tasks autonomously often requires carefully designed control hierarchies and large-scale model training, making it costly to deploy these capabilities on new humanoid embodiments. Building on the perception and planning capabilities of pretrained vision-language models (VLMs), we introduce BodyHarness, a simple, unified two-level framework that pairs a pretrained VLM with efficiently trained motor experts for diverse whole-body tasks.
+
+---
+
 ## From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14151)
 - **Project:** [Project page](https://aliarb.github.io/humanoid-ride/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -59,7 +115,7 @@ Can a humanoid learn to ride a self-balancing wheel the way a person does: from 
 ## RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14158)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -88,7 +144,7 @@ Table tennis is a challenging testbed for embodied intelligence, requiring preci
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -118,7 +174,7 @@ Humanoid robots need to coordinate locomotion, posture, and dexterous hand actio
 ## Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08939)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -146,7 +202,7 @@ Humanoid robots commonly learn motor skills from human motion data and adapt the
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08583)
 - **Project:** [Project page](https://unveil-humanoid-operators.github.io/)
 - **Repository:** [Code](https://github.com/unveil-humanoid-operators/UNVEIL)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -178,7 +234,7 @@ Human-to-humanoid motion retargeting is the central operation in teleoperation d
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08389)
 - **Project:** [Project page](https://daydreamer-f.github.io/BeyondContact/)
 - **Repository:** [Code](https://github.com/Daydreamer-f/BeyondContact)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -205,7 +261,7 @@ Teaching humanoid robots to interact with objects is bottlenecked by data, and m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.05026)
 - **Project:** [Project page](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - **Repository:** [Code](https://github.com/scholarchoi-yjchoi/HuGEM)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -535,61 +591,5 @@ Humanoid robots are moving from laboratory platforms toward connected fleets tha
 ### Summary
 
 Enabling humanoid robots to participate effectively in social interactions is important for their integration into human-centered environments. Existing methods, however, typically map pre-generated speech directly to continuous motion trajectories but have limited awareness of complex social environments and lack explicit high-level semantic action planning.
-
----
-
-## Composable Dynamics for Cooperative Humanoids: A RoboCompiler Extension
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.14237)
-- **Code checked:** 2026-11-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Mehdi Heydari Shahna, Jouni Mattila
-- **Published:** 2026-10
-- **Tags:**
-  - MuJoCo
-  - Humanoid
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-Physically connected humanoids need consistent dynamics for internal actuator loops, inter-robot forces, and changing ground supports. We extend RoboCompiler with member-wise dynamics assembly, compiling reduced dynamics from rigid bodies, moving actuator parts, and reflected rotor inertias.
-
----
-
-## 🌟 BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.07594)
-- **Repository:** [Code](https://github.com/swirl-uk/BiGym2)
-- **Code checked:** 2026-11-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 195 source files; examples: bigym/action_modes.py, bigym/bigym_env.py, bigym/bigym_renderer.py, bigym/cli.py, bigym/const.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Zexi Zhang, Zecheng Zhu, Zidong Chen, Zulkhuu Tuya, Stephen James
-- **Published:** 2026-10
-- **Tags:**
-  - Reinforcement Learning
-  - Imitation Learning
-  - Whole-Body Control
-  - Manipulation
-  - Human Demonstration
-  - Humanoid
-  - Proprioception
-  - Vision-Language
-
-### Summary
-
-Humanoid household manipulation requires the arms to act while the body balances, steps and changes posture. We present BiGym 2.0, an adaptation of BiGym for the Unitree G1 across 20 household tasks using a unified whole-body controller for demonstration and evaluation.
 
 ---

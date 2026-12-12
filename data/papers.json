@@ -1,5 +1,341 @@
 [
   {
+    "arxiv_id": "2612.17317",
+    "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+    "paper_url": "https://arxiv.org/abs/2612.17317",
+    "project_url": "https://canonmimic.github.io/",
+    "repository_url": null,
+    "comments": "7 pages, 3 figures, 2 tables. Project page: https://canonmimic.github.io",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "Publication/project page: Code and trained policy: coming soon"
+    ],
+    "code_checked_at": "2026-12-12T00:19:52.924991+00:00",
+    "authors": [
+      "Gaoxiang Zhao",
+      "Geng Chen",
+      "Lingjie Liu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "World Model",
+      "Zero-Shot",
+      "Humanoid",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.16671",
+    "title": "BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion",
+    "paper_url": "https://arxiv.org/abs/2612.16671",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 1 supplementary video [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.086885+00:00",
+    "authors": [
+      "Yiwen Wang",
+      "Sicen Li",
+      "Xikun Liu",
+      "Ruiqi Yu",
+      "Linqiang Zheng",
+      "Chao Li",
+      "Jun Wu",
+      "Qiuguo Zhu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Humanoid robots require reliable terrain perception when traversing complex terrains such as stairs, high platforms, and gaps. Light detection and ranging (LiDAR) height maps can provide structured terrain information, but point cloud noise, occlusion, and odometry drift cause real-world height maps to deviate from simulation inputs, degrading foot-placement accuracy and locomotion stability. To this end, we propose BriLL, a perceptive locomotion framework for humanoids that combines a Height-Reference-Invariant Terrain Representation with onboard mapping. We subtract the map mean to remove uniform vertical offsets. An encoder fuses the resulting height map with proprioceptive observation history to produce a terrain representation for the policy. During training, a decoder reconstructs the noise-free height map from this representation. The onboard mapping pipeline fuses point clouds from multiple frames, combining tread-structure-guided completion with high-frequency pose alignment to improve the geometric quality of the height map. In simulation, the average success rate across the five terrain classes approaches that of the ideal-map reference. We deploy a single policy zero-shot on a full-size humanoid robot, achieving stable traversal of diverse terrains as well as reliable locomotion under challenging conditions such as water puddles and low light at night.",
+    "categories": [
+      "Locomotion",
+      "State Estimation"
+    ],
+    "tags": [
+      "Locomotion",
+      "Zero-Shot",
+      "Humanoid",
+      "Point Cloud",
+      "State Estimation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.16392",
+    "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+    "paper_url": "https://arxiv.org/abs/2612.16392",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.165798+00:00",
+    "authors": [
+      "Tianyu Xiong",
+      "Yi Lu",
+      "Qingrui Zhao",
+      "Xiao-Xiao Long",
+      "Qiu Shen",
+      "Xun Cao"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition. However, because reference estimation is decoupled from closed-loop control, even kinematically accurate video estimates frequently drift or lose balance during execution. We introduce TrackBack, a lightweight refinement module that improves the physical executability of humanoid reference motions by backpropagating closed-loop tracking dynamics through a differentiable world model. By locking the estimated root trajectory and refining only joint commands in a single forward pass, TrackBack reveals a striking physical mechanism: subtle reference joint edits alone can substantially improve executed root tracking and global path accuracy. Across real-world video benchmarks, non-RGB robot motions, and zero-shot transfer to an unseen controller, TrackBack achieves excellent performance at minimal pose cost and millisecond refinement latency. Together, these results demonstrate a practical, portable bridge from monocular video to physics-ready humanoid execution. Project page is available at TrackBack.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "World Model",
+      "Zero-Shot",
+      "Humanoid",
+      "Benchmark",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.17239",
+    "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+    "paper_url": "https://arxiv.org/abs/2612.17239",
+    "project_url": "https://yuxuan-xue.com/upmimic/",
+    "repository_url": null,
+    "comments": "Project Page: https://yuxuan-xue.com/upmimic",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.264669+00:00",
+    "authors": [
+      "Junyu Zhang",
+      "Sirui Xu",
+      "Margaret Kostyrko",
+      "Xiaohan Zhang",
+      "Shichen Liu",
+      "Kai Xu",
+      "Yu-Xiong Wang",
+      "Liangyan Gui",
+      "Gerard Pons-Moll",
+      "Yuxuan Xue"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. Reusing them on different body shapes introduces further mismatches in reach and contact. We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction references while repairing these errors during simulation. UpMimic adapts a pretrained body controller through interaction features and bounded reference corrections, while object-relative grasp targets guide hand motion independently of demonstrated finger articulation. A jointly learned preparation phase, pretrack, establishes initial contacts before tracking and receives learning signals from subsequent execution. The framework requires neither subject-specific physical teachers nor separate full-body trajectory optimization for each target shape. Trained directly on diverse, noisy datasets, UpMimic turns unseen text-generated motions and video reconstructions, including interactions with entirely novel objects, into physically plausible interactions complete with functional finger articulation. We show that one policy achieves success rates of 90.1% on held-out captured interactions, with strong zero-shot generalization at 89.7% on novel text-generated motions, and 70.0% on video-reconstructed interactions with unseen objects. To demonstrate applicability beyond the human body, we train the framework for the Unitree G1 humanoid with dexterous hands. These results support unified physical execution and interaction adaptation across motion sources and body shapes.",
+    "categories": [
+      "Simulation Benchmark",
+      "Human Motion Analysis and Synthesis"
+    ],
+    "tags": [
+      "Zero-Shot",
+      "Generative Models",
+      "Humanoid",
+      "Trajectory Optimization",
+      "Dataset",
+      "PPO",
+      "Simulation Benchmark",
+      "Human Motion Analysis and Synthesis"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2612.16041",
+    "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+    "paper_url": "https://arxiv.org/abs/2612.16041",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.503312+00:00",
+    "authors": [
+      "Zhen Yang",
+      "Peizhong Ge",
+      "Muzi Wang",
+      "Yihan Fang",
+      "Ruixiang Wang",
+      "Hengyan Liu",
+      "Yuxin Tian",
+      "Hai Zhang",
+      "Haochen Song",
+      "Yabin Zhang",
+      "Kui Jia"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Enabling humanoid robots to perform diverse real-world tasks autonomously often requires carefully designed control hierarchies and large-scale model training, making it costly to deploy these capabilities on new humanoid embodiments. Building on the perception and planning capabilities of pretrained vision-language models (VLMs), we introduce BodyHarness, a simple, unified two-level framework that pairs a pretrained VLM with efficiently trained motor experts for diverse whole-body tasks. Given an instruction and the current observation, the VLM identifies task-relevant objects, decomposes the task into subgoals, and invokes a motor expert for each subgoal with arguments grounded in the scene. These experts share a pretrained generative controller backbone and learn their skills through lightweight task-specific adapters, which are efficiently trained using rollouts in a differentiable world model. For subtasks that require precise execution, BodyHarness uses the same world model to preview the expert's proposed motion, allowing the VLM to revise selected motor tokens before the robot acts. Our BodyHarness achieves success rates of 96.7% and 85% on simulation benchmarks and real-world tasks, respectively. With only 100 A800 GPU-hours to train its motor experts, BodyHarness offers a practical path to whole-body autonomy on new humanoid embodiments.",
+    "categories": [
+      "Simulation Benchmark"
+    ],
+    "tags": [
+      "World Model",
+      "Humanoid",
+      "Vision-Language",
+      "Benchmark",
+      "Simulation Benchmark"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Simulation Benchmark"
+  },
+  {
+    "arxiv_id": "2612.16264",
+    "title": "Reflexshield: force-estimated action blending for compliant humanoid control",
+    "paper_url": "https://arxiv.org/abs/2612.16264",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.544051+00:00",
+    "authors": [
+      "Cunwang Liu",
+      "Zhixiang Liu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Unexpected contact alters the control requirements while the task objective remains unchanged. Inspired by the human withdrawal reflex, we add a learned safety layer to a loco- motion policy while leaving the nominal policy frozen. The layer estimates a seven-dimensional interaction signal from proprioceptive history, predicts per-joint action-authority co- efficients, and blends the nominal action with a dynamically relaxed target. A torso-force channel reduces lower-body action authority during suspension and restores nominal con- trol after release; independent hand-force channels produce directional arm yielding aligned with the applied force. In the tested scenarios, simulation and hardware experiments showed lower-body softening, recovery after release, and arm displacement that increased with the commanded compliance level. These results support adding protective compliance without fine-tuning the nominal locomotion policy.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Locomotion",
+      "Safety",
+      "Humanoid",
+      "Fine-tuning",
+      "PPO"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.16207",
+    "title": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+    "paper_url": "https://arxiv.org/abs/2612.16207",
+    "project_url": "https://nangongyeee.github.io/Emelia/",
+    "repository_url": "https://github.com/Nangongyeee/Emelia",
+    "comments": "7 pages, 7 figures. Project page: https://nangongyeee.github.io/Emelia/",
+    "code_status": "coming_soon",
+    "code_evidence": [
+      "README: code *(Coming soon",
+      "Detected 0 source files"
+    ],
+    "code_checked_at": "2026-12-12T00:19:53.623170+00:00",
+    "authors": [
+      "Tongye Xu",
+      "Yumeng Liu",
+      "Yijun Fan",
+      "Jian Deng",
+      "Haojian Lu",
+      "Yiyi Liao",
+      "Rong Xiong",
+      "Yue Wang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Humanoid locomanipulation controllers act largely as reference trackers, so their capability is bounded by their reference library. Yet references from teleoperation, mocap, or generative models are costly, require retargeting, and may fail on the robot. We present Emelia, a self-improving loop that builds a destination-only policy and its robot-executable reference library jointly. Each round, an exploration policy attempts sparse targets, and executions passing outcome and process checks join the library. A mastery policy then rehearses these references in closed loop, and DAgger distills that feedback mastery back into the explorer. Unlike outcome-only filtering, tightened process checks prevent gait degradation and preserve cross-simulator transfer, while a diffusion world-action explorer accelerates OOD discovery. From 651 demonstrations, three rounds expand coverage from 32% to 100% and raise OOD success from 52.9% to 77.9%. On a Unitree G1, a policy distilled from the expanded library succeeds in 122/128 trials across six tasks with zero falls. Project page: https://nangongyeee.github.io/Emelia/",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation",
+      "Navigation",
+      "Teleoperation"
+    ],
+    "tags": [
+      "Teleoperation",
+      "Manipulation",
+      "Generative Models",
+      "Simulator",
+      "Humanoid",
+      "Gait",
+      "Distillation",
+      "DAgger",
+      "Diffusion",
+      "Loco-Manipulation and Whole-Body Control",
+      "Navigation"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.16075",
+    "title": "OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation",
+    "paper_url": "https://arxiv.org/abs/2612.16075",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "7 pages, 5 figures, 1 table [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-12T00:19:54.891069+00:00",
+    "authors": [
+      "Keqi Zhu",
+      "Zhengyao Wang",
+      "Zixuan Li",
+      "Chenhan Xiong",
+      "Haoyang Li",
+      "Liyun Yan",
+      "Yizhi Chen",
+      "Zhanxiang Cao",
+      "Yue Gao"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-10",
+    "abstract": "Whole-body controllers keep humanoids balanced, but adapting them to precision manipulation typically requires retraining. Retraining lower bodies or learning task-specific residuals is costly and range-limited, whereas directly overriding arm joints alters encoder feedback to the base policy and triggers arm-body conflict. We present OnCue, a deployment-time method that reuses a fixed whole-body policy alongside an independent arm controller and optional torso support. OnCue predicts the command-induced joint motion with a causal joint-response model and subtracts it from measured joint positions and velocities, leaving physical IMU feedback untouched. To catch unstable response times before deployment, we also introduce a local stability screen. Without retraining the base policy, OnCue enables a physical humanoid to pocket 18 of 24 long cut shots using only onboard sensing; across three additional simulated tasks, it completes every trial reliably where naive overriding routinely fails and matches lower-body retraining on drawing. These results enable practical policy reuse for precision tasks.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Manipulation"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Manipulation",
+      "Humanoid",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
     "arxiv_id": "2612.15247",
     "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
     "paper_url": "https://arxiv.org/abs/2612.15247",
@@ -10,7 +346,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:10.713554+00:00",
+    "code_checked_at": "2026-12-12T00:19:54.928828+00:00",
     "authors": [
       "Fan Yang",
       "David Hoeller",
@@ -51,7 +387,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:10.755157+00:00",
+    "code_checked_at": "2026-12-12T00:19:54.973577+00:00",
     "authors": [
       "Jinghao Huang",
       "Haozhe Li",
@@ -86,7 +422,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:10.799118+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.018842+00:00",
     "authors": [
       "Aliasghar Arab",
       "Farshad Khorrami"
@@ -121,7 +457,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:10.989066+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.128998+00:00",
     "authors": [
       "Qilin Wang",
       "Ziteng Feng",
@@ -161,7 +497,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.033947+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.166648+00:00",
     "authors": [
       "Yuhao Chen",
       "Yifeng Xu"
@@ -196,7 +532,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.161357+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.271127+00:00",
     "authors": [
       "William Thibault",
       "William Melek",
@@ -237,7 +573,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.192002+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.312879+00:00",
     "authors": [
       "Dixuan Jiang",
       "Weitao Zhang",
@@ -284,7 +620,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.233516+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.360468+00:00",
     "authors": [
       "Zejian Kang",
       "Mingyu Ma",
@@ -328,7 +664,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.276895+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.417792+00:00",
     "authors": [
       "Chence Yang",
       "Yuhao Lei",
@@ -369,11 +705,12 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.317942+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.466733+00:00",
     "authors": [
       "Gao Zhu",
       "Weyl Lu",
       "Weijie Lai",
+      "Yifan Xu",
       "Yubei Chen"
     ],
     "published": "2026-12",
@@ -407,7 +744,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.347684+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.502591+00:00",
     "authors": [
       "Nico Bohlinger",
       "Jan Peters",
@@ -445,7 +782,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.378940+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.546160+00:00",
     "authors": [
       "Wei Zhu",
       "Zhongkai Gu",
@@ -485,7 +822,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.427025+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.591649+00:00",
     "authors": [
       "Yifei Yang",
       "Yueyue Hou",
@@ -530,7 +867,7 @@
       "Detected 19 source files; examples: agentmimic/assets.py, agentmimic/edits/ankle_damping.py, agentmimic/edits/ankle_roll_offset.py, agentmimic/edits/context.py, agentmimic/edits/exact_ankle_map.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:11.471583+00:00",
+    "code_checked_at": "2026-12-12T00:19:55.637322+00:00",
     "authors": [
       "Jason Chen",
       "Toan Nguyen",
@@ -567,7 +904,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.407765+00:00",
+    "code_checked_at": "2026-12-12T00:19:56.774652+00:00",
     "authors": [
       "David D. Yuan",
       "Juze Zhang",
@@ -605,7 +942,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.527579+00:00",
+    "code_checked_at": "2026-12-12T00:19:56.875608+00:00",
     "authors": [
       "Mohammad Amin Nabian",
       "Mohammadmehdi Ataei",
@@ -650,7 +987,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.556902+00:00",
+    "code_checked_at": "2026-12-12T00:19:56.912088+00:00",
     "authors": [
       "Firas Al-Hafez",
       "Matteo Pirotta",
@@ -688,7 +1025,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.607283+00:00",
+    "code_checked_at": "2026-12-12T00:19:56.950070+00:00",
     "authors": [
       "Erxin Guo",
       "Jiaxu Kang",
@@ -754,7 +1091,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.638873+00:00",
+    "code_checked_at": "2026-12-12T00:19:56.995253+00:00",
     "authors": [
       "Kuangji Zuo",
       "Jiaqi Bai",
@@ -820,7 +1157,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.763141+00:00",
+    "code_checked_at": "2026-12-12T00:19:57.082625+00:00",
     "authors": [
       "Duarte Santos",
       "Rita Cunha",
@@ -860,7 +1197,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.795605+00:00",
+    "code_checked_at": "2026-12-12T00:19:57.155681+00:00",
     "authors": [
       "Danyal Sarfraz",
       "Ulugbek Vahobjon Ugli Ismatullaev",
@@ -893,7 +1230,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.836346+00:00",
+    "code_checked_at": "2026-12-12T00:19:57.202500+00:00",
     "authors": [
       "Xuhang Chen",
       "Yinghao Li",
@@ -945,7 +1282,7 @@
       "Detected 99 source files; examples: eval_utils/policy_client.py, eval_utils/policy_server.py, examples/extract_latent_pair.py, examples/read_prepared_dataset.py, examples/validate_example_embodiment.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:12.868435+00:00",
+    "code_checked_at": "2026-12-12T00:19:57.245693+00:00",
     "authors": [
       "Liang Heng",
       "Boqian Li",
@@ -994,7 +1331,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:13.947208+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.443475+00:00",
     "authors": [
       "Ilyass Taouil",
       "Jim Yun-Jin Li",
@@ -1037,7 +1374,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:13.977696+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.484305+00:00",
     "authors": [
       "Haoyang He",
       "Jay Karhade",
@@ -1082,7 +1419,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:14.102869+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.635821+00:00",
     "authors": [
       "Chongyang Xu",
       "Zipeng Ye",
@@ -1126,7 +1463,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:14.260159+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.745477+00:00",
     "authors": [
       "Huy Quang Dao",
       "Le Chuong Nguyen"
@@ -1162,9 +1499,9 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:14.290036+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.782113+00:00",
     "authors": [
-      "Jeong tae Lee",
+      "Jeongtae Lee",
       "Seokju Lee",
       "Jeonghyeok Lim",
       "Doo-Yeol Koh",
@@ -1200,7 +1537,7 @@
       "Detected 31 source files; examples: loopvln/__main__.py, loopvln/artifacts.py, loopvln/config.py, loopvln/diagnostics.py, loopvln/evaluation.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:14.430934+00:00",
+    "code_checked_at": "2026-12-12T00:19:58.894588+00:00",
     "authors": [
       "Ning Yang",
       "Ziheng He",
@@ -1244,7 +1581,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:15.474830+00:00",
+    "code_checked_at": "2026-12-12T00:20:00.234184+00:00",
     "authors": [
       "Kaiyan Zhang",
       "Yumin Guo",
@@ -1281,7 +1618,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:15.507111+00:00",
+    "code_checked_at": "2026-12-12T00:20:00.271988+00:00",
     "authors": [
       "Kai S. Yun",
       "Andrea Goertzen",
@@ -1320,7 +1657,7 @@
       "Detected 32 source files; examples: Ablation/ablation_runner.py, Ablation/configs.py, Ablation/configs_gcn.py, Ablation/gcn_ablation_runner.py, Action_Recognition/eval_action_classifier.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:15.546396+00:00",
+    "code_checked_at": "2026-12-12T00:20:00.310917+00:00",
     "authors": [
       "Sihat Afnan",
       "Unnat Jain",
@@ -1363,7 +1700,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-10T23:57:16.660234+00:00",
+    "code_checked_at": "2026-12-12T00:20:01.620368+00:00",
     "authors": [
       "Yusu Fang",
       "Zhenyu Wei",
@@ -1401,7 +1738,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.604034+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.107270+00:00",
     "authors": [
       "Yufei Liu",
       "Xieyuanli Chen",
@@ -1445,7 +1782,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.737506+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.322730+00:00",
     "authors": [
       "Haizhou Wang",
       "Yiting He",
@@ -1488,7 +1825,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.766183+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.370717+00:00",
     "authors": [
       "Jonas Kiemel",
       "Minoru Asada",
@@ -1525,7 +1862,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.865276+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.418028+00:00",
     "authors": [
       "Andrew Ting Yan Li",
       "Zhelin Yang",
@@ -1564,7 +1901,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.896395+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.458797+00:00",
     "authors": [
       "Zhixing Zhang",
       "Yinhuai Wang",
@@ -1611,7 +1948,7 @@
       "Detected 83 source files; examples: appendix_page.py, build.py, code/bench/bench_g1.py, code/checks/arm3_final_tests.py, code/checks/arm3_page.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:17.924912+00:00",
+    "code_checked_at": "2026-12-12T00:20:03.497353+00:00",
     "authors": [
       "Sam Padilla"
     ],
@@ -1644,7 +1981,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:19.153463+00:00",
+    "code_checked_at": "2026-12-12T00:20:04.726301+00:00",
     "authors": [
       "Hongyi Jing",
       "Jionghao Wang",
@@ -1696,7 +2033,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:19.187191+00:00",
+    "code_checked_at": "2026-12-12T00:20:04.774822+00:00",
     "authors": [
       "Chenhui Dong",
       "Zhipeng Wang",
@@ -1741,7 +2078,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:19.336130+00:00",
+    "code_checked_at": "2026-12-12T00:20:05.088573+00:00",
     "authors": [
       "Brooke Zita Vrbanic",
       "MengCheng Lau"
@@ -1773,7 +2110,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.109238+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.110495+00:00",
     "authors": [
       "Wontaek Kim",
       "Daesol Cho",
@@ -1813,7 +2150,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.254357+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.256581+00:00",
     "authors": [
       "Gangyang Li",
       "Weitao Zhang",
@@ -1857,7 +2194,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.285214+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.303222+00:00",
     "authors": [
       "Yuwei Gui",
       "Shuai Yuan",
@@ -1896,7 +2233,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.366752+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.368838+00:00",
     "authors": [
       "Han Yu",
       "Yubiao Ma"
@@ -1932,7 +2269,7 @@
     "code_evidence": [
       "Publication/project page: Code  (Coming Soon"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.465239+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.416299+00:00",
     "authors": [
       "Yifei Huang",
       "Yazhao Yang",
@@ -1984,7 +2321,7 @@
       "Detected 4 source files; examples: examples/load_dataset.py, tests/test_paper_tables.py, tools/score_results.py, tools/validate_protocol.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:20.635287+00:00",
+    "code_checked_at": "2026-12-12T00:20:07.647379+00:00",
     "authors": [
       "Yeongjae Choi",
       "Woo-han Yun",
@@ -2023,7 +2360,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:21.756157+00:00",
+    "code_checked_at": "2026-12-12T00:20:08.859087+00:00",
     "authors": [
       "Quancheng Qian",
       "Peng Zhai",
@@ -2068,7 +2405,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:21.792826+00:00",
+    "code_checked_at": "2026-12-12T00:20:08.907776+00:00",
     "authors": [
       "Qixin Xiao",
       "Zhengjie Xu",
@@ -2108,7 +2445,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:21.925133+00:00",
+    "code_checked_at": "2026-12-12T00:20:09.103368+00:00",
     "authors": [
       "Yinxi Wang",
       "Yiming Zhang",
@@ -2154,10 +2491,10 @@
     "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Detected 243 source files; examples: scripts/data/dexterous/oakink2_manifest.py, scripts/data/hoi/humoto_object_parts.py, scripts/data/hoi/humoto_to_smplx.py, scripts/data/locomotion/100style_to_smplx.py, scripts/data/locomotion/100style_to_soma.py",
+      "Detected 270 source files; examples: scripts/data/dexterous/oakink2_manifest.py, scripts/data/hoi/humoto_object_parts.py, scripts/data/hoi/humoto_to_smplx.py, scripts/data/locomotion/100style_to_smplx.py, scripts/data/locomotion/100style_to_soma.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:22.048258+00:00",
+    "code_checked_at": "2026-12-12T00:20:09.446485+00:00",
     "authors": [
       "Zuxing Lu",
       "Jinyi Sun",
@@ -2200,7 +2537,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:23.066150+00:00",
+    "code_checked_at": "2026-12-12T00:20:10.733755+00:00",
     "authors": [
       "Chenhao Liu",
       "Ningyuan Tian",
@@ -2238,7 +2575,7 @@
       "Detected 48 source files; examples: scripts/benchmark.py, scripts/list_envs.py, scripts/mujoco_sim2sim.py, scripts/rsl_rl/cli_args.py, scripts/rsl_rl/export.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:23.097715+00:00",
+    "code_checked_at": "2026-12-12T00:20:10.783663+00:00",
     "authors": [
       "Ariel Bowen Hu",
       "Ishneet Sukhvinder Singh",
@@ -2282,7 +2619,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:24.035928+00:00",
+    "code_checked_at": "2026-12-12T00:20:12.516878+00:00",
     "authors": [
       "Kenya Mori",
       "Shoichi Matsuda",
@@ -2322,7 +2659,7 @@
       "Detected 29 source files; examples: st_rl/common/adaptive_sampling.py, st_rl/common/domain_rand.py, st_rl/common/g1.py, st_rl/common/math_utils.py, st_rl/common/motion.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-10T23:57:24.066288+00:00",
+    "code_checked_at": "2026-12-12T00:20:12.563300+00:00",
     "authors": [
       "Daniel Morton",
       "Marco Pavone",
@@ -2359,7 +2696,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:25.395848+00:00",
+    "code_checked_at": "2026-12-12T00:20:13.783819+00:00",
     "authors": [
       "Aneesh Chavan",
       "Claudia Castagna",
@@ -2398,7 +2735,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:25.521172+00:00",
+    "code_checked_at": "2026-12-12T00:20:13.940850+00:00",
     "authors": [
       "Mengfan Liu",
       "Dianyu Yin",
@@ -2438,7 +2775,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-10T23:57:25.552757+00:00",
+    "code_checked_at": "2026-12-12T00:20:13.985811+00:00",
     "authors": [
       "Jan Stiefel",
       "Arthur Alleaume",
@@ -7739,7 +8076,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:17.565184+00:00",
+    "code_checked_at": "2026-12-12T00:20:35.183779+00:00",
     "authors": [
       "Roberto Mauceri",
       "Stefano Dafarra",
@@ -7779,7 +8116,7 @@
     "code_evidence": [
       "Publication/project page: Code  coming soon"
     ],
-    "code_checked_at": "2026-11-13T03:28:17.859043+00:00",
+    "code_checked_at": "2026-12-12T00:20:35.231503+00:00",
     "authors": [
       "Mengjie Zhao",
       "Yuxin Chen",
@@ -7822,7 +8159,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:17.961572+00:00",
+    "code_checked_at": "2026-12-12T00:20:35.424096+00:00",
     "authors": [
       "Jean-Pierre Sleiman",
       "Bilal Hammoud",
@@ -7862,7 +8199,7 @@
     "code_evidence": [
       "Publication/project page: Code Coming soon"
     ],
-    "code_checked_at": "2026-11-13T03:28:18.630919+00:00",
+    "code_checked_at": "2026-12-12T00:20:36.706660+00:00",
     "authors": [
       "Ju Dong",
       "Xinyu Xiao",
@@ -7912,7 +8249,7 @@
     "code_evidence": [
       "Publication/project page: Code Coming soon"
     ],
-    "code_checked_at": "2026-11-13T03:28:19.039319+00:00",
+    "code_checked_at": "2026-12-12T00:20:37.013075+00:00",
     "authors": [
       "Mingyu Wang",
       "Si Li",
@@ -7953,7 +8290,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:19.179051+00:00",
+    "code_checked_at": "2026-12-12T00:20:38.255726+00:00",
     "authors": [
       "Donggeon Kim",
       "Hyungho Chris Choi",
@@ -7991,7 +8328,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.095297+00:00",
+    "code_checked_at": "2026-12-12T00:20:38.914117+00:00",
     "authors": [
       "Han Zhang",
       "Sicheng Lu",
@@ -8030,7 +8367,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.147533+00:00",
+    "code_checked_at": "2026-12-12T00:20:38.962849+00:00",
     "authors": [
       "Xiang Li",
       "Linlin Ou",
@@ -8072,7 +8409,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.191128+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.007718+00:00",
     "authors": [
       "Zhongkai Gu",
       "Yang Liu",
@@ -8109,7 +8446,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.442570+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.053158+00:00",
     "authors": [
       "Hao Zhu",
       "Jorge Peña-Queralta"
@@ -8148,7 +8485,7 @@
       "Project page has insufficient readable content; may require JavaScript",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.479060+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.102930+00:00",
     "authors": [
       "Seonghyeon Lim",
       "Hyeonwoo Lee",
@@ -8184,7 +8521,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.656727+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.219689+00:00",
     "authors": [
       "Daigo Suhara",
       "Tomoko Yonezawa"
@@ -8217,7 +8554,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.922618+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.273677+00:00",
     "authors": [
       "Haoyang Li",
       "Keqi Zhu",
@@ -8257,7 +8594,7 @@
       "Detected 296 source files; examples: projects/hug/scripts/real/calibration/g1_calibration.py, projects/hug/scripts/real/calibration/teach_arm_qpos.py, projects/hug/scripts/real/check_camera.py, projects/hug/scripts/real/check_hand.py, projects/hug/scripts/real/grasp.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T03:28:20.960417+00:00",
+    "code_checked_at": "2026-12-12T00:20:39.319938+00:00",
     "authors": [
       "Xuanbin Peng",
       "Lai Wei",
@@ -8296,7 +8633,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:22.385804+00:00",
+    "code_checked_at": "2026-12-12T00:20:41.080285+00:00",
     "authors": [
       "Feng Tian",
       "Yulin An",
@@ -8335,7 +8672,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:22.701147+00:00",
+    "code_checked_at": "2026-12-12T00:20:41.127208+00:00",
     "authors": [
       "Haizhou Ge",
       "Mengshuo Wang",
@@ -8373,7 +8710,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-13T03:28:22.971539+00:00",
+    "code_checked_at": "2026-12-12T00:20:41.176130+00:00",
     "authors": [
       "Archon Robotics",
       " :",
@@ -34850,12 +35187,10 @@
     "comments": "The experiments in the paper need to be further supplemented, and more methods should be considered for expansion",
     "code_status": "partial",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/ds199895/DualTHOR",
       "README: [ ] Release training code and pretrained weights",
-      "Detected 11 implementation files; examples: python/actions.py, python/controller.py, python/robot_control/robot_arm.py, python/robot_control/robot_arm_ik.py, python/robot_control/robot_hand.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 11 source files"
     ],
-    "code_checked_at": "2026-11-13T01:55:37.958405+00:00",
+    "code_checked_at": "2026-12-12T00:20:30.041209+00:00",
     "authors": [],
     "published": "2025-06",
     "published_date": "2025-06-01",
@@ -37629,11 +37964,10 @@
     "comments": "CVPR 2025. Project Page: https://sirui-xu.github.io/InterMimic/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/Sirui-Xu/InterMimic",
-      "Detected 43 implementation files; examples: isaacgym/src/intermimic/env/tasks/base_task.py, isaacgym/src/intermimic/env/tasks/humanoid.py, isaacgym/src/intermimic/env/tasks/humanoid_g1.py, isaacgym/src/intermimic/env/tasks/intermimic.py, isaacgym/src/intermimic/env/tasks/intermimic_all.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 43 source files; examples: isaacgym/src/intermimic/env/tasks/base_task.py, isaacgym/src/intermimic/env/tasks/humanoid.py, isaacgym/src/intermimic/env/tasks/humanoid_g1.py, isaacgym/src/intermimic/env/tasks/intermimic.py, isaacgym/src/intermimic/env/tasks/intermimic_all.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:27.008923+00:00",
+    "code_checked_at": "2026-12-12T00:20:16.042741+00:00",
     "authors": [],
     "published": "2025-02",
     "published_date": "2025-02-01",
@@ -37951,14 +38285,13 @@
     "paper_url": "https://arxiv.org/abs/2412.13211",
     "project_url": "https://arth-shukla.github.io/mshab/",
     "repository_url": "https://github.com/arth-shukla/mshab",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/arth-shukla/mshab",
-      "Detected 54 implementation files; examples: mshab/agents/bc/agent.py, mshab/agents/dp/agent.py, mshab/agents/dp/conditional_unet1d.py, mshab/agents/dp/evaluate.py, mshab/agents/dp/make_env.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 54 source files; examples: mshab/agents/bc/agent.py, mshab/agents/dp/agent.py, mshab/agents/dp/conditional_unet1d.py, mshab/agents/dp/evaluate.py, mshab/agents/dp/make_env.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:55:43.886994+00:00",
+    "code_checked_at": "2026-12-12T00:20:32.805466+00:00",
     "authors": [],
     "published": "2024-12",
     "published_date": "2024-12-01",
@@ -38046,11 +38379,10 @@
     "comments": "20 pages, 7 figures",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/cypypccpy/ObjDexEnvs",
-      "Detected 12 implementation files; examples: dexteroushandenvs/high_level_planner/data_utils.py, dexteroushandenvs/tasks/dexterous_hand_arctic.py, dexteroushandenvs/tasks/hand_base/base_task.py, dexteroushandenvs/tasks/hand_base/vec_task_rlgames.py, dexteroushandenvs/train_rlgames.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 12 source files; examples: dexteroushandenvs/high_level_planner/data_utils.py, dexteroushandenvs/tasks/dexterous_hand_arctic.py, dexteroushandenvs/tasks/hand_base/base_task.py, dexteroushandenvs/tasks/hand_base/vec_task_rlgames.py, dexteroushandenvs/train_rlgames.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:28.145753+00:00",
+    "code_checked_at": "2026-12-12T00:20:17.341406+00:00",
     "authors": [],
     "published": "2024-11",
     "published_date": "2024-11-01",
@@ -38368,11 +38700,10 @@
     "comments": "Accepted for oral presentation at 8th Annual Conference on Robot Learning. Project website: https://ut-austin-rpl.github.io/OKAMI/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/UT-Austin-RPL/OKAMI",
-      "Detected 308 implementation files; examples: okami/act/act/imitate_episodes.py, okami/act/act/init_path.py, okami/act/act/policy.py, okami/act/act/utils.py, okami/act/detr/main.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 308 source files; examples: okami/act/act/imitate_episodes.py, okami/act/act/init_path.py, okami/act/act/policy.py, okami/act/act/utils.py, okami/act/detr/main.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:30.139233+00:00",
+    "code_checked_at": "2026-12-12T00:20:20.238887+00:00",
     "authors": [],
     "published": "2024-10",
     "published_date": "2024-10-01",
@@ -38759,11 +39090,10 @@
     "comments": "Webpage: https://ace-teleop.github.io/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/ACETeleop/ACETeleop",
-      "Detected 27 implementation files; examples: ace_teleop/cam/single_hand_detector.py, ace_teleop/configs/server/ace_const.py, ace_teleop/control/controller.py, ace_teleop/control/filters.py, ace_teleop/control/motion_control.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 27 source files; examples: ace_teleop/cam/single_hand_detector.py, ace_teleop/configs/server/ace_const.py, ace_teleop/control/controller.py, ace_teleop/control/filters.py, ace_teleop/control/motion_control.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:29.712153+00:00",
+    "code_checked_at": "2026-12-12T00:20:18.922822+00:00",
     "authors": [],
     "published": "2024-08",
     "published_date": "2024-08-01",
@@ -38817,14 +39147,13 @@
     "paper_url": "https://arxiv.org/abs/2408.15270",
     "project_url": "https://ingrid789.github.io/SkillMimic/",
     "repository_url": "https://github.com/wyhuai/SkillMimic",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/wyhuai/SkillMimic",
-      "Detected 35 implementation files; examples: blender_for_SkillMimic/motionseq2mesh.py, blender_for_SkillMimic/render_figure.py, blender_for_SkillMimic/render_video.py, skillmimic/env/tasks/base_task.py, skillmimic/env/tasks/hrl_circling.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 35 source files; examples: blender_for_SkillMimic/motionseq2mesh.py, blender_for_SkillMimic/render_figure.py, blender_for_SkillMimic/render_video.py, skillmimic/env/tasks/base_task.py, skillmimic/env/tasks/hrl_circling.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:31.438855+00:00",
+    "code_checked_at": "2026-12-12T00:20:21.908761+00:00",
     "authors": [],
     "published": "2024-08",
     "published_date": "2024-08-01",
@@ -39153,11 +39482,10 @@
     "comments": "RSS 2024",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/robocasa/robocasa",
-      "Detected 732 implementation files; examples: robocasa/demos/demo_kitchen_scenes.py, robocasa/demos/demo_objects.py, robocasa/demos/demo_tasks.py, robocasa/demos/demo_teleop.py, robocasa/environments/kitchen/atomic/kitchen_blender.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 732 source files; examples: robocasa/demos/demo_kitchen_scenes.py, robocasa/demos/demo_objects.py, robocasa/demos/demo_tasks.py, robocasa/demos/demo_teleop.py, robocasa/environments/kitchen/atomic/kitchen_blender.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:31.489957+00:00",
+    "code_checked_at": "2026-12-12T00:20:23.200234+00:00",
     "authors": [],
     "published": "2024-06",
     "published_date": "2024-06-01",
@@ -39456,11 +39784,10 @@
     "comments": "Website: https://expressive-humanoid.github.io",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/chengxuxin/expressive-humanoid",
-      "Detected 117 implementation files; examples: ASE/ase/env/tasks/base_task.py, ASE/ase/env/tasks/humanoid.py, ASE/ase/env/tasks/humanoid_amp.py, ASE/ase/env/tasks/humanoid_amp_getup.py, ASE/ase/env/tasks/humanoid_amp_task.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 117 source files; examples: ASE/ase/env/tasks/base_task.py, ASE/ase/env/tasks/humanoid.py, ASE/ase/env/tasks/humanoid_amp.py, ASE/ase/env/tasks/humanoid_amp_getup.py, ASE/ase/env/tasks/humanoid_amp_task.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:32.745839+00:00",
+    "code_checked_at": "2026-12-12T00:20:24.358164+00:00",
     "authors": [],
     "published": "2024-02",
     "published_date": "2024-02-01",
@@ -39726,11 +40053,10 @@
     "comments": "A unified Human-Scene Interaction framework that supports versatile interactions through language commands.Project URL: https://xizaoqu.github.io/unihsi/ . Code: https://github.com/OpenRobotLab/UniHSI",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/OpenRobotLab/UniHSI",
-      "Detected 43 implementation files; examples: data/cp_partnet_test.py, data/cp_partnet_train.py, data/cp_scannet_test.py, unihsi/env/tasks/base_task.py, unihsi/env/tasks/humanoid.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 43 source files; examples: data/cp_partnet_test.py, data/cp_partnet_train.py, data/cp_scannet_test.py, unihsi/env/tasks/base_task.py, unihsi/env/tasks/humanoid.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:33.456775+00:00",
+    "code_checked_at": "2026-12-12T00:20:25.580252+00:00",
     "authors": [],
     "published": "2023-09",
     "published_date": "2023-09-01",
@@ -39786,11 +40112,10 @@
     "comments": "Project page: https://threedle.github.io/TEDi/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/threedle/TEDi",
-      "Detected 14 implementation files; examples: src/models/attention.py, src/models/datasets.py, src/models/diffusion.py, src/models/layers.py, src/models/losses.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 14 source files; examples: src/models/attention.py, src/models/datasets.py, src/models/diffusion.py, src/models/layers.py, src/models/losses.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:55:46.962391+00:00",
+    "code_checked_at": "2026-12-12T00:20:34.022052+00:00",
     "authors": [],
     "published": "2023-07",
     "published_date": "2023-07-01",
@@ -39870,16 +40195,16 @@
     "arxiv_id": "2305.06456",
     "title": "Perpetual Humanoid Control for Real-time Simulated Avatars",
     "paper_url": "https://arxiv.org/abs/2305.06456",
-    "project_url": "https://zhengyiluo.github.io/PHC/",
+    "project_url": "http://www.zhengyiluo.com/PHC-Site/",
     "repository_url": "https://github.com/ZhengyiLuo/PHC",
     "comments": "ICCV 2023. Project page: https://zhengyiluo.github.io/PHC/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/ZhengyiLuo/PHC",
-      "Detected 111 implementation files; examples: phc/env/tasks/base_task.py, phc/env/tasks/humanoid.py, phc/env/tasks/humanoid_amp.py, phc/env/tasks/humanoid_amp_getup.py, phc/env/tasks/humanoid_amp_task.py",
-      "Completeness and reproducibility have not been verified"
+      "Selected repository explicitly linked in paper metadata; other project-page links may be related work: https://github.com/ZhengyiLuo/PHC",
+      "Detected 111 source files; examples: phc/env/tasks/base_task.py, phc/env/tasks/humanoid.py, phc/env/tasks/humanoid_amp.py, phc/env/tasks/humanoid_amp_getup.py, phc/env/tasks/humanoid_amp_task.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:35.183299+00:00",
+    "code_checked_at": "2026-12-12T00:20:27.336531+00:00",
     "authors": [],
     "published": "2023-05",
     "published_date": "2023-05-01",
@@ -40081,14 +40406,13 @@
     "paper_url": "https://arxiv.org/abs/2205.01906",
     "project_url": "https://xbpeng.github.io/projects/ASE/index.html",
     "repository_url": "https://github.com/nv-tlabs/ASE",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/nv-tlabs/ASE",
-      "Detected 54 implementation files; examples: ase/env/tasks/base_task.py, ase/env/tasks/humanoid.py, ase/env/tasks/humanoid_amp.py, ase/env/tasks/humanoid_amp_getup.py, ase/env/tasks/humanoid_amp_task.py",
-      "Completeness and reproducibility have not been verified"
+      "Detected 54 source files; examples: ase/env/tasks/base_task.py, ase/env/tasks/humanoid.py, ase/env/tasks/humanoid_amp.py, ase/env/tasks/humanoid_amp_getup.py, ase/env/tasks/humanoid_amp_task.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-13T01:54:36.031414+00:00",
+    "code_checked_at": "2026-12-12T00:20:28.840231+00:00",
     "authors": [],
     "published": "2022-08",
     "published_date": "2022-08-01",

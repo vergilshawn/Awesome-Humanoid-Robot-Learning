@@ -43,7 +43,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09024)
 - **Project:** [Project page](https://us03316-1.github.io/physbridge/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -51,7 +51,7 @@
 
 </details>
 
-- **Authors:** Jeong tae Lee, Seokju Lee, Jeonghyeok Lim, Doo-Yeol Koh, Kyung-Soo Kim
+- **Authors:** Jeongtae Lee, Seokju Lee, Jeonghyeok Lim, Doo-Yeol Koh, Kyung-Soo Kim
 - **Published:** 2026-12
 - **Tags:**
   - Simulator
@@ -69,7 +69,7 @@ To execute multiple skills seamlessly, humanoid robots must be able to enter the
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06159)
 - **Project:** [Project page](https://robo-mo.github.io/)
-- **Code checked:** 2026-12-10
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
