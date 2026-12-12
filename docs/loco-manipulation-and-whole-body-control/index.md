@@ -42,7 +42,7 @@
 
 ## Recent Papers
 
-## Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
+## 🌟 Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16207)
 - **Project:** [Project page](https://nangongyeee.github.io/Emelia/)
@@ -51,8 +51,8 @@
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- README: code *(Coming soon
-- Detected 0 source files
+- Detected 22 source files; examples: deploy/download_models.py, deploy/hrsi_deploy/bridge_ipc.py, deploy/hrsi_deploy/contract.py, deploy/hrsi_deploy/observation.py, deploy/hrsi_deploy/onnx_session.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

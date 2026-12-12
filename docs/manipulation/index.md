@@ -318,7 +318,7 @@ Contact transitions allow humanoid robots to redistribute object support across 
 ## Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.39044)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -345,7 +345,7 @@ Catching arbitrary objects requires generalization to novel projectiles and real
 ## A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.36789)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 

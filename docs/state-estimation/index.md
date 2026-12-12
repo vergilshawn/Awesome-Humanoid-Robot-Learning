@@ -325,7 +325,7 @@ We present a progressive imitation framework that learns terrain-appropriate hum
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.06908)
 - **Project:** [Project page](https://apple-aiml-research.github.io/ml-halo/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -382,7 +382,7 @@ Humanoid loco-manipulation requires coordinating object acquisition, transport, 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.42097)
 - **Project:** [Project page](https://lu-yidan.github.io/ROOF/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 

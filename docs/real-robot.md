@@ -1749,7 +1749,7 @@ Humanoid locomotion policies trained without an explicit smoothness objective te
 ## Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.06564)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1834,7 +1834,7 @@ We test whether Koopman structure helps a differentiable world model used to tra
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.42097)
 - **Project:** [Project page](https://lu-yidan.github.io/ROOF/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1862,7 +1862,7 @@ A fallen humanoid beneath an overhead obstacle faces a coupled recovery problem.
 ## REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.42053)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1888,7 +1888,7 @@ Foundation models are becoming remarkably reliable at high-level reasoning, yet 
 ## Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.40003)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1916,7 +1916,7 @@ Humanoids have become increasingly agile and capable in real-world environments.
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.36615)
 - **Project:** [Project page](https://aioznetwork.github.io/HumiMimic/)
 - **Repository:** [Code](https://github.com/AIOZNetwork/HumiMimic)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1945,7 +1945,7 @@ Enabling a humanoid to interact naturally with human partners requires preservin
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.36546)
 - **Project:** [Project page](https://aislab-sustech.github.io/REACH/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1974,7 +1974,7 @@ Humanoid locomotion in confined spaces requires continuous height adaptation acr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.36507)
 - **Project:** [Project page](https://graft-humanoid.github.io/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2001,7 +2001,7 @@ Humanoid behavior foundation models (BFMs) provide reusable whole-body motion pr
 ## Whole-Body Humanoid Control via Stochastic Motion Tokenization
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.36452)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2030,7 +2030,7 @@ While velocity-commanded RL policies are effective for controlling quadrupeds, t
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.35075)
 - **Project:** [Project page](https://young-bit.github.io/zero-hlm/)
 - **Repository:** [Code](https://github.com/BIGAI-General-Vision-Lab/Zero-HLM-Bench)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2059,7 +2059,7 @@ Learning generalizable humanoid loco-manipulation remains bottlenecked by costly
 ## HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.34186)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2089,7 +2089,7 @@ Extending Vision-Language-Action models (VLAs) to humanoid robots requires coord
 ## HumanoidNDM: Closing the Training-Deployment Gap of Motion Tracking via Humanoid Neural Dynamics Model
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.34126)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-12
 
 <details><summary>Code verification details / 核验依据</summary>
 
