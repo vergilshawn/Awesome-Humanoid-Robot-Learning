@@ -47,7 +47,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17317)
 - **Project:** [Project page](https://canonmimic.github.io/)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -72,7 +72,7 @@ Whole-body motion tracking serves as a core foundation for humanoid motor skills
 ## BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16671)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +98,7 @@ Humanoid robots require reliable terrain perception when traversing complex terr
 ## TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16392)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -124,7 +124,7 @@ Recovering physically executable humanoid motions from monocular video offers a 
 ## Reflexshield: force-estimated action blending for compliant humanoid control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16264)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -150,7 +150,7 @@ Unexpected contact alters the control requirements while the task objective rema
 ## LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.15247)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -175,7 +175,7 @@ Humanoid navigation on rough terrain often uses perception, planning, and locomo
 ## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -200,7 +200,7 @@ Heart-rate (HR) feedback is widely used to regulate running intensity, yet runne
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14127)
 - **Project:** [Project page](https://yhc-1.github.io/SoLO/)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -226,7 +226,7 @@ Recent advances in latent humanoid control have enabled high-level skills such a
 ## ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12375)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -251,7 +251,7 @@ Visual adversarial patches optimized through digital image overlays can lose eff
 ## Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12968)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -278,7 +278,7 @@ Motion Atlas enables zero-shot humanoid control by coupling a promptable control
 ## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12774)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -306,7 +306,7 @@ Reinforcement Learning enables humanoids to learn agile whole-body skills direct
 ## Scalable Simulation of Humanoid Walking on Sand with Learned Contact
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12146)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -334,7 +334,7 @@ Training humanoid walking policies on sand requires predicting how yielding terr
 ## Kinodynamic Motion Diffusion via Temporal-Difference Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12040)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -362,7 +362,7 @@ Autoregressive motion diffusion models act as kinematic world models, typically 
 ## Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11355)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -392,7 +392,7 @@ Natural humanoid locomotion requires more than stable velocity tracking: upper-b
 ## A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11214)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -415,7 +415,7 @@ Developing expressive motion for non-humanoid companion robots is a growing area
 ## Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09601)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -443,7 +443,7 @@ We show that a whole-body motion tracking policy trained in 15 minutes on one GP
 ## Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06981)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -471,7 +471,7 @@ Anticipating physical harm is crucial for humanoid robots acting in unstructured
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06920)
 - **Project:** [Project page](https://by-crux.github.io/thinking-faster/)
 - **Repository:** [Code](https://github.com/By-Crux/thinking-faster)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 

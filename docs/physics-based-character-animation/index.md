@@ -43,7 +43,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09024)
 - **Project:** [Project page](https://us03316-1.github.io/physbridge/)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -23,7 +23,7 @@ Papers with real humanoid robot deployment and experiments.
 ## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -47,7 +47,7 @@ Heart-rate (HR) feedback is widely used to regulate running intensity, yet runne
 ## Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.13867)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +77,7 @@ Whole-body loco-manipulation for humanoid robots is becoming more complex with t
 ## ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12375)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -102,7 +102,7 @@ Visual adversarial patches optimized through digital image overlays can lose eff
 ## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12774)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -130,7 +130,7 @@ Reinforcement Learning enables humanoids to learn agile whole-body skills direct
 ## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -161,7 +161,7 @@ This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DR
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12289)
 - **Project:** [Project page](https://agentmimic.github.io/)
 - **Repository:** [Code](https://github.com/jasoon-chen/AgentMimic)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -189,7 +189,7 @@ Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet e
 ## Kinodynamic Motion Diffusion via Temporal-Difference Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12040)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -218,7 +218,7 @@ Autoregressive motion diffusion models act as kinematic world models, typically 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -248,7 +248,7 @@ Humanoid robots need to coordinate locomotion, posture, and dexterous hand actio
 ## Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11355)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -278,7 +278,7 @@ Natural humanoid locomotion requires more than stable velocity tracking: upper-b
 ## OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10940)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -308,7 +308,7 @@ Achieving generalizable humanoid loco-manipulation across diverse workspaces rem
 ## Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09601)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -338,7 +338,7 @@ We show that a whole-body motion tracking policy trained in 15 minutes on one GP
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.08956)
 - **Project:** [Project page](https://yangning-k.github.io/LoopVLN/)
 - **Repository:** [Code](https://github.com/Yangning-k/LoopVLN_Code)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -369,7 +369,7 @@ Recent agentic vision-and-language navigation (VLN) methods improve the flexibil
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.07435)
 - **Project:** [Project page](https://agenthoi.github.io/)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -398,7 +398,7 @@ Humanoid robots for general-purpose applications must handle interactions beyond
 ## CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.06923)
-- **Code checked:** 2026-12-12
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1636,7 +1636,7 @@ We present a pipeline for transferring Awa Odori, a traditional Japanese festiva
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.08664)
 - **Project:** [Project page](https://roboforpc.github.io/)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1667,7 +1667,7 @@ Humanoid robots are expected to take over strenuous material handling in manufac
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.08407)
 - **Project:** [Project page](https://von31.github.io/social-humanoid/)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1694,7 +1694,7 @@ Humanoid robots are typically trained as solitary agents, leaving them unable to
 ## AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.07712)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1719,7 +1719,7 @@ Social touch interactions, such as handshakes, fist bumps, and hugs, require hum
 ## PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.07679)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2114,7 +2114,7 @@ Humanoid robots have recently achieved remarkable success in motion tracking. Ho
 ## Active Reachability Learning for Humanoid Recoverability Monitoring
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.33317)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2142,7 +2142,7 @@ Deploying humanoid task policies requires reliable runtime monitors that anticip
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.33172)
 - **Project:** [Project page](https://www.youtube.com/watch?v=Ch0divLg64w&feature=youtu.be)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2168,7 +2168,7 @@ We present RAIWAY, an in-house wheeled bipedal robot with 20-inch wheels, togeth
 ## CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.32460)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2197,7 +2197,7 @@ Recent advances in large-scale human motion data, motion retargeting, and motion
 ## Not an Accident: Exploiting Safety Filter Inadequacy in Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.31923)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2226,7 +2226,7 @@ As humanoid robots move from research laboratories toward deployment in human-ce
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.31166)
 - **Project:** [Project page](https://memory-before-goal.github.io/)
 - **Repository:** [Code](https://github.com/crystalccy1/MemoryBeforeGoal)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2256,7 +2256,7 @@ Humanoid loco-manipulation in dynamic scenes is non-Markovian: cues vanish as ob
 ## Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.30540)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2287,7 +2287,7 @@ Human motion retargeting bridges the embodiment gap between humans and humanoid 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.30061)
 - **Project:** [Project page](https://osheraz.github.io/RISE/)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2314,11 +2314,11 @@ Humanoid fall recovery requires selecting a motion that suits both the surroundi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.29030)
 - **Project:** [Project page](https://www.linkedin.com/posts/neeladwani_humanoids2026-robotics-humanoidrobots-ugcPost-7514419716610797568-7apZ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7514419822374559744&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAABtRrmIBntFjKL2yy-iArTo9aTDQ0oLPOcA)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Publication/project page: Code: coming soon
 
 </details>
 

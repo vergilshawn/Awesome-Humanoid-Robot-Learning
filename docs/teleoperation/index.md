@@ -158,7 +158,7 @@ Humanoid motion tracking is fundamental to reproducing human motions on humanoid
 ## AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.07712)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -185,7 +185,7 @@ Social touch interactions, such as handshakes, fist bumps, and hugs, require hum
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.32966)
 - **Project:** [Project page](https://awfuact.github.io/vit-h/)
 - **Repository:** [Code](https://github.com/mileret/ViT-H-release)
-- **Code checked:** 2026-11-13
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -213,7 +213,7 @@ Learning humanoid control from monocular human videos offers a scalable way to a
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.29903)
 - **Project:** [Project page](https://xiaohu-art.github.io/Track/)
 - **Repository:** [Code](https://github.com/xiaohu-art/Track)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -242,7 +242,7 @@ Real-time whole-body humanoid teleoperation remains challenging due to the compu
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.29169)
 - **Project:** [Project page](https://logosintelligencelab.github.io/SMR/)
 - **Repository:** [Code](https://github.com/LogosIntelligenceLab/SMR)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -270,7 +270,7 @@ Retargeting human motion to humanoids requires preserving motion semantics while
 ## Warping the Workspace: Expanding Visual Access with Adjustable Reach Mapping for Humanoid Teleoperation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.28712)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 

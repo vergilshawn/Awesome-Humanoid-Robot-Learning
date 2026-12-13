@@ -371,11 +371,11 @@ Humanoid dexterous hands are a core component of embodied intelligence, enabling
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.29030)
 - **Project:** [Project page](https://www.linkedin.com/posts/neeladwani_humanoids2026-robotics-humanoidrobots-ugcPost-7514419716610797568-7apZ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7514419822374559744&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAABtRrmIBntFjKL2yy-iArTo9aTDQ0oLPOcA)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Publication/project page: Code: coming soon
 
 </details>
 
@@ -397,7 +397,7 @@ Currently, dexterous humanoid robot hands are widely considered the final hardwa
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.28948)
 - **Project:** [Project page](https://cowboy-manip.com/)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-13
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1231,9 +1231,9 @@
   ],
   "code_audit": {
     "status_counts": {
-      "coming_soon": 60,
+      "coming_soon": 61,
       "not_found": 566,
-      "no_repository": 179,
+      "no_repository": 178,
       "available": 229,
       "empty": 14,
       "unknown": 45,
@@ -1262,7 +1262,7 @@
         "repository_url": null,
         "status": "coming_soon",
         "status_label": "Coming soon / 代码待发布",
-        "checked_at": "2026-12-12T23:04:51.434514+00:00",
+        "checked_at": "2026-12-13T22:35:33.817830+00:00",
         "evidence": [
           "Publication/project page: Code and trained policy: coming soon"
         ]
@@ -1274,7 +1274,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:51.575577+00:00",
+        "checked_at": "2026-12-13T22:35:33.931835+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1286,7 +1286,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:51.661536+00:00",
+        "checked_at": "2026-12-13T22:35:34.168747+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1298,7 +1298,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:51.786372+00:00",
+        "checked_at": "2026-12-13T22:35:34.239109+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1310,7 +1310,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:52.247972+00:00",
+        "checked_at": "2026-12-13T22:35:34.395415+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1322,7 +1322,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:52.373154+00:00",
+        "checked_at": "2026-12-13T22:35:34.506297+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1334,7 +1334,7 @@
         "repository_url": "https://github.com/Nangongyeee/Emelia",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:04:52.505778+00:00",
+        "checked_at": "2026-12-13T22:35:34.569501+00:00",
         "evidence": [
           "Detected 22 source files; examples: deploy/download_models.py, deploy/hrsi_deploy/bridge_ipc.py, deploy/hrsi_deploy/contract.py, deploy/hrsi_deploy/observation.py, deploy/hrsi_deploy/onnx_session.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -1347,7 +1347,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.168141+00:00",
+        "checked_at": "2026-12-13T22:35:43.956576+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1359,7 +1359,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.269336+00:00",
+        "checked_at": "2026-12-13T22:35:44.188778+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1371,7 +1371,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.391662+00:00",
+        "checked_at": "2026-12-13T22:35:44.232184+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1383,7 +1383,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:54.490594+00:00",
+        "checked_at": "2026-12-13T22:35:44.335331+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1395,7 +1395,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.641359+00:00",
+        "checked_at": "2026-12-13T22:35:44.476281+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1407,7 +1407,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:54.754421+00:00",
+        "checked_at": "2026-12-13T22:35:44.735117+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1419,7 +1419,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.882477+00:00",
+        "checked_at": "2026-12-13T22:35:44.826548+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1431,7 +1431,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:54.965386+00:00",
+        "checked_at": "2026-12-13T22:35:44.934019+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1443,7 +1443,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.080381+00:00",
+        "checked_at": "2026-12-13T22:35:45.166034+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1455,7 +1455,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.158817+00:00",
+        "checked_at": "2026-12-13T22:35:45.394082+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1467,7 +1467,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.238295+00:00",
+        "checked_at": "2026-12-13T22:35:45.464068+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1479,7 +1479,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.357859+00:00",
+        "checked_at": "2026-12-13T22:35:45.538453+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1491,7 +1491,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.430843+00:00",
+        "checked_at": "2026-12-13T22:35:45.581948+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1503,7 +1503,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:55.511907+00:00",
+        "checked_at": "2026-12-13T22:35:45.624763+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1515,7 +1515,7 @@
         "repository_url": "https://github.com/jasoon-chen/AgentMimic",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:04:55.633421+00:00",
+        "checked_at": "2026-12-13T22:35:45.666732+00:00",
         "evidence": [
           "Detected 19 source files; examples: agentmimic/assets.py, agentmimic/edits/ankle_damping.py, agentmimic/edits/ankle_roll_offset.py, agentmimic/edits/context.py, agentmimic/edits/exact_ankle_map.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -1528,7 +1528,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:56.888446+00:00",
+        "checked_at": "2026-12-13T22:35:46.880095+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1540,7 +1540,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.017722+00:00",
+        "checked_at": "2026-12-13T22:35:47.010483+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1552,7 +1552,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.132129+00:00",
+        "checked_at": "2026-12-13T22:35:47.077646+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1564,7 +1564,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.198806+00:00",
+        "checked_at": "2026-12-13T22:35:47.324900+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1576,7 +1576,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:57.261469+00:00",
+        "checked_at": "2026-12-13T22:35:47.369904+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1588,7 +1588,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.416959+00:00",
+        "checked_at": "2026-12-13T22:35:47.453488+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1600,7 +1600,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.480745+00:00",
+        "checked_at": "2026-12-13T22:35:47.496540+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1612,7 +1612,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:57.550924+00:00",
+        "checked_at": "2026-12-13T22:35:47.561902+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1624,7 +1624,7 @@
         "repository_url": "https://github.com/YueWangWE/WE-Dream",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:04:57.620795+00:00",
+        "checked_at": "2026-12-13T22:35:47.631548+00:00",
         "evidence": [
           "Detected 99 source files; examples: eval_utils/policy_client.py, eval_utils/policy_server.py, examples/extract_latent_pair.py, examples/read_prepared_dataset.py, examples/validate_example_embodiment.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -1637,7 +1637,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:58.779805+00:00",
+        "checked_at": "2026-12-13T22:35:48.635382+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1649,7 +1649,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:58.855290+00:00",
+        "checked_at": "2026-12-13T22:35:48.848636+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1661,7 +1661,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:58.968298+00:00",
+        "checked_at": "2026-12-13T22:35:48.929578+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1673,7 +1673,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:04:59.132210+00:00",
+        "checked_at": "2026-12-13T22:35:49.168121+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1685,7 +1685,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:04:59.235504+00:00",
+        "checked_at": "2026-12-13T22:35:49.216992+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1697,7 +1697,7 @@
         "repository_url": "https://github.com/Yangning-k/LoopVLN_Code",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:04:59.436205+00:00",
+        "checked_at": "2026-12-13T22:35:49.292739+00:00",
         "evidence": [
           "Detected 31 source files; examples: loopvln/__main__.py, loopvln/artifacts.py, loopvln/config.py, loopvln/diagnostics.py, loopvln/evaluation.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -1710,7 +1710,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:00.634441+00:00",
+        "checked_at": "2026-12-13T22:35:54.241928+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1722,7 +1722,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:00.707601+00:00",
+        "checked_at": "2026-12-13T22:35:54.286959+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1734,7 +1734,7 @@
         "repository_url": "https://github.com/unveil-humanoid-operators/UNVEIL",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:05:00.781842+00:00",
+        "checked_at": "2026-12-13T22:35:54.330472+00:00",
         "evidence": [
           "Detected 32 source files; examples: Ablation/ablation_runner.py, Ablation/configs.py, Ablation/configs_gcn.py, Ablation/gcn_ablation_runner.py, Action_Recognition/eval_action_classifier.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -1747,7 +1747,7 @@
         "repository_url": "https://github.com/Daydreamer-f/BeyondContact",
         "status": "empty",
         "status_label": "Placeholder or no implementation detected / 占位仓库或未检测到实现",
-        "checked_at": "2026-12-12T23:05:02.139448+00:00",
+        "checked_at": "2026-12-13T22:35:55.385689+00:00",
         "evidence": [
           "No implementation files detected (documentation/assets only); review required"
         ]
@@ -1759,7 +1759,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-12-12T23:05:03.382469+00:00",
+        "checked_at": "2026-12-13T22:35:56.279188+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1771,7 +1771,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:03.507026+00:00",
+        "checked_at": "2026-12-13T22:35:56.434359+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1783,7 +1783,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:03.653553+00:00",
+        "checked_at": "2026-12-13T22:35:56.476705+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1795,7 +1795,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:03.758095+00:00",
+        "checked_at": "2026-12-13T22:35:56.518656+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1807,7 +1807,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-12-12T23:05:03.844846+00:00",
+        "checked_at": "2026-12-13T22:35:56.586574+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -1819,7 +1819,7 @@
         "repository_url": "https://github.com/By-Crux/thinking-faster",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-12-12T23:05:03.956986+00:00",
+        "checked_at": "2026-12-13T22:35:56.672578+00:00",
         "evidence": [
           "Detected 83 source files; examples: appendix_page.py, build.py, code/bench/bench_g1.py, code/checks/arm3_final_tests.py, code/checks/arm3_page.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -3486,7 +3486,7 @@
         "repository_url": null,
         "status": "coming_soon",
         "status_label": "Coming soon / 代码待发布",
-        "checked_at": "2026-11-14T14:08:36.674005+00:00",
+        "checked_at": "2026-12-13T22:36:07.588623+00:00",
         "evidence": [
           "Publication/project page: Code Coming soon"
         ]
@@ -3498,7 +3498,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-14T14:08:36.758144+00:00",
+        "checked_at": "2026-12-13T22:36:11.676996+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -3510,7 +3510,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:36.846258+00:00",
+        "checked_at": "2026-12-13T22:36:11.828467+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -3522,7 +3522,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:36.876924+00:00",
+        "checked_at": "2026-12-13T22:36:11.897075+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -3534,7 +3534,7 @@
         "repository_url": null,
         "status": "unknown",
         "status_label": "Needs review / 访问失败或证据不足",
-        "checked_at": "2026-11-14T14:08:36.922044+00:00",
+        "checked_at": "2026-12-13T22:36:11.945002+00:00",
         "evidence": [
           "Project page has insufficient readable content; may require JavaScript",
           "Link discovery incomplete; absence of code cannot be confirmed"
@@ -3547,7 +3547,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:37.274809+00:00",
+        "checked_at": "2026-12-13T22:36:12.079076+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -3559,7 +3559,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:37.306561+00:00",
+        "checked_at": "2026-12-13T22:36:12.122566+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -3571,7 +3571,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:37.379245+00:00",
+        "checked_at": "2026-12-13T22:36:12.171422+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4153,7 +4153,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-13T15:23:15.639619+00:00",
+        "checked_at": "2026-12-13T22:35:59.986201+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4165,7 +4165,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:15.945779+00:00",
+        "checked_at": "2026-12-13T22:36:00.068544+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4177,7 +4177,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-13T15:23:15.993256+00:00",
+        "checked_at": "2026-12-13T22:36:00.129696+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4189,7 +4189,7 @@
         "repository_url": "https://github.com/mileret/ViT-H-release",
         "status": "partial",
         "status_label": "Partial release / 部分代码或资源待发布",
-        "checked_at": "2026-11-13T15:23:16.773445+00:00",
+        "checked_at": "2026-12-13T22:36:00.844158+00:00",
         "evidence": [
           "README: [ ] Release deployment code",
           "Detected 123 source files"
@@ -4218,7 +4218,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:18.038195+00:00",
+        "checked_at": "2026-12-13T22:36:01.922528+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4230,7 +4230,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:18.085808+00:00",
+        "checked_at": "2026-12-13T22:36:01.975577+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4242,7 +4242,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:18.132033+00:00",
+        "checked_at": "2026-12-13T22:36:02.028610+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4254,7 +4254,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:18.246220+00:00",
+        "checked_at": "2026-12-13T22:36:02.102823+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4266,7 +4266,7 @@
         "repository_url": "https://github.com/crystalccy1/MemoryBeforeGoal",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-11-13T15:23:18.294253+00:00",
+        "checked_at": "2026-12-13T22:36:02.146457+00:00",
         "evidence": [
           "Detected 187 source files; examples: examples/replay_episode.py, real/deploy/client/core.py, real/deploy/client/run_client.py, real/deploy/client/sources.py, real/deploy/client/test_client.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -4279,7 +4279,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:19.500673+00:00",
+        "checked_at": "2026-12-13T22:36:07.230503+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4291,7 +4291,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:19.550149+00:00",
+        "checked_at": "2026-12-13T22:36:07.302179+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4303,7 +4303,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:19.675357+00:00",
+        "checked_at": "2026-12-13T22:36:07.397513+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4315,7 +4315,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-13T15:23:19.723471+00:00",
+        "checked_at": "2026-12-13T22:36:07.442081+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4327,7 +4327,7 @@
         "repository_url": null,
         "status": "coming_soon",
         "status_label": "Coming soon / 代码待发布",
-        "checked_at": "2026-11-13T15:23:19.840096+00:00",
+        "checked_at": "2026-12-13T22:36:07.484711+00:00",
         "evidence": [
           "Publication/project page: Code   Coming soon"
         ]
@@ -4339,7 +4339,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-14T14:08:39.154490+00:00",
+        "checked_at": "2026-12-13T22:36:12.220224+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4351,7 +4351,7 @@
         "repository_url": "https://github.com/xiaohu-art/Track",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-11-14T14:08:39.428994+00:00",
+        "checked_at": "2026-12-13T22:36:12.296424+00:00",
         "evidence": [
           "Detected 7 source files; examples: scripts/load_npz.py, scripts/load_pkl.py, src/track/command.py, src/track/observation.py, src/track/reward.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -4364,7 +4364,7 @@
         "repository_url": "https://github.com/leggedrobotics/foothold-prediction-model",
         "status": "available",
         "status_label": "Implementation detected (completeness unverified) / 已检测到实现，完整性未核验",
-        "checked_at": "2026-11-14T14:08:40.273921+00:00",
+        "checked_at": "2026-12-13T22:36:13.154158+00:00",
         "evidence": [
           "Detected 24 source files; examples: fpm/agents/rsl_rl_ppo_cfg.py, fpm/env_cfg.py, fpm/foot_pred/labels.py, fpm/foot_pred/model.py, fpm/foot_pred/supervisor.py",
           "Completeness, dependencies, training assets and reproducibility have not been verified"
@@ -4375,11 +4375,11 @@
         "title": "PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits",
         "project_url": "https://www.linkedin.com/posts/neeladwani_humanoids2026-robotics-humanoidrobots-ugcPost-7514419716610797568-7apZ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7514419822374559744&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAABtRrmIBntFjKL2yy-iArTo9aTDQ0oLPOcA",
         "repository_url": null,
-        "status": "no_repository",
-        "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-14T14:08:41.215102+00:00",
+        "status": "coming_soon",
+        "status_label": "Coming soon / 代码待发布",
+        "checked_at": "2026-12-13T22:36:18.038556+00:00",
         "evidence": [
-          "No repository link found in inspected publication/project content"
+          "Publication/project page: Code: coming soon"
         ]
       },
       {
@@ -4389,7 +4389,7 @@
         "repository_url": "https://github.com/LogosIntelligenceLab/SMR",
         "status": "empty",
         "status_label": "Placeholder or no implementation detected / 占位仓库或未检测到实现",
-        "checked_at": "2026-11-14T14:08:42.258655+00:00",
+        "checked_at": "2026-12-13T22:36:18.723315+00:00",
         "evidence": [
           "No implementation files detected (documentation/assets only); review required"
         ]
@@ -4401,7 +4401,7 @@
         "repository_url": null,
         "status": "no_repository",
         "status_label": "Project page only / 项目页未发现仓库",
-        "checked_at": "2026-11-14T14:08:43.384196+00:00",
+        "checked_at": "2026-12-13T22:36:19.798191+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4413,7 +4413,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:43.534699+00:00",
+        "checked_at": "2026-12-13T22:36:19.913108+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
@@ -4425,7 +4425,7 @@
         "repository_url": null,
         "status": "not_found",
         "status_label": "No project/code link found / 未发现项目或代码链接",
-        "checked_at": "2026-11-14T14:08:43.848895+00:00",
+        "checked_at": "2026-12-13T22:36:19.980418+00:00",
         "evidence": [
           "No repository link found in inspected publication/project content"
         ]
