@@ -1,10 +1,10 @@
 # Manipulation
 
-**90 papers** in this category.
+**93 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (2 papers)
+- [2026-12](/manipulation/2026-12) (5 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -36,6 +36,92 @@
 ---
 
 ## Recent Papers
+
+## Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.19531)
+- **Project:** [Project page](https://current-robotics.com/currentdojo/)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Project page has insufficient readable content; may require JavaScript
+- Link discovery incomplete; absence of code cannot be confirmed
+
+</details>
+
+- **Authors:**  Current Robotics Research Team, Yaxuan Li, Yefei Chen, Zhongyi Zhou, Yu Chen, Chenguang Cui et al. (9 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Benchmark
+  - Simulation Benchmark
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Frontier LLMs can control robots directly through visual reasoning and tool use. Existing real-robot evaluations, however, largely focus on gripper-based tabletop tasks, where frontier models achieve comparable performance.
+
+---
+
+## DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18819)
+- **Project:** [Project page](https://leggedrobotics.github.io/dexanchor/)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Gilbert Tanner, Matthias Heyrman, Mayank Mittal, Shengzhi Wang, Marco Hutter
+- **Published:** 2026-12
+- **Tags:**
+  - Motion Retargeting
+  - Humanoid
+  - Trajectory Optimization
+  - Collision
+  - Manipulation
+
+### Summary
+
+Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions.
+
+---
+
+## $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18396)
+- **Project:** [Project page](https://shengyin1224.github.io/sigma0-humanoid/)
+- **Repository:** [Code](https://github.com/shengyin1224/sigma0-humanoid)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No implementation files detected (documentation/assets only); review required
+
+</details>
+
+- **Authors:** Sheng Yin, Rui Li, Jiabao Tang, Yingzhu Wang, Hanfang Liang, Qingyao Xu et al. (12 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Whole-Body Control
+  - Teleoperation
+  - Manipulation
+  - Human Demonstration
+  - Humanoid
+  - Dataset
+  - Loco-Manipulation and Whole-Body Control
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes.
+
+---
 
 ## 🌟 EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands
 
@@ -425,7 +511,7 @@ Mobile manipulators must adapt not only to objects, but also to the spatial cont
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.27242)
 - **Project:** [Project page](https://embodyhoi.github.io/)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -452,7 +538,7 @@ Humanoid dexterous manipulation needs reference motions that are both semantical
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.26855)
 - **Project:** [Project page](https://ropedia.github.io/ropedia-w0/)
 - **Repository:** [Code](https://github.com/Ropedia/ropedia-w0)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -503,92 +589,5 @@ World models enable embodied agents to anticipate action consequences, yet joint
 ### Summary
 
 We present KinoGen, a framework that synthesizes customizable humanoid loco-manipulation references through kinematically grounded video generation. KinoGen conditions a pretrained video generator on calibrated renders of the target robot and object in a simulated task instance and recovers the reference by fitting the same models to the generated two-view video, so that the reference lies in the robot configuration space by construction without a human body proxy or retargeting.
-
----
-
-## IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.39403)
-- **Project:** [Project page](https://xpeng-robotics.github.io/ironmind/)
-- **Code checked:** 2026-11-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Huimin Pan, Yufan Ren, Kunpeng Song, Siyang Wang, Xiwen Zhang, Xiaoyun Hu et al. (19 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - Vision-Language
-  - PPO
-
-### Summary
-
-Egocentric human video offers a scalable data source for dexterous manipulation, yet using it to train humanoid robots presents two challenges: (1) an embodiment gap, as human hands differ structurally from robot end-effectors and low-cost egocentric recordings lack the torso kinematics required by conventional retargeting; and (2) heterogeneous data quality, including noisy hand-pose tracking and weakly aligned text annotations. We introduce IronMind, a vision-language-action (VLA) model that uses egocentric human video and heterogeneous robot data to pretrain policies for humanoid dexterous manipulation.
-
----
-
-## DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.34724)
-- **Project:** [Project page](https://dexweave.github.io/)
-- **Repository:** [Code](https://github.com/WU-CVGL/DexWeave)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- README: [ ] Release the complete source code
-- Detected 3 source files
-
-</details>
-
-- **Authors:** Naichuan Sun, Haotian Shen, Yizhang Zhang, Luying Feng, Haoze Wang, Yuanbo Xiangli et al. (8 authors)
-- **Published:** 2026-09
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Reinforcement Learning
-  - Motion Retargeting
-  - Manipulation
-  - Transformer
-  - Human Demonstration
-  - Humanoid
-  - Distillation
-  - Policy Learning
-
-### Summary
-
-Learning dexterous humanoid loco-manipulation from human demonstrations requires transferring not only human motion, but also the coordinated interaction structure underlying the demonstrated behavior. This is challenging because embodiment differences distort the coupling among body motion, wrist placement, finger articulation, and object interaction, while kinematically accurate references may still be difficult to realize under robot dynamics.
-
----
-
-## AMBIT: Anticipatory Multimodal Body Recruitment for Bimanual Tracking on a Humanoid
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.33484)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Hanlong Li, Sihan Tan, Takeshi Ashizawa, Benjamin Yen, Kazuhiro Nakadai
-- **Published:** 2026-09
-- **Tags:**
-  - Zero-Shot
-  - MuJoCo
-  - Humanoid
-  - Torque Control
-  - PPO
-  - VAE
-  - Manipulation
-
-### Summary
-
-A humanoid with 5-DoF arms cannot track generic bimanual end-effector trajectories with its arms alone; pelvis and waist motion must be recruited, but which motion, and when, is not uniquely determined. On a Unitree R1 in fixed double support, the set of dynamically valid recruitment strategies (pelvis pose and waist trajectories) for a task is a diverse continuous manifold, and a deterministic regressor trained on it mode-averages into strategies valid only 35% of the time, against 52% for a conditional variational autoencoder (CVAE) and 82% for the best of 16 CVAE samples.
 
 ---

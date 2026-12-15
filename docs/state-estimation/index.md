@@ -1,10 +1,10 @@
 # State Estimation
 
-**38 papers** in this category.
+**39 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (4 papers)
+- [2026-12](/state-estimation/2026-12) (5 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -22,6 +22,30 @@
 ---
 
 ## Recent Papers
+
+## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Seokju Lee, Jeongtae Lee, Jeonghyeok Lim, Dongil Park, Kyung-Soo Kim
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - State Estimation
+  - Humanoid
+
+### Summary
+
+Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision.
+
+---
 
 ## Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense
 
@@ -268,7 +292,7 @@ When robots interact with elastic surfaces such as mattresses and trampolines, c
 ## A Unified Inertial Encoder for Human and Humanoid Motion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.10137)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -412,7 +436,7 @@ A fallen humanoid beneath an overhead obstacle faces a coupled recovery problem.
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.28523)
 - **Project:** [Project page](https://yutoshibata07.github.io/REACT/)
 - **Repository:** [Code](https://github.com/YutoShibata07/REACT-HHI)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -438,7 +462,7 @@ Humanoid-human interaction requires robots to operate under severe partial obser
 ## Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.26170)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -467,7 +491,7 @@ Learning from Demonstration (LfD) allows robots to learn new skills from human e
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.25288)
 - **Repository:** [Code](https://github.com/eth-siplab/HumanoidPose)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -540,32 +564,5 @@ Whole-body compliant control is essential for deploying heavy humanoids under hi
 ### Summary
 
 Differentiable simulation provides analytic gradients of robot dynamics, enabling fast and sample-efficient first-order policy optimization. However, obtaining smooth and informative gradients through rigid-body contact typically requires softened contact models, often at the expense of physical fidelity and thereby limiting learned policies largely to simulation.
-
----
-
-## BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.29850)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Tianyu Xiong, Yi Lu, Jinrui Wang, Ziqi Liang, Dandan Lei, Xiaoyang Zhou et al. (9 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Motion Retargeting
-  - Locomotion
-  - Robustness
-  - Humanoid
-  - State Estimation
-  - Simulation Benchmark
-
-### Summary
-
-Learning executable motions from human videos offers a scalable solution for humanoid robots to acquire demonstration motions. However, existing pipelines typically first construct an explicit human motion representation and then convert it into robot motions via motion retargeting.
 
 ---

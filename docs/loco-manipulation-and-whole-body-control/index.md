@@ -1,10 +1,10 @@
 # Loco-Manipulation and Whole-Body Control
 
-**385 papers** in this category.
+**387 papers** in this category.
 
 ## Months
 
-- [2026-12](/loco-manipulation-and-whole-body-control/2026-12) (26 papers)
+- [2026-12](/loco-manipulation-and-whole-body-control/2026-12) (28 papers)
 - [2026-11](/loco-manipulation-and-whole-body-control/2026-11) (47 papers)
 - [2026-10](/loco-manipulation-and-whole-body-control/2026-10) (57 papers)
 - [2026-09](/loco-manipulation-and-whole-body-control/2026-09) (34 papers)
@@ -42,12 +42,66 @@
 
 ## Recent Papers
 
+## Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.19425)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Devin Crowley, Aayam Shrestha, Alan Fern
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Whole-Body Control
+  - Manipulation
+  - Humanoid
+  - Distillation
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid skills are often trained with reinforcement learning (RL) on top of a whole-body controller (WBC) that exposes a floating-base interface. Through this interface, a task-specific skill controller issues arm targets and root commands for torso velocity and posture, while the WBC abstracts away the legs and drives their motors.
+
+---
+
+## Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18778)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Nicholas Adrian, Charles Khazoom, Shubham Singh, Steven Jens Jorgensen, Patrick M Wensing
+- **Published:** 2026-12
+- **Tags:**
+  - MPC
+  - Manipulation
+  - Human Demonstration
+  - Humanoid
+  - Motion Planning
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Dynamic manipulation of heavy payloads presents a significant challenge for humanoid robots. The large inertia of the object can substantially affect the robot's dynamics and makes it difficult to ensure stability while simultaneously satisfying physical constraints.
+
+---
+
 ## 🌟 Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16207)
 - **Project:** [Project page](https://nangongyeee.github.io/Emelia/)
 - **Repository:** [Code](https://github.com/Nangongyeee/Emelia)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,11 +131,12 @@ Humanoid locomanipulation controllers act largely as reference trackers, so thei
 ## OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16075)
-- **Code checked:** 2026-12-13
+- **Project:** [Project page](https://sii-k7.github.io/OnCue/)
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Publication/project page: Code  coming soon
 
 </details>
 
@@ -103,7 +158,7 @@ Whole-body controllers keep humanoids balanced, but adapting them to precision m
 ## Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.13867)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -133,7 +188,7 @@ Whole-body loco-manipulation for humanoid robots is becoming more complex with t
 ## Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12764)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -161,7 +216,7 @@ Humanoid robots can imitate complex whole-body motions from kinematic demonstrat
 ## Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12429)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -192,7 +247,7 @@ World models offer an efficient path to humanoid motion tracking compared to cos
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12289)
 - **Project:** [Project page](https://agentmimic.github.io/)
 - **Repository:** [Code](https://github.com/jasoon-chen/AgentMimic)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -221,7 +276,7 @@ Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet e
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12202)
 - **Project:** [Project page](https://listen-speak-move.github.io/)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -244,7 +299,7 @@ Speech language models now hold fluent spoken conversations, but speech alone do
 ## HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11989)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -272,7 +327,7 @@ Despite significant advances in humanoid locomotion and manipulation, existing b
 ## OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10940)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -304,7 +359,7 @@ Achieving generalizable humanoid loco-manipulation across diverse workspaces rem
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10741)
 - **Project:** [Project page](https://yuewangwe.github.io/WE-Dream/)
 - **Repository:** [Code](https://github.com/YueWangWE/WE-Dream)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -333,7 +388,7 @@ We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model th
 ## EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10702)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -363,7 +418,7 @@ Egocentric videos are a scalable source of everyday loco-manipulation demonstrat
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10181)
 - **Project:** [Project page](https://muscleman-robot.github.io/)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -390,7 +445,7 @@ Recent advances in humanoid whole-body control have enabled robots to reproduce 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.09664)
 - **Project:** [Project page](https://chongyang-99.github.io/SparseToBody/)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -555,60 +610,5 @@ A humanoid working among people must adjust its motion as the scene changes and 
 ### Summary
 
 Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to capture realistic motion-force phase coupling and often degrade unloaded tracking fidelity.
-
----
-
-## MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.05191)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yuwei Gui, Shuai Yuan, Siyuan Meng, Wenhao Cui, Ruibing Hou, Bingpeng Ma et al. (7 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Whole-Body Control
-  - Humanoid
-  - Distillation
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new commands mid-motion.
-
----
-
-## Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.05294)
-- **Project:** [Project page](https://zero-tracker.github.io/)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: Code  (Coming Soon
-
-</details>
-
-- **Authors:** Yifei Huang, Yazhao Yang, Zhihui Cai, Xiaolong Wu, Weijia Li, Tianle Shi et al. (14 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Transformer
-  - Zero-Shot
-  - Humanoid
-  - Walking
-  - Compliant Control
-  - Impact
-  - Loco-Manipulation and Whole-Body Control
-  - Locomotion
-
-### Summary
-
-Existing cross-embodiment humanoid trackers predict black-box joint setpoints, which fail on unseen morphologies due to mismatched kinematics and unadapted PD gains. Inspired by shadow puppetry, we present Zero-Tracker, a zero-shot cross-embodiment humanoid whole-body tracker built on dual-space motion-wrench impedance admittance.
 
 ---

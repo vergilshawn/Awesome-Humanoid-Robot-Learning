@@ -1,10 +1,10 @@
 # Navigation
 
-**31 papers** in this category.
+**32 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (2 papers)
+- [2026-12](/navigation/2026-12) (3 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,36 @@
 
 ## Recent Papers
 
+## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Jiankun Peng, Yuechuan Ma, Minjing Dong, Jing Han, Jufeng Yang, Ming Gao et al. (7 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Navigation
+  - Humanoid
+  - Vision-Language
+  - DAgger
+
+### Summary
+
+Online topological Vision-Language Navigation (VLN) enables long-horizon planning through structured spatial memory, yet its training largely relies on step-wise expert-action supervision. While effective for learning navigation decisions, such supervision underutilizes the rich sequential structure embedded in reference trajectories, which provides valuable cues about the relative stages of different locations along a route.
+
+---
+
 ## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
-- **Code checked:** 2026-12-13
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -539,28 +565,5 @@ Humans rely on the synergistic control of head (cephalomotor) and eye (oculomoto
 ### Summary
 
 Robust humanoid locomotion requires accurate and globally consistent perception of the surrounding 3D environment. However, existing perception modules, mainly based on depth images or elevation maps, offer only partial and locally flattened views of the environment, failing to capture the full 3D structure.
-
----
-
-## Quantum deep reinforcement learning for humanoid robot navigation task
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2509.11388)
-- **Code checked:** 2026-11-27
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2025-09
-- **Tags:**
-  - Reinforcement Learning
-  - Navigation
-  - Humanoid
-
-### Summary
-
-Classical reinforcement learning (RL) methods often struggle in complex, high-dimensional environments because of their extensive parameter requirements and challenges posed by stochastic, non-deterministic settings. This study introduces quantum deep reinforcement learning (QDRL) to train humanoid agents efficiently.
 
 ---

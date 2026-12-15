@@ -1,10 +1,10 @@
 # Physics-Based Character Animation
 
-**59 papers** in this category.
+**60 papers** in this category.
 
 ## Months
 
-- [2026-12](/physics-based-character-animation/2026-12) (2 papers)
+- [2026-12](/physics-based-character-animation/2026-12) (3 papers)
 - [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
@@ -38,6 +38,36 @@
 ---
 
 ## Recent Papers
+
+## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
+- **Code checked:** 2026-12-15
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:**  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al. (12 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — UBTECH
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Inverse Kinematics
+  - Vision-Language
+  - Motion Planning
+  - Benchmark
+  - Physics-Based Character Animation
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation.
+
+---
 
 ## PhysBridge: Learning Humanoid Skill Transitions to Target Motion States
 
@@ -292,7 +322,7 @@ Enabling a humanoid to interact naturally with human partners requires preservin
 ## Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.24312)
-- **Code checked:** 2026-11-14
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -319,7 +349,7 @@ Construction productivity has remained a per- sistent challenge, motivating grow
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.21515)
 - **Repository:** [Code](https://github.com/Multimodal-Perception-Action/TRACE)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-15
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -561,30 +591,5 @@ People read a humanoid robot's motion in social settings not only for the action
 ### Summary
 
 A humanoid has infinitely many ways to stand up from sitting while maintaining balance, making sit-to-stand (STS) a challenging control problem. We synthesise natural humanoid STS motion from scratch using reinforcement learning, without demonstrations or reference trajectories.
-
----
-
-## GenTrack: Physical Alignment for Robot-Native Motion Generation and Zero-Shot Humanoid Tracking
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.01410)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Zeyu Ling, Xinyao Yu, Renye Yan, Jikang Cheng, Zhanke Wang, Qing Shuai et al. (7 authors)
-- **Published:** 2026-08
-- **Tags:**
-  - Zero-Shot
-  - Humanoid
-  - Benchmark
-  - Physics-Based Character Animation
-
-### Summary
-
-General-purpose humanoid trackers can execute diverse references, but their zero-shot coverage depends on large embodied corpora that are costly to extend. Text-to-motion generators offer scalable supervision, yet models trained on human motion or retargeted data inherit a gap between kinematic plausibility and robot executability.
 
 ---
