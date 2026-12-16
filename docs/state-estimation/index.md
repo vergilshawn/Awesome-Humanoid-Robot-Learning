@@ -1,10 +1,10 @@
 # State Estimation
 
-**39 papers** in this category.
+**40 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (5 papers)
+- [2026-12](/state-estimation/2026-12) (6 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -22,6 +22,34 @@
 ---
 
 ## Recent Papers
+
+## PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.23708)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code and benchmark will be released
+
+</details>
+
+- **Authors:** Guanxiang Jing, Zhiling Chen, Jingzhan Ge, Ruimin Chen, Mohsen Imani, Farhad Imani
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Walking
+  - Proprioception
+  - Fine-tuning
+  - Benchmark
+  - State Estimation
+  - Locomotion
+
+### Summary
+
+As humanoids begin working among people, they must detect and anticipate whatever moves around them, and event cameras offer the microsecond resolution to do so. Yet when a humanoid walks, most events come from its own motion.
+
+---
 
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
@@ -535,34 +563,5 @@ Estimating a humanoid robot's internal state from video has a wide range of real
 ### Summary
 
 Whole-body compliant control is essential for deploying heavy humanoids under high payload in human-centric environments. Most prior force-aware learning-based pipelines focus on end-effector resistance, per-link upper-body springs, or end-effector stiffness modulation, leaving arbitrary-site perturbations on heavy platforms with lower-body engagement largely unaddressed.
-
----
-
-## Bundled Contact Gradients: Stabilizing Differentiable Simulation for Deployable Dynamic Tasks
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.30951)
-- **Project:** [Project page](https://bundledcontactgradients.github.io/)
-- **Code checked:** 2026-11-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Dyuman Aditya, Jin Cheng, Clemens Schwarke, Quan Nguyen, Gaurav Sukhatme, Stelian Coros et al. (7 authors)
-- **Published:** 2026-09
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Zero-Shot
-  - Humanoid
-  - Contact Dynamics
-  - Policy Learning
-  - State Estimation
-  - Simulation Benchmark
-
-### Summary
-
-Differentiable simulation provides analytic gradients of robot dynamics, enabling fast and sample-efficient first-order policy optimization. However, obtaining smooth and informative gradients through rigid-body contact typically requires softened contact models, often at the expense of physical fidelity and thereby limiting learned policies largely to simulation.
 
 ---

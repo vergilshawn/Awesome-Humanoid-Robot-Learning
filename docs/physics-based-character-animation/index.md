@@ -105,7 +105,7 @@ Generating expressive humanoid motion from speech is essential for natural human
 
 </details>
 
-- **Authors:**  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al. (12 authors)
+- **Authors:**  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al. (13 authors)
 - **Published:** 2026-12
 - **Real Robot:** ✅ — UBTECH
 - **Tags:**
@@ -316,7 +316,7 @@ In human-robot collaboration, natural language lets people direct a humanoid's w
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.11554)
 - **Project:** [Project page](https://kimodo-policy.github.io/)
 - **Repository:** [Code](https://github.com/kimodo-policy/kimodo-policy)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -487,7 +487,7 @@ Translating language into humanoid motion requires coordinating body parts, dete
 ## From Digital Human Interactions to Physics-Based Humanoid Skills: Physics-Grounded Post-Training of Interaction Generators
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.10322)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 

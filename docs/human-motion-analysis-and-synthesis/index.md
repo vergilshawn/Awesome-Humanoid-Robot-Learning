@@ -172,7 +172,7 @@ Most existing approaches rely on video or motion-capture data for reinforcement 
 ## Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.06153)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 

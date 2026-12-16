@@ -208,7 +208,7 @@ We study humanoid navigation across multiple destinations under long-horizon lan
 ## HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.11665)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -286,7 +286,7 @@ Navigating humanoid robots through dynamic, non-convex environments requires tig
 ## TAPNAV: Humanoid Navigation through Tactile Active Perception
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.10748)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,10 +1,10 @@
 # Loco-Manipulation and Whole-Body Control
 
-**392 papers** in this category.
+**394 papers** in this category.
 
 ## Months
 
-- [2026-12](/loco-manipulation-and-whole-body-control/2026-12) (33 papers)
+- [2026-12](/loco-manipulation-and-whole-body-control/2026-12) (35 papers)
 - [2026-11](/loco-manipulation-and-whole-body-control/2026-11) (47 papers)
 - [2026-10](/loco-manipulation-and-whole-body-control/2026-10) (57 papers)
 - [2026-09](/loco-manipulation-and-whole-body-control/2026-09) (34 papers)
@@ -41,6 +41,63 @@
 ---
 
 ## Recent Papers
+
+## Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.24638)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Hang Zhou, Zhenqi Wei, Peiwen Lin, Chuang Wang
+- **Published:** 2026-12
+- **Tags:**
+  - Whole-Body Control
+  - Locomotion
+  - Human Demonstration
+  - Robustness
+  - Humanoid
+  - Gait
+  - Distillation
+  - PPO
+
+### Summary
+
+Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can degrade motion priors learned from human demonstrations.
+
+---
+
+## $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.23701)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zerong Guan, Xuhua Song, Duo Liu, Erxin Guo, Jiaxu Kang, Feifan Wen et al. (8 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Proprioception
+  - Vision-Language
+  - PPO
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states. Collecting synchronized whole-body teleoperation demonstrations is costly, yet egocentric videos offer scalable supervision at different action granularities: fine-grained wrist and fingertip trajectories capture object interaction, whereas sparse skeletal motion describes whole-body coordination.
+
+---
 
 ## 🌟 Super Visual Mimic: Learning Perceptive Humanoid Control in Hours
 
@@ -555,62 +612,5 @@ We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model th
 ### Summary
 
 Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life. Learning from them, however, requires reconstructing partially observed human-object interactions and adapting human motion to the robot's physical constraints.
-
----
-
-## MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.10181)
-- **Project:** [Project page](https://muscleman-robot.github.io/)
-- **Code checked:** 2026-12-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Haoyang He, Jay Karhade, Karan Khanna, Jinyao Zhou, Abhishek Iyer, Ali-akbar Agha-mohammadi et al. (11 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Whole-Body Control
-  - Manipulation
-  - Humanoid
-  - Fine-tuning
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Recent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task.
-
----
-
-## SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.09664)
-- **Project:** [Project page](https://chongyang-99.github.io/SparseToBody/)
-- **Code checked:** 2026-12-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Chongyang Xu, Zipeng Ye, Yuchen Xie, Ziliang Feng
-- **Published:** 2026-12
-- **Tags:**
-  - Whole-Body Control
-  - Manipulation
-  - MuJoCo
-  - Biped
-  - Humanoid
-  - Inverse Kinematics
-  - Foundation Model
-  - Friction
-
-### Summary
-
-Generating humanoid loco-manipulation traditionally requires high-dimensional control, demonstrations, video priors, or contact-breaking shortcuts like arm inverse kinematics (IK) and sticky grasps. Yet most tasks depend little on internal joint posture and succeed whenever six semantic keypoints (two hands, pelvis, torso orientation, and two feet) follow feasible 3D curves with articulated five-finger contact.
 
 ---

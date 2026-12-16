@@ -357,15 +357,17 @@ Heart-rate (HR) feedback is widely used to regulate running intensity, yet runne
 
 ---
 
-## SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking
+## 🌟 SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14127)
 - **Project:** [Project page](https://yhc-1.github.io/SoLO/)
+- **Repository:** [Code](https://github.com/yhc-1/SoLO)
 - **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Detected 53 source files; examples: experiments/launch.py, experiments/methods.py, path_following/evaluate.py, path_following/generate_courses.py, path_following/score.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

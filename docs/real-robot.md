@@ -163,7 +163,7 @@ Estimating a humanoid robot's orientation, velocity, and position from proprioce
 
 </details>
 
-- **Authors:**  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al. (12 authors)
+- **Authors:**  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al. (13 authors)
 - **Published:** 2026-12
 - **Real Robot:** ✅ — UBTECH
 - **Tags:**
@@ -406,11 +406,12 @@ Autoregressive motion diffusion models act as kinematic world models, typically 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
+- **Repository:** [Code](https://github.com/NTUMARS/HumanoidWorld)
 - **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Repository inspection failed (404); API and public page unavailable
 
 </details>
 
@@ -1763,7 +1764,7 @@ We study humanoid navigation across multiple destinations under long-horizon lan
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.11554)
 - **Project:** [Project page](https://kimodo-policy.github.io/)
 - **Repository:** [Code](https://github.com/kimodo-policy/kimodo-policy)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1794,7 +1795,7 @@ Humanoid loco-manipulation requires continuous coordination of high-dimensional 
 ## From Festival Video to the Stage: A Sim-to-Real Ladder for Long-Horizon Expressive Whole-Body Dance on a Commercial Humanoid
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.11127)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3049,7 +3050,7 @@ Humanoid face robots can now move their lips in sync with speech and show detail
 ## FAITH: Feasibility-Aware Safety-Filtered RL for High-Dimensional Systems
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.12432)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3077,7 +3078,7 @@ Safe reinforcement learning commonly places safety and task performance in the s
 ## Being-M0.7: A Latent World-Action Model for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.11283)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3106,7 +3107,7 @@ Humanoid loco-manipulation requires coordinated locomotion and manipulation info
 ## HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.10489)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3137,7 +3138,7 @@ Despite recent advances in humanoid locomotion, controllers optimized for comman
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.09479)
 - **Project:** [Project page](https://resgac.github.io/ResGAC-website/)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3166,7 +3167,7 @@ Precise end-effector tracking during humanoid whole-body motion is challenging d
 ## From Legs to Wheels: Embodiment-Aware Human Motion Retargeting for Mobile-Base Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.08381)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3194,7 +3195,7 @@ Human video offers a scalable source of robot demonstrations, yet most human-to-
 ## BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.07052)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 

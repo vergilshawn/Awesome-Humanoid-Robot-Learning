@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (392)",
+            "text": "Loco-Manipulation and Whole-Body Control (394)",
             "collapsed": true,
             "items": [
                   {
@@ -312,7 +312,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Teleoperation (54)",
+            "text": "Teleoperation (55)",
             "collapsed": true,
             "items": [
                   {
@@ -634,7 +634,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "State Estimation (39)",
+            "text": "State Estimation (40)",
             "collapsed": true,
             "items": [
                   {

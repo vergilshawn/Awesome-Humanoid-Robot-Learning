@@ -45,7 +45,7 @@
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Publication/project page: Code coming soon
 
 </details>
 

@@ -1,10 +1,10 @@
 # Teleoperation
 
-**54 papers** in this category.
+**55 papers** in this category.
 
 ## Months
 
-- [2026-12](/teleoperation/2026-12) (3 papers)
+- [2026-12](/teleoperation/2026-12) (4 papers)
 - [2026-11](/teleoperation/2026-11) (5 papers)
 - [2026-10](/teleoperation/2026-10) (14 papers)
 - [2026-09](/teleoperation/2026-09) (7 papers)
@@ -27,6 +27,35 @@
 ---
 
 ## Recent Papers
+
+## XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.23821)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yu Du, Huaijin Pi, Peng Zhang, Renjiao Yi, Ruizhen Hu, Shanshan Li et al. (7 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Motion Retargeting
+  - Humanoid
+  - Inverse Kinematics
+  - Trajectory Optimization
+  - Collision
+  - PPO
+  - Teleoperation
+  - Physics-Based Character Animation
+
+### Summary
+
+Robot-to-robot motion retargeting adapts existing humanoid motions to robots with different body proportions and kinematic structures. Existing methods typically scale source keypoint positions by the relative robot sizes and fit the target pose to them through inverse kinematics.
+
+---
 
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
@@ -536,33 +565,5 @@ Third-person human videos offer a scalable alternative to task-specific reward e
 ### Summary
 
 Motion retargeting is a critical preprocessing step for transferring human motion data to humanoid robots. While existing methods are effective for single-character motions, interactions involving multiple characters and objects introduce additional contacts and spatial relationships that must be preserved.
-
----
-
-## From Legs to Wheels: Embodiment-Aware Human Motion Retargeting for Mobile-Base Humanoids
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.08381)
-- **Code checked:** 2026-11-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jiyeon Koo, Eunseom Pyo, Jeonghee Seo, Taehwa Kim, Andrew Jaeyong Choi
-- **Published:** 2026-10
-- **Real Robot:** ✅ — Figure
-- **Tags:**
-  - Motion Retargeting
-  - Humanoid
-  - Walking
-  - Teleoperation
-  - Human Motion Analysis and Synthesis
-  - Locomotion
-
-### Summary
-
-Human video offers a scalable source of robot demonstrations, yet most human-to-humanoid retargeting methods assume a legged robot with human-like kinematics. This assumption does not hold for mobile-base humanoids equipped with a wheeled base, vertical lift, and two arms.
 
 ---
