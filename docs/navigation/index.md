@@ -1,10 +1,10 @@
 # Navigation
 
-**32 papers** in this category.
+**33 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (3 papers)
+- [2026-12](/navigation/2026-12) (4 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,37 @@
 
 ## Recent Papers
 
+## Learning Contact-Guided Blind Navigation for Humanoid Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Shaohang Xu, Shing Ming Wong, Chung Yui Yeung, Wai Nam Tung, Gabriel Lai, Chin Pang Ho
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Locomotion
+  - Navigation
+  - Safety
+  - Humanoid
+
+### Summary
+
+Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoid obstacles before physical interaction. These sensing modalities, however, may become unreliable in darkness, smoke, or environments containing transparent and reflective objects.
+
+---
+
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -58,7 +85,7 @@ Online topological Vision-Language Navigation (VLN) enables long-horizon plannin
 ## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -233,7 +260,7 @@ Operating rooms (ORs) increasingly contain ambient sensing infrastructure to ena
 ## LiDAR-based Humanoid Navigation in Dynamic, Non-Convex Environments via Spatio-Temporal Safe Corridors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.17232)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -542,28 +569,5 @@ Bipedal robots have advantages in maneuvering human-centered environments, but f
 ### Summary
 
 Humans rely on the synergistic control of head (cephalomotor) and eye (oculomotor) to efficiently search for visual information in 360°. However, prior approaches to visual search are limited to a static image, neglecting the physical embodiment and its interaction with the 3D world.
-
----
-
-## Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2511.14625)
-- **Code checked:** 2026-11-26
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2025-11
-- **Tags:**
-  - Locomotion
-  - Navigation
-  - Humanoid
-
-### Summary
-
-Robust humanoid locomotion requires accurate and globally consistent perception of the surrounding 3D environment. However, existing perception modules, mainly based on depth images or elevation maps, offer only partial and locally flattened views of the environment, failing to capture the full 3D structure.
 
 ---

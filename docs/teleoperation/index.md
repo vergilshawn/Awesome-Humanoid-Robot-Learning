@@ -1,10 +1,10 @@
 # Teleoperation
 
-**52 papers** in this category.
+**54 papers** in this category.
 
 ## Months
 
-- [2026-12](/teleoperation/2026-12) (1 papers)
+- [2026-12](/teleoperation/2026-12) (3 papers)
 - [2026-11](/teleoperation/2026-11) (5 papers)
 - [2026-10](/teleoperation/2026-10) (14 papers)
 - [2026-09](/teleoperation/2026-09) (7 papers)
@@ -27,6 +27,59 @@
 ---
 
 ## Recent Papers
+
+## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Matteo Calabria, Marvin Lichtsteiner, Hao Zhu, Jorge Peña Queralta
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Teleoperation
+  - Humanoid
+  - Collision
+  - Manipulation
+
+### Summary
+
+Extended reality (XR) headsets offer a reusable interface for teleoperating high-DoF bimanual and humanoid robots, yet turning live teleoperation into scalable real-world data collection remains a workflow bottleneck. Existing XR setups often need a second operator at a keyboard to start and save episodes and to reset the scene, while the operator wearing the headset must teleoperate the arms back inside every episode, which lengthens episodes and risks collisions with the workspace.
+
+---
+
+## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Mincheol Kim, Junwon Yang, Gyuhyeun Song, Cheolmin Park, Chang Ki Sung, Chanhyuk Lee et al. (9 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Inverse Kinematics
+  - Physics-Based Character Animation
+
+### Summary
+
+Humanoid teleoperation is an important tool for collecting whole-body manipulation demonstrations for large-scale robot learning. However, most existing systems mainly focus on reproducing human motion.
+
+---
 
 ## Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 
@@ -381,7 +434,7 @@ The effective deployment of humanoid robots in practical tasks of interest will 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.16855)
 - **Project:** [Project page](https://human-like-redundancy.github.io/)
 - **Repository:** [Code](https://github.com/IAIE-PhysicalAI/Bimanual-Teleoperation)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -409,7 +462,7 @@ Real-time bimanual humanoid teleoperation requires accurate wrist tracking while
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.15833)
 - **Project:** [Project page](https://roboparty.github.io/P-BFM/)
 - **Repository:** [Code](https://github.com/Roboparty/P-BFM)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -438,7 +491,7 @@ Behavioral foundation models (BFMs) provide humanoids with reusable repertoires 
 ## VICAR: Video Imitation with Contact-Aware Retargeting for Humanoid Interactive Skills
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.13079)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -463,7 +516,7 @@ Third-person human videos offer a scalable alternative to task-specific reward e
 ## PriMoRetarget: Humanoid Motion Transfer Through Prioritized Motion Retargeting
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.12642)
-- **Code checked:** 2026-11-16
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -511,61 +564,5 @@ Motion retargeting is a critical preprocessing step for transferring human motio
 ### Summary
 
 Human video offers a scalable source of robot demonstrations, yet most human-to-humanoid retargeting methods assume a legged robot with human-like kinematics. This assumption does not hold for mobile-base humanoids equipped with a wheeled base, vertical lift, and two arms.
-
----
-
-## AutodidactWAM: Cross-Modal Self-Distillation from Generated Video to Robot Actions
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.08119)
-- **Code checked:** 2026-11-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Sergei Kurchev, Iaroslav Kolomiets, Miguel Altamirano Cabrera, Artem Lykov, Dzmitry Tsetserukou
-- **Published:** 2026-10
-- **Tags:**
-  - Teleoperation
-  - Humanoid
-  - Inverse Kinematics
-  - Fine-tuning
-  - Distillation
-  - Diffusion
-  - Physics-Based Character Animation
-
-### Summary
-
-World-action models (WAMs) such as Cosmos 3 jointly generate future video and robot actions from an observation and instruction. Adapting one such model with a lightweight LoRA fine-tune to a previously unseen robot, a Unitree G1 humanoid with five-fingered BrainCo hands, exposes a video-action asymmetry: the video renders plausible task executions, while the co-generated action is systematically mis-targeted.
-
----
-
-## Beyond Retargeting: Low-Latency and Robust Humanoid Whole-Body Teleoperation with Learned Atomic Motion Primitives
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.07891)
-- **Code checked:** 2026-11-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Xiayan Xu, Jiyu Yu, Xingzhou Chen, Siyi Qian, Zongyu Ma, Lilu Liu et al. (8 authors)
-- **Published:** 2026-10
-- **Tags:**
-  - Teleoperation
-  - Motion Retargeting
-  - Robustness
-  - Humanoid
-  - Loco-Manipulation and Whole-Body Control
-  - Physics-Based Character Animation
-  - Human Motion Analysis and Synthesis
-
-### Summary
-
-Humanoid whole-body teleoperation translates human motion into stable robot behavior in real time. Existing systems typically rely on online motion retargeting to bridge human--robot morphological differences, but this process adds latency and can produce physically infeasible targets.
 
 ---

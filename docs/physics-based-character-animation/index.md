@@ -1,10 +1,10 @@
 # Physics-Based Character Animation
 
-**60 papers** in this category.
+**62 papers** in this category.
 
 ## Months
 
-- [2026-12](/physics-based-character-animation/2026-12) (3 papers)
+- [2026-12](/physics-based-character-animation/2026-12) (5 papers)
 - [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
@@ -39,10 +39,65 @@
 
 ## Recent Papers
 
+## 🌟 Direct Text-Driven Humanoid Control as Motion Diffusion
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
+- **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
+- **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 28 source files; examples: direct/buffer.py, direct/denoiser.py, direct/dimensions.py, direct/ema.py, direct/env.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Zichong Meng, Zeyu Han, Huaizu Jiang
+- **Published:** 2026-12
+- **Tags:**
+  - Transformer
+  - World Model
+  - Zero-Shot
+  - Humanoid
+  - PPO
+  - Diffusion
+  - Physics-Based Character Animation
+
+### Summary
+
+Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment.
+
+---
+
+## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Chengqun Yang, Fulong Liu, Liang Xu, Tengjie Zhu, Xuefeng Lu, Fei Shi et al. (10 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Physics-Based Character Animation
+
+### Summary
+
+Generating expressive humanoid motion from speech is essential for natural human-robot interaction. While recent methods have begun to generate motion directly for robot embodiments, achieving coherent and responsive motion during continuous speech remains challenging.
+
+---
+
 ## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
-- **Code checked:** 2026-12-15
+- **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -376,7 +431,7 @@ Language-conditioned humanoid motion generation enables users to create and refi
 ## KODA: Kinematics--Observation Data Alignment for Humanoid Learning from Human Egocentric Demonstration
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.21152)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -405,7 +460,7 @@ Training humanoid whole-body vision-language-action (VLA) policies requires cost
 ## PartiGen: Part-Aware Representations for Language-Conditioned Humanoid Motion Generation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.13373)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -540,56 +595,5 @@ Humanoid robots are increasingly expected to serve as embodied social agents tha
 ### Summary
 
 Developing unified physics-based humanoid controllers that can navigate complex 3D scenes and manipulate objects remains a longstanding challenge. Existing approaches are often specialized for either locomotion or object-centric manipulation, or rely on task-specific reward engineering that does not scale well across diverse behaviors.
-
----
-
-## PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.28213)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yan Pan, Lingfan Bao, Tianhu Peng, Chengxu Zhou
-- **Published:** 2026-08
-- **Tags:**
-  - Humanoid
-  - Physics-Based Character Animation
-
-### Summary
-
-People read a humanoid robot's motion in social settings not only for the action performed but for the affect conveyed. Motion carrying that affect has so far been generated for human avatars, where style is taken from a reference clip or an emotion word, neither of which can be quantitatively parameterized.
-
----
-
-## Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and Staged Rewards
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2608.20823)
-- **Code checked:** 2026-11-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Meet Pal Singh, Vyankatesh Ashtekar, Ashish Dutta
-- **Published:** 2026-08
-- **Tags:**
-  - Reinforcement Learning
-  - Robustness
-  - Humanoid
-  - Inverse Kinematics
-  - Optimal Control
-  - PPO
-  - Physics-Based Character Animation
-
-### Summary
-
-A humanoid has infinitely many ways to stand up from sitting while maintaining balance, making sit-to-stand (STS) a challenging control problem. We synthesise natural humanoid STS motion from scratch using reinforcement learning, without demonstrations or reference trajectories.
 
 ---

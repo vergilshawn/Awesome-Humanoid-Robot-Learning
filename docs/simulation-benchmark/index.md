@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**60 papers** in this category.
+**61 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (10 papers)
+- [2026-12](/simulation-benchmark/2026-12) (11 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,37 @@
 
 ## Recent Papers
 
+## Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
+- **Project:** [Project page](https://matcha-humanoid.github.io/)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xialin He, Runpei Dong, Wentao Ni, Saurabh Gupta, Ruihan Yang, C. Karen Liu
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - MuJoCo
+  - Humanoid
+  - Simulation Benchmark
+
+### Summary
+
+Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some.
+
+---
+
 ## UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
 - **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +88,7 @@ Human-object interaction references from motion capture, video reconstruction, a
 ## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -89,7 +115,7 @@ Enabling humanoid robots to perform diverse real-world tasks autonomously often 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14151)
 - **Project:** [Project page](https://aliarb.github.io/humanoid-ride/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -115,7 +141,7 @@ Can a humanoid learn to ride a self-balancing wheel the way a person does: from 
 ## RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14158)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -144,7 +170,7 @@ Table tennis is a challenging testbed for embodied intelligence, requiring preci
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -567,30 +593,5 @@ We present SONIC-K1, to our knowledge the first open-weights whole-body motion t
 ### Summary
 
 Humanoid robots are moving from laboratory platforms toward connected fleets that share workspaces, infrastructure, tasks, and knowledge with other robots and humans. As deployments grow, the operation and improvement of each humanoid depend on information exchanged across the network.
-
----
-
-## SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.24559)
-- **Code checked:** 2026-12-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jiancong Ma, Kun Li, Jin Jiang, Shengcai Liao
-- **Published:** 2026-10
-- **Tags:**
-  - MuJoCo
-  - Humanoid
-  - Benchmark
-  - Simulation Benchmark
-
-### Summary
-
-Enabling humanoid robots to participate effectively in social interactions is important for their integration into human-centered environments. Existing methods, however, typically map pre-generated speech directly to continuous motion trajectories but have limited awareness of complex social environments and lack explicit high-level semantic action planning.
 
 ---

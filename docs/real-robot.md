@@ -8,11 +8,11 @@ Papers with real humanoid robot deployment and experiments.
 - **Atlas:** 1 papers
 - **Booster:** 3 papers
 - **Digit:** 4 papers
-- **Figure:** 27 papers
+- **Figure:** 29 papers
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
-- **Unitree G1:** 122 papers
+- **Unitree G1:** 124 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 27 papers
 - **iCub:** 1 papers
@@ -21,10 +21,116 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Matteo Calabria, Marvin Lichtsteiner, Hao Zhu, Jorge Peña Queralta
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Teleoperation
+  - Humanoid
+  - Collision
+  - Manipulation
+
+### Summary
+
+Extended reality (XR) headsets offer a reusable interface for teleoperating high-DoF bimanual and humanoid robots, yet turning live teleoperation into scalable real-world data collection remains a workflow bottleneck. Existing XR setups often need a second operator at a keyboard to start and save episodes and to reset the scene, while the operator wearing the headset must teleoperate the arms back inside every episode, which lengthens episodes and risks collisions with the workspace.
+
+---
+
+## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Mincheol Kim, Junwon Yang, Gyuhyeun Song, Cheolmin Park, Chang Ki Sung, Chanhyuk Lee et al. (9 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Inverse Kinematics
+  - Physics-Based Character Animation
+
+### Summary
+
+Humanoid teleoperation is an important tool for collecting whole-body manipulation demonstrations for large-scale robot learning. However, most existing systems mainly focus on reproducing human motion.
+
+---
+
+## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zixuan Liu, Mingkai Jia, Ziyue Zhu, Lizhi Bi, Rui Wang, Jinlin Wang et al. (8 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Vision-Language
+  - Policy Learning
+
+### Summary
+
+Learning policies for dexterous manipulation and humanoid control requires collecting representative data and tuning training procedures, both of which are challenging in high-dimensional state and action spaces. Recent advances in vision-language models (VLMs) suggest a different approach to policy learning.
+
+---
+
+## Learning Contact-Guided Blind Navigation for Humanoid Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Shaohang Xu, Shing Ming Wong, Chung Yui Yeung, Wai Nam Tung, Gabriel Lai, Chin Pang Ho
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - Locomotion
+  - Navigation
+  - Safety
+  - Humanoid
+
+### Summary
+
+Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoid obstacles before physical interaction. These sensing modalities, however, may become unreliable in darkness, smoke, or environments containing transparent and reflective objects.
+
+---
+
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -48,7 +154,8 @@ Estimating a humanoid robot's orientation, velocity, and position from proprioce
 ## Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
-- **Code checked:** 2026-12-15
+- **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -78,7 +185,7 @@ Building autonomous humanoid robots requires not only diverse motor skills but a
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +211,7 @@ Online topological Vision-Language Navigation (VLN) enables long-horizon plannin
 ## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -128,7 +235,7 @@ Heart-rate (HR) feedback is widely used to regulate running intensity, yet runne
 ## Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.13867)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -158,7 +265,7 @@ Whole-body loco-manipulation for humanoid robots is becoming more complex with t
 ## ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12375)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -183,7 +290,7 @@ Visual adversarial patches optimized through digital image overlays can lose eff
 ## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12774)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -211,7 +318,7 @@ Reinforcement Learning enables humanoids to learn agile whole-body skills direct
 ## HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12609)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -242,7 +349,7 @@ This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DR
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12289)
 - **Project:** [Project page](https://agentmimic.github.io/)
 - **Repository:** [Code](https://github.com/jasoon-chen/AgentMimic)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -270,7 +377,7 @@ Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet e
 ## Kinodynamic Motion Diffusion via Temporal-Difference Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12040)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -299,7 +406,7 @@ Autoregressive motion diffusion models act as kinematic world models, typically 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11498)
 - **Project:** [Project page](https://humanoidworld.github.io/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -329,7 +436,7 @@ Humanoid robots need to coordinate locomotion, posture, and dexterous hand actio
 ## Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.11355)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -359,7 +466,7 @@ Natural humanoid locomotion requires more than stable velocity tracking: upper-b
 ## OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.10940)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2682,7 +2789,7 @@ Current humanoid dexterous manipulation remains largely confined to end-effector
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.20606)
 - **Project:** [Project page](https://humanoid-weight-diffusion.github.io/)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2712,7 +2819,7 @@ Recent advances in robot learning have driven rapid progress in humanoid control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.20579)
 - **Project:** [Project page](https://www.archon.tech/research/pingpongduo)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2740,7 +2847,7 @@ Unlike singles, humanoid table tennis doubles requires teammates to strike in st
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.20552)
 - **Project:** [Project page](https://kinogen-humanoid.github.io/)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2766,7 +2873,7 @@ We present KinoGen, a framework that synthesizes customizable humanoid loco-mani
 ## Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.19393)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2795,7 +2902,7 @@ Whole-body control plays a crucial role in enabling humanoid robots to execute e
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.18991)
 - **Project:** [Project page](https://contact-uan.csail.mit.edu/)
 - **Repository:** [Code](https://github.com/nolie-rolie/contact-uan)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2828,11 +2935,11 @@ Humanoid policies trained in simulation can transfer qualitatively to hardware w
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.18950)
 - **Project:** [Project page](https://lambdahumanoid.github.io/)
 - **Repository:** [Code](https://github.com/LambdaHumanoid/openlambda)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 116 source files; examples: data_collection/human/data_alignment/src/correction/arm_ik.py, data_collection/human/data_alignment/src/correction/arm_trajectory.py, data_collection/human/data_alignment/src/correction/feet.py, data_collection/human/data_alignment/src/data/dataset.py, data_collection/human/data_alignment/src/data/reference.py
+- Detected 128 source files; examples: data_collection/human/data_alignment/src/correction/arm_ik.py, data_collection/human/data_alignment/src/correction/arm_trajectory.py, data_collection/human/data_alignment/src/correction/feet.py, data_collection/human/data_alignment/src/data/dataset.py, data_collection/human/data_alignment/src/data/reference.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -2861,7 +2968,7 @@ Humanoid loco-manipulation requires coordinated whole-body interaction with the 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.16855)
 - **Project:** [Project page](https://human-like-redundancy.github.io/)
 - **Repository:** [Code](https://github.com/IAIE-PhysicalAI/Bimanual-Teleoperation)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2889,7 +2996,7 @@ Real-time bimanual humanoid teleoperation requires accurate wrist tracking while
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.15833)
 - **Project:** [Project page](https://roboparty.github.io/P-BFM/)
 - **Repository:** [Code](https://github.com/Roboparty/P-BFM)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -2918,7 +3025,7 @@ Behavioral foundation models (BFMs) provide humanoids with reusable repertoires 
 ## RoboFake: Are Deepfake Detectors Ready for Humanoid Face Robots?
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2610.14269)
-- **Code checked:** 2026-11-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 

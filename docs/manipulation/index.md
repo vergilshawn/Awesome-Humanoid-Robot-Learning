@@ -1,10 +1,10 @@
 # Manipulation
 
-**93 papers** in this category.
+**95 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (5 papers)
+- [2026-12](/manipulation/2026-12) (7 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -37,11 +37,63 @@
 
 ## Recent Papers
 
+## Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.23185)
+- **Project:** [Project page](https://swjthedad.github.io/hmh/)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan et al. (11 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - MuJoCo
+  - Humanoid
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people coordinate their hands, shift their weight, and navigate obstacles as they manipulate objects.
+
+---
+
+## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
+- **Code checked:** 2026-12-16
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zixuan Liu, Mingkai Jia, Ziyue Zhu, Lizhi Bi, Rui Wang, Jinlin Wang et al. (8 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Vision-Language
+  - Policy Learning
+
+### Summary
+
+Learning policies for dexterous manipulation and humanoid control requires collecting representative data and tuning training procedures, both of which are challenging in high-dimensional state and action spaces. Recent advances in vision-language models (VLMs) suggest a different approach to policy learning.
+
+---
+
 ## Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19531)
 - **Project:** [Project page](https://current-robotics.com/currentdojo/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -69,7 +121,7 @@ Frontier LLMs can control robots directly through visual reasoning and tool use.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18819)
 - **Project:** [Project page](https://leggedrobotics.github.io/dexanchor/)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +149,7 @@ Humanoid motion retargeting often tracks independently mapped body landmarks. Th
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18396)
 - **Project:** [Project page](https://shengyin1224.github.io/sigma0-humanoid/)
 - **Repository:** [Code](https://github.com/shengyin1224/sigma0-humanoid)
-- **Code checked:** 2026-12-15
+- **Code checked:** 2026-12-16
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -530,64 +582,5 @@ Mobile manipulators must adapt not only to objects, but also to the spatial cont
 ### Summary
 
 Humanoid dexterous manipulation needs reference motions that are both semantically rich and kinematically feasible for the target robot. Text-conditioned hand-object interaction (HOI) generators supply diverse, language-specified demonstrations, but they synthesize motion in human (MANO) space.
-
----
-
-## Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.26855)
-- **Project:** [Project page](https://ropedia.github.io/ropedia-w0/)
-- **Repository:** [Code](https://github.com/Ropedia/ropedia-w0)
-- **Code checked:** 2026-12-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- README: [ ] Release A14B checkpoints and inference code
-- Detected 48 source files
-
-</details>
-
-- **Authors:** Tianqi Liu, Hanfei Zhao, Qifeng Liang, Hui En Pang, Jiarui Xu, Sayang Mu et al. (15 authors)
-- **Published:** 2026-10
-- **Tags:**
-  - Teleoperation
-  - Locomotion
-  - Manipulation
-  - World Model
-  - Few-Shot
-  - Zero-Shot
-  - Humanoid
-  - Foundation Model
-
-### Summary
-
-World models enable embodied agents to anticipate action consequences, yet jointly modeling locomotion and manipulation across diverse embodiments remains challenging due to heterogeneous action spaces and limited multimodal supervision. We present Ropedia W0, the first egocentric loco-manipulation world foundation model spanning humans and robots with diverse embodiments.
-
----
-
-## KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.20552)
-- **Project:** [Project page](https://kinogen-humanoid.github.io/)
-- **Code checked:** 2026-11-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: Code coming soon
-
-</details>
-
-- **Authors:** Qi Wu, Lulu Zhao, Sanghyun Hahn, Rishi Yennu, Emmy Yang, Dingqi Zhang et al. (9 authors)
-- **Published:** 2026-10
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - Loco-Manipulation and Whole-Body Control
-  - Physics-Based Character Animation
-
-### Summary
-
-We present KinoGen, a framework that synthesizes customizable humanoid loco-manipulation references through kinematically grounded video generation. KinoGen conditions a pretrained video generator on calibrated renders of the target robot and object in a simulated task instance and recovers the reference by fitting the same models to the generated two-view video, so that the reference lies in the robot configuration space by construction without a human body proxy or retargeting.
 
 ---
