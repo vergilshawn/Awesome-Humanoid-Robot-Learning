@@ -34,7 +34,7 @@
 ## MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.12622)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -196,7 +196,7 @@ Expressive humanoid interaction requires speech, facial animation, and body gest
 ## GestAdapt: Workspace-Conditioned Co-Speech Gesture Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.38400)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 

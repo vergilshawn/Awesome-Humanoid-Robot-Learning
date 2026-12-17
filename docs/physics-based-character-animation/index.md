@@ -44,7 +44,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
 - **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
 - **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +73,7 @@ Text-driven humanoid control either pairs a kinematic motion generator with a se
 ## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +97,7 @@ Generating expressive humanoid motion from speech is essential for natural human
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
 - **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -515,7 +515,7 @@ Recent methods have made promising progress in generating interactions between t
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.39575)
 - **Project:** [Project page](https://echo-g-project.github.io/)
-- **Code checked:** 2026-11-17
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 

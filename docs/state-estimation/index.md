@@ -26,7 +26,7 @@
 ## PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23708)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -54,7 +54,7 @@ As humanoids begin working among people, they must detect and anticipate whateve
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,9 +1,10 @@
 # Sim-to-Real
 
-**14 papers** in this category.
+**15 papers** in this category.
 
 ## Months
 
+- [2026-12](/sim-to-real/2026-12) (1 papers)
 - [2026-11](/sim-to-real/2026-11) (1 papers)
 - [2026-07](/sim-to-real/2026-07) (1 papers)
 - [2026-06](/sim-to-real/2026-06) (1 papers)
@@ -20,6 +21,35 @@
 ---
 
 ## Recent Papers
+
+## World-Model-Based System Identification and Adaptive Humanoid Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.25700)
+- **Code checked:** 2026-12-17
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Wenxi Chen, Vittorio Pastore, Alessandro Roncone, Mac Schwager
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Sim-to-Real
+  - World Model
+  - Domain Randomization
+  - Simulator
+  - Humanoid
+  - System Identification
+  - Gradient-Based
+
+### Summary
+
+Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement learning.
+
+---
 
 ## Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain
 

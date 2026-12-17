@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**61 papers** in this category.
+**62 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (11 papers)
+- [2026-12](/simulation-benchmark/2026-12) (12 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,38 @@
 
 ## Recent Papers
 
+## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
+- **Code checked:** 2026-12-17
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Tianyu Xiong, Yi Lu, Qiu Shen, Xun Cao
+- **Published:** 2026-12
+- **Tags:**
+  - MuJoCo
+  - Humanoid
+  - Benchmark
+  - Diffusion
+  - Simulation Benchmark
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages.
+
+---
+
 ## Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -59,7 +86,7 @@ Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
 - **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -88,7 +115,7 @@ Human-object interaction references from motion capture, video reconstruction, a
 ## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -115,7 +142,7 @@ Enabling humanoid robots to perform diverse real-world tasks autonomously often 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14151)
 - **Project:** [Project page](https://aliarb.github.io/humanoid-ride/)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -141,7 +168,7 @@ Can a humanoid learn to ride a self-balancing wheel the way a person does: from 
 ## RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14158)
-- **Code checked:** 2026-12-16
+- **Code checked:** 2026-12-17
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -569,30 +596,5 @@ Robot policy learning is dominated by zeroth-order methods such as PPO, which tr
 ### Summary
 
 We present SONIC-K1, to our knowledge the first open-weights whole-body motion tracker for the Booster K1 humanoid, obtained by adapting the SONIC framework to this smaller robot. The policy is trained from scratch on a single shared GPU with a small fraction of the compute reported for SONIC.
-
----
-
-## Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.34740)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Loc X. Nguyen, Huy Q. Le, Ji Su Yoon, Nguyen H. Tran, Eui-Nam Huh, Choong Seon Hong
-- **Published:** 2026-10
-- **Tags:**
-  - Humanoid
-  - Benchmark
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-Humanoid robots are moving from laboratory platforms toward connected fleets that share workspaces, infrastructure, tasks, and knowledge with other robots and humans. As deployments grow, the operation and improvement of each humanoid depend on information exchanged across the network.
 
 ---
