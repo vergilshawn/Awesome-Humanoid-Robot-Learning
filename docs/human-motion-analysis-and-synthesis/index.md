@@ -1,10 +1,10 @@
 # Human Motion Analysis and Synthesis
 
-**34 papers** in this category.
+**35 papers** in this category.
 
 ## Months
 
-- [2026-12](/human-motion-analysis-and-synthesis/2026-12) (1 papers)
+- [2026-12](/human-motion-analysis-and-synthesis/2026-12) (2 papers)
 - [2026-11](/human-motion-analysis-and-synthesis/2026-11) (2 papers)
 - [2026-10](/human-motion-analysis-and-synthesis/2026-10) (3 papers)
 - [2026-09](/human-motion-analysis-and-synthesis/2026-09) (4 papers)
@@ -30,6 +30,36 @@
 ---
 
 ## Recent Papers
+
+## 🌟 MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
+- **Project:** [Project page](https://motifdataset.github.io/)
+- **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
+- **Code checked:** 2026-12-18
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 27 source files; examples: src/motif/captioning/api.py, src/motif/captioning/cli.py, src/motif/captioning/clip_tokens.py, src/motif/captioning/hand_rules.py, src/motif/captioning/measurements.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Jooyoung Bae, Kyung-Rok Rho, Chaeyoung Lee, Seong-Woo Kim
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Humanoid
+  - Dataset
+  - PPO
+  - Human Motion Analysis and Synthesis
+  - Simulation Benchmark
+
+### Summary
+
+Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction.
+
+---
 
 ## MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model
 
@@ -221,7 +251,7 @@ Co-speech gestures for robots must adapt not only to speech and embodiment, but 
 ## Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.31840)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -517,29 +547,5 @@ Understanding and generating multi-person interactions is a fundamental challeng
 ### Summary
 
 Generalized robots must learn from diverse, large-scale human-object interactions (HOI) to operate robustly in the real world. Monocular internet videos offer a nearly limitless and readily available source of data, capturing an unparalleled diversity of human activities, objects, and environments.
-
----
-
-## Being-M0.5: A Real-Time Controllable Vision-Language-Motion Model
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2508.07863)
-- **Project:** [Project page](https://beingbeyond.github.io/Being-M0.5/)
-- **Repository:** [Code](https://github.com/BeingBeyond/Being-M0.5)
-- **Code checked:** 2026-12-05
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No implementation files detected (documentation/assets only); review required
-
-</details>
-
-- **Published:** 2025-08
-- **Tags:**
-  - Vision-Language
-  - Human Motion Analysis and Synthesis
-
-### Summary
-
-Human motion generation has emerged as a critical technology with transformative potential for real-world applications. However, existing vision-language-motion models (VLMMs) face significant limitations that hinder their practical deployment.
 
 ---

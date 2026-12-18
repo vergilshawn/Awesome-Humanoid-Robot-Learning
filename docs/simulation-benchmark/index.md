@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**62 papers** in this category.
+**63 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (12 papers)
+- [2026-12](/simulation-benchmark/2026-12) (13 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,10 +29,40 @@
 
 ## Recent Papers
 
+## ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.28589)
+- **Project:** [Project page](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
+- **Repository:** [Code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
+- **Code checked:** 2026-12-18
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No implementation files detected (documentation/assets only); review required
+
+</details>
+
+- **Authors:** Xiefeng Wu, Shu Zhang, Gengyou Liu, Yilan Lv, Qixiang Han, Zhiyang Han et al. (10 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Humanoid
+  - Dataset
+  - PPO
+  - Q-Learning
+  - Simulation Benchmark
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours.
+
+---
+
 ## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -60,7 +90,7 @@ Scaling humanoid control requires executable motion across diverse inputs and ro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -86,7 +116,7 @@ Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
 - **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -115,7 +145,7 @@ Human-object interaction references from motion capture, video reconstruction, a
 ## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -142,7 +172,7 @@ Enabling humanoid robots to perform diverse real-world tasks autonomously often 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14151)
 - **Project:** [Project page](https://aliarb.github.io/humanoid-ride/)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -168,7 +198,7 @@ Can a humanoid learn to ride a self-balancing wheel the way a person does: from 
 ## RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14158)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -568,33 +598,5 @@ Humanoid robots are typically trained as solitary agents, leaving them unable to
 ### Summary
 
 Robot policy learning is dominated by zeroth-order methods such as PPO, which treat the simulator as a black box and pay for it with enormous sample counts. First-order policy learning differentiates through the dynamics, but on contact-rich whole-body control it has rarely worked: its gradients explode.
-
----
-
-## 🌟 SONIC-K1: Porting a Universal Humanoid Motion Tracker to a Small Humanoid on a Single GPU
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.39327)
-- **Project:** [Project page](https://kyry.me/sonic-k1/)
-- **Repository:** [Code](https://github.com/Kyk0/sonic-k1)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 1405 source files; examples: check_environment.py, decoupled_wbc/control/base/env.py, decoupled_wbc/control/base/humanoid_env.py, decoupled_wbc/control/base/policy.py, decoupled_wbc/control/base/sensor.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Kyrylo Kolesnichenko, Irvin Steve Cardenas, Jong-Hoon Kim
-- **Published:** 2026-10
-- **Tags:**
-  - MuJoCo
-  - Humanoid
-  - Benchmark
-  - Simulation Benchmark
-
-### Summary
-
-We present SONIC-K1, to our knowledge the first open-weights whole-body motion tracker for the Booster K1 humanoid, obtained by adapting the SONIC framework to this smaller robot. The policy is trained from scratch on a single shared GPU with a small fraction of the compute reported for SONIC.
 
 ---

@@ -25,7 +25,7 @@
 ## World-Model-Based System Identification and Adaptive Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25700)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -32,7 +32,7 @@
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -59,7 +59,7 @@ Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoi
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -177,7 +177,7 @@ Long-horizon navigation from indoors to outdoors remains an open problem for hum
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.12136)
 - **Project:** [Project page](https://robbyant-research.github.io/LHNav/)
 - **Repository:** [Code](https://github.com/robbyant-research/LHNav)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 

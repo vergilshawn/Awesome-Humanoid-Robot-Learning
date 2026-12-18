@@ -1,10 +1,10 @@
 # Locomotion
 
-**319 papers** in this category.
+**320 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (36 papers)
+- [2026-12](/locomotion/2026-12) (37 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,11 +43,37 @@
 
 ## Recent Papers
 
+## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
+- **Code checked:** 2026-12-18
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Haozhe Jia, Yufan Zhou, Chunlin Peng, Youcheng Fan, Yuan Zhang, Boyu Yue et al. (13 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Transformer
+  - World Model
+  - Simulator
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning.
+
+---
+
 ## 🌟 FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -72,7 +98,7 @@ Humanoid badminton couples whole-body balance, precise racket--shuttle contact, 
 ## WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21440)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -101,7 +127,7 @@ A control policy trained on one robot usually fails on a changed one. Two recent
 ## MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19352)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -128,7 +154,7 @@ For humanoid robots to be deployed in cluttered real-world environments, they mu
 ## 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19342)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -155,7 +181,7 @@ Learning scene-aware humanoid locomotion from human demonstrations requires simu
 ## SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18505)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -182,7 +208,7 @@ Imitating human motion helps humanoid robots learn diverse whole-body skills. Mo
 ## Kin-$π$: Physics-Normalized Policies for Zero-Shot Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18220)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -210,7 +236,7 @@ Zero-shot motion tracking across unseen humanoids typically relies on randomly g
 ## HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17873)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -230,15 +256,17 @@ A humanoid arm can reach the same wrist pose with different elbow postures. Over
 
 ---
 
-## CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
+## 🌟 CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17317)
 - **Project:** [Project page](https://canonmimic.github.io/)
-- **Code checked:** 2026-12-17
+- **Repository:** [Code](https://github.com/seerier/CanonMimic)
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Publication/project page: Code and trained policy: coming soon
+- Detected 122 source files; examples: src/canonmimic/body_generator/build.py, src/canonmimic/body_generator/draw.py, src/canonmimic/body_generator/ranges.py, src/canonmimic/components/actor.py, src/canonmimic/components/context.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -259,7 +287,7 @@ Whole-body motion tracking serves as a core foundation for humanoid motor skills
 ## BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16671)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -285,7 +313,7 @@ Humanoid robots require reliable terrain perception when traversing complex terr
 ## TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16392)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -311,7 +339,7 @@ Recovering physically executable humanoid motions from monocular video offers a 
 ## Reflexshield: force-estimated action blending for compliant humanoid control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16264)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -337,7 +365,7 @@ Unexpected contact alters the control requirements while the task objective rema
 ## LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.15247)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -362,7 +390,7 @@ Humanoid navigation on rough terrain often uses perception, planning, and locomo
 ## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -388,7 +416,7 @@ Heart-rate (HR) feedback is widely used to regulate running intensity, yet runne
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14127)
 - **Project:** [Project page](https://yhc-1.github.io/SoLO/)
 - **Repository:** [Code](https://github.com/yhc-1/SoLO)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -545,35 +573,5 @@ Training humanoid walking policies on sand requires predicting how yielding terr
 ### Summary
 
 Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute.
-
----
-
-## Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.11355)
-- **Code checked:** 2026-12-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Duarte Santos, Rita Cunha, Pedro U. Lima
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Booster
-- **Tags:**
-  - Reinforcement Learning
-  - Motion Retargeting
-  - Locomotion
-  - Manipulation
-  - Humanoid
-  - Gait
-  - Walking
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Natural humanoid locomotion requires more than stable velocity tracking: upper-body coordination, energetic efficiency and gait characteristics depend on the robot's morphology, while uneven terrain introduces additional constraints on foot placement. We investigate these aspects through a reinforcement learning framework centered on the Booster T1 manipulation variant, whose long, heavy arms differ substantially in proportion from those of humans.
 
 ---

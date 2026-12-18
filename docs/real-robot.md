@@ -24,7 +24,7 @@ Papers with real humanoid robot deployment and experiments.
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -51,7 +51,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +77,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +104,7 @@ Humanoid teleoperation is an important tool for collecting whole-body manipulati
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -130,7 +130,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -157,7 +157,7 @@ Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoi
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -182,7 +182,7 @@ Estimating a humanoid robot's orientation, velocity, and position from proprioce
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
 - **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -212,7 +212,7 @@ Building autonomous humanoid robots requires not only diverse motor skills but a
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -238,7 +238,7 @@ Online topological Vision-Language Navigation (VLN) enables long-horizon plannin
 ## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-17
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1732,7 +1732,7 @@ In recent years, humanoid loco-manipulation has progressed to whole-body graspin
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.13370)
 - **Project:** [Project page](https://ihcr.github.io/AHEADance/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1758,7 +1758,7 @@ A humanoid that dances to streamed music must commit each motion chunk before it
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.12136)
 - **Project:** [Project page](https://robbyant-research.github.io/LHNav/)
 - **Repository:** [Code](https://github.com/robbyant-research/LHNav)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3450,12 +3450,12 @@ Learning humanoid skills from videos typically requires a successful human demon
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.34724)
 - **Project:** [Project page](https://dexweave.github.io/)
 - **Repository:** [Code](https://github.com/WU-CVGL/DexWeave)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- README: [ ] Release the complete source code
-- Detected 3 source files
+- README: [ ] Release Sim2Real hardware deployment code
+- Detected 229 source files
 
 </details>
 
@@ -3482,7 +3482,7 @@ Learning dexterous humanoid loco-manipulation from human demonstrations requires
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.34233)
 - **Project:** [Project page](https://wangyf0928.github.io/gae-wlrobotics/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3511,7 +3511,7 @@ Humanoid avatars extend human physical presence beyond the body, enabling people
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.33311)
 - **Project:** [Project page](https://rex0191.github.io/SocialHumanoid/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3540,7 +3540,7 @@ Humanoid robots are increasingly expected to serve as embodied social agents tha
 ## Q-WAM: 4-Bit Quantization of World Action Models with Action-Subspace Protection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.33269)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3569,7 +3569,7 @@ World Action Models (WAMs) jointly generate video and robot actions through iter
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.38216)
 - **Project:** [Project page](https://fiatlux-bench.github.io/)
 - **Repository:** [Code](https://github.com/haw-ai-i/fiatlux)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3600,7 +3600,7 @@ Existing benchmarks evaluate tabletop manipulation, flat-floor household activit
 ## Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.31840)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3626,7 +3626,7 @@ High-speed racket sports provide a demanding testbed for humanoid robots, requir
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.30951)
 - **Project:** [Project page](https://bundledcontactgradients.github.io/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3654,7 +3654,7 @@ Differentiable simulation provides analytic gradients of robot dynamics, enablin
 ## Aerial Manipulation in the Wild with Onboard Perception, Policy Learning, and Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.30521)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3686,7 +3686,7 @@ Aerial manipulation in outdoor environments remains challenging due to the simul
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.30247)
 - **Project:** [Project page](https://rolling-wam.github.io/)
 - **Repository:** [Code](https://github.com/zyinghua/Rolling-WAM)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -3713,7 +3713,7 @@ World Action Models (WAMs) couple action generation with future visual predictio
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.28378)
 - **Repository:** [Code](https://github.com/Zili1000/ForgetMimic)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-18
 
 <details><summary>Code verification details / 核验依据</summary>
 

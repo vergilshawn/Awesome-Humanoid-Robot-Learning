@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (319)",
+            "text": "Locomotion (320)",
             "collapsed": true,
             "items": [
                   {
@@ -848,7 +848,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Simulation Benchmark (62)",
+            "text": "Simulation Benchmark (63)",
             "collapsed": true,
             "items": [
                   {
@@ -1068,7 +1068,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Human Motion Analysis and Synthesis (34)",
+            "text": "Human Motion Analysis and Synthesis (35)",
             "collapsed": true,
             "items": [
                   {
