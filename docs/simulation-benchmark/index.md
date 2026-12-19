@@ -34,7 +34,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28589)
 - **Project:** [Project page](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - **Repository:** [Code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +62,7 @@ Humanoid soccer skills are usually learned on top of a motion prior built from h
 ## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -90,7 +90,7 @@ Scaling humanoid control requires executable motion across diverse inputs and ro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -116,7 +116,7 @@ Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
 - **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -145,7 +145,7 @@ Human-object interaction references from motion capture, video reconstruction, a
 ## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 

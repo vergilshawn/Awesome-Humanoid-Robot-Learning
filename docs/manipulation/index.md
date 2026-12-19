@@ -41,7 +41,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23185)
 - **Project:** [Project page](https://swjthedad.github.io/hmh/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -66,7 +66,7 @@ Everyday activities offer a rich source of whole-body manipulation demonstration
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -93,7 +93,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19531)
 - **Project:** [Project page](https://current-robotics.com/currentdojo/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -121,7 +121,7 @@ Frontier LLMs can control robots directly through visual reasoning and tool use.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18819)
 - **Project:** [Project page](https://leggedrobotics.github.io/dexanchor/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -149,7 +149,7 @@ Humanoid motion retargeting often tracks independently mapped body landmarks. Th
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18396)
 - **Project:** [Project page](https://shengyin1224.github.io/sigma0-humanoid/)
 - **Repository:** [Code](https://github.com/shengyin1224/sigma0-humanoid)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 

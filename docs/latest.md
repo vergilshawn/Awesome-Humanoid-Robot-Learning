@@ -5,7 +5,7 @@ All papers sorted by publication date (newest first).
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -33,7 +33,7 @@ Humanoid motion trackers trained in simulation can lose accuracy on real hardwar
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +63,7 @@ Human motion capture datasets, long used in computer graphics and animation, are
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28589)
 - **Project:** [Project page](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - **Repository:** [Code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -92,7 +92,7 @@ Humanoid soccer skills are usually learned on top of a motion prior built from h
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -117,7 +117,7 @@ Humanoid badminton couples whole-body balance, precise racket--shuttle contact, 
 ## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -144,7 +144,7 @@ Scaling humanoid control requires executable motion across diverse inputs and ro
 ## HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26246)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -173,7 +173,7 @@ Teaching humanoids human-like whole-body interactions in everyday rooms is bottl
 ## World-Model-Based System Identification and Adaptive Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25700)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -202,7 +202,7 @@ Efficient and reliable system identification is essential for bridging the sim-t
 ## Extending Behavior Foundation Models for Interaction-Aware Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26057)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -229,7 +229,7 @@ Humanoid control requires accurate responses to diverse commands, coordinated wh
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -256,7 +256,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.24638)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -285,7 +285,7 @@ Human-like path-conditioned humanoid locomotion presents two challenges. Local p
 ## XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23821)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -314,7 +314,7 @@ Robot-to-robot motion retargeting adapts existing humanoid motions to robots wit
 ## PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23708)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -342,7 +342,7 @@ As humanoids begin working among people, they must detect and anticipate whateve
 ## $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23701)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -372,7 +372,7 @@ Humanoid loco-manipulation requires a robot to preserve a hand-object interactio
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23596)
 - **Project:** [Project page](https://supervisualmimic.github.io/)
 - **Repository:** [Code](https://github.com/SuperVisualMimic/SuperVisualMimic)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -401,7 +401,7 @@ While recent model-based methods have made learning humanoid whole-body control 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23185)
 - **Project:** [Project page](https://swjthedad.github.io/hmh/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -427,7 +427,7 @@ Everyday activities offer a rich source of whole-body manipulation demonstration
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22962)
 - **Project:** [Project page](https://supersafe-humanoid.github.io/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -457,7 +457,7 @@ General and expressive humanoid whole-body control requires tracking diverse hum
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -484,7 +484,7 @@ Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tr
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
 - **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
 - **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -513,7 +513,7 @@ Text-driven humanoid control either pairs a kinematic motion generator with a se
 ## DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22298)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -542,7 +542,7 @@ While motion tracking has advanced humanoid whole-body control, versatile contro
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -568,7 +568,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -591,7 +591,7 @@ Generating expressive humanoid motion from speech is essential for natural human
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -619,7 +619,7 @@ Humanoid teleoperation is an important tool for collecting whole-body manipulati
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21739)
 - **Project:** [Project page](https://tianyuzhang503.github.io/STREAM-Nav/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -645,7 +645,7 @@ Humanoid navigation in dynamic crowds requires coordinating route choice and pas
 ## WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21440)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -674,7 +674,7 @@ A control policy trained on one robot usually fails on a changed one. Two recent
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -700,7 +700,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -727,7 +727,7 @@ Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoi
 ## SeeBFM: Behavior Foundation Model That Sees
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20633)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -756,7 +756,7 @@ Can a humanoid climb stairs with the same prompt it uses to walk on flat ground?
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19531)
 - **Project:** [Project page](https://current-robotics.com/currentdojo/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -783,7 +783,7 @@ Frontier LLMs can control robots directly through visual reasoning and tool use.
 ## Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19425)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -810,7 +810,7 @@ Humanoid skills are often trained with reinforcement learning (RL) on top of a w
 ## MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19352)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -837,7 +837,7 @@ For humanoid robots to be deployed in cluttered real-world environments, they mu
 ## 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19342)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -864,7 +864,7 @@ Learning scene-aware humanoid locomotion from human demonstrations requires simu
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -889,7 +889,7 @@ Estimating a humanoid robot's orientation, velocity, and position from proprioce
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18819)
 - **Project:** [Project page](https://leggedrobotics.github.io/dexanchor/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -915,7 +915,7 @@ Humanoid motion retargeting often tracks independently mapped body landmarks. Th
 ## Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18778)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -943,7 +943,7 @@ Dynamic manipulation of heavy payloads presents a significant challenge for huma
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
 - **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -973,7 +973,7 @@ Building autonomous humanoid robots requires not only diverse motor skills but a
 ## SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18505)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1002,7 +1002,7 @@ Imitating human motion helps humanoid robots learn diverse whole-body skills. Mo
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18396)
 - **Project:** [Project page](https://shengyin1224.github.io/sigma0-humanoid/)
 - **Repository:** [Code](https://github.com/shengyin1224/sigma0-humanoid)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1031,7 +1031,7 @@ Humanoid demonstrations now come from diverse sources, including teleoperation t
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1057,7 +1057,7 @@ Online topological Vision-Language Navigation (VLN) enables long-horizon plannin
 ## Kin-$π$: Physics-Normalized Policies for Zero-Shot Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18220)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1085,7 +1085,7 @@ Zero-shot motion tracking across unseen humanoids typically relies on randomly g
 ## HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17873)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1110,7 +1110,7 @@ A humanoid arm can reach the same wrist pose with different elbow postures. Over
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17317)
 - **Project:** [Project page](https://canonmimic.github.io/)
 - **Repository:** [Code](https://github.com/seerier/CanonMimic)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1136,7 +1136,7 @@ Whole-body motion tracking serves as a core foundation for humanoid motor skills
 ## BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16671)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1163,7 +1163,7 @@ Humanoid robots require reliable terrain perception when traversing complex terr
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17239)
 - **Project:** [Project page](https://yuxuan-xue.com/upmimic/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1192,7 +1192,7 @@ Human-object interaction references from motion capture, video reconstruction, a
 ## BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16041)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1218,7 +1218,7 @@ Enabling humanoid robots to perform diverse real-world tasks autonomously often 
 ## TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16392)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1244,7 +1244,7 @@ Recovering physically executable humanoid motions from monocular video offers a 
 ## Reflexshield: force-estimated action blending for compliant humanoid control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16264)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1272,7 +1272,7 @@ Unexpected contact alters the control requirements while the task objective rema
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16207)
 - **Project:** [Project page](https://nangongyeee.github.io/Emelia/)
 - **Repository:** [Code](https://github.com/Nangongyeee/Emelia)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1303,7 +1303,7 @@ Humanoid locomanipulation controllers act largely as reference trackers, so thei
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.16075)
 - **Project:** [Project page](https://sii-k7.github.io/OnCue/)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5821,7 +5821,7 @@ Extending humanoid interaction generation to new environments remains limited by
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.14049)
 - **Project:** [Project page](https://xiaopeng-whu.github.io/RedirectMimic/)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5845,7 +5845,7 @@ Humanoid motion interfaces should accommodate application-specific movement cons
 ## ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.13929)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12172,7 +12172,7 @@ Humanoid control, leveraging human demonstrations, has achieved diverse, agile, 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.28175)
 - **Project:** [Project page](https://thusi-lab.github.io/DAVIS/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12198,7 +12198,7 @@ Humanoid soccer contact skills require more than producing high-impact foot-ball
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.27269)
 - **Project:** [Project page](https://haozhang-thu.github.io/bananakick/)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12225,7 +12225,7 @@ Humanoid kicking requires coordinated whole-body motion and precise contact, whi
 ## Learning Expressive Humanoid Locomotion from Monocular Runway Videos for Robot Fashion Shows
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.27003)
-- **Code checked:** 2026-11-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12249,7 +12249,7 @@ Runway walking requires coordinated control of posture, stride, foot placement, 
 ## Humanoid Locomotion with a Fly-Inspired Recurrent Controller
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.27001)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12273,7 +12273,7 @@ We investigate humanoid locomotion with a fly-inspired recurrent controller and 
 ## Sample, Simulate, Select: Physics-in-the-Loop Text-to-Motion for Humanoids Without Training
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.26420)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12300,7 +12300,7 @@ Text-to-motion models generate plausible human motion but do not model a robot's
 ## PLAT: Sparse Timed Keyframe Motion Tracking for Humanoid Control via Privileged Latent Transition Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.25754)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12327,7 +12327,7 @@ Humanoid motion tracking policies rely on dense frame-by-frame references, limit
 ## Teaching Reinforcement Learning and Humanoid Robotics to High-School Students: An Expert-Validated Curriculum Design on a Low-Cost Open Platform
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.25674)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12357,7 +12357,7 @@ Lower cost open source robots and reinforcement learning (RL) simulation tools c
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.25486)
 - **Project:** [Project page](https://www.youtube.com/watch?v=zPrGLxWJzI4&feature=youtu.be)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12381,7 +12381,7 @@ Forceful manipulation is challenging for humanoid robots because interaction for
 ## HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.25363)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12412,7 +12412,7 @@ Object transportation is a fundamental capability for humanoid robots operating 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.24840)
 - **Project:** [Project page](https://masteryip.github.io/predactor.github.io/)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12438,7 +12438,7 @@ Diffusion models offer flexible motion generation, but translating this flexibil
 ## LLM-based Conversational AI Knowledge Assistant for MyBuddy Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.24742)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12463,7 +12463,7 @@ Humanoid robots are increasingly being popular and developed for human-centered 
 ## Smoothness as a Constraint for Stable Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.24552)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12491,7 +12491,7 @@ Embodied AI systems, particularly humanoid robots deployed in real world scenari
 ## Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23968)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12521,7 +12521,7 @@ Humanoid robots are expected to perform diverse human-level tasks in daily envir
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23666)
 - **Project:** [Project page](https://www.youtube.com/watch?v=Rd9YyfOxvmY&feature=youtu.be)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12551,7 +12551,7 @@ Open-world deployment requires humanoid robots to cross highly heterogeneous ter
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23610)
 - **Repository:** [Code](https://github.com/Agibot-Spatial-Intelligence/PRIMO)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12578,7 +12578,7 @@ Simulation-trained humanoid proprioceptive odometry faces two transfer challenge
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23483)
 - **Project:** [Project page](https://www.youtube.com/watch?v=gf5RWjCZXtA&feature=youtu.be)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12607,7 +12607,7 @@ Humanoid loco-manipulation faces two prominent limitations: controllers using co
 ## EmoPose: Vision-Language Model Guided Emotion-Aware Gesture Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23414)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12635,7 +12635,7 @@ Socially competent humanoid robots must communicate affect and intent through ge
 ## Whole-Body UMI: Transferring UMI Manipulation Skills to Humanoid Whole-Body Manipulation via Real-Time Motion Generation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.22829)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12665,7 +12665,7 @@ Collecting whole-body demonstrations for humanoid manipulation mostly relies on 
 ## HIGenNTO: Scalable Humanoid Interaction Generation via Noise-Space Trajectory Optimization
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.22611)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12691,7 +12691,7 @@ Humanoid robots can acquire complex skills by imitating kinematic humanoid motio
 ## FRAMES: Failure Recovery And Monitoring of Embodied Skills for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.22538)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12719,7 +12719,7 @@ Large language model (LLM) planners can decompose natural-language instructions 
 ## LIMBO: Learning and Internalizing Model-Free Barrier Objectives for Agile and Safe Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.22075)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12746,7 +12746,7 @@ Safe whole-body control requires coordinating collision avoidance and balance un
 ## FootQuery: Future-Touchdown-Guided Retrieval from Depth History for Perceptive Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.21447)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12774,7 +12774,7 @@ Humanoid locomotion over complex terrain requires anticipating footholds that ma
 ## Learning Distance-Conditioned Object Transport for Humanoid Loco-Manipulation from a Single Motion Clip
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.21467)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12803,7 +12803,7 @@ Motion tracking can reproduce humanoid loco-manipulation from a single retargete
 ## Learning Scene-Aware Humanoid Locomotion through 3D Clutter from Immersive Human Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.21107)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12830,7 +12830,7 @@ While learning from human motions has enabled highly dynamic humanoid skills suc
 ## Learning Slope-Adaptive Whole-Body Locomotion for Humanoid Robots in Roofing Construction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.20558)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12860,7 +12860,7 @@ Roofing requires workers to coordinate locomotion, balance, and work-related bod
 ## OmniCalib: Target-Free, Task-Structured Self-Calibration for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.19582)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12886,7 +12886,7 @@ Assembly, wear, and component replacement perturb the sensor extrinsics and join
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.19340)
 - **Project:** [Project page](https://viloman-anonymous.pages.dev/)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -12917,7 +12917,7 @@ Humanoid loco-manipulation requires adaptive whole-body coordination to seamless
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.19272)
 - **Project:** [Project page](https://wdc3iii.github.io/rom-nav/)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 

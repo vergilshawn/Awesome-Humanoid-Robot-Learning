@@ -36,7 +36,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-18
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -276,7 +276,7 @@ High-speed racket sports provide a demanding testbed for humanoid robots, requir
 ## EmoPose: Vision-Language Model Guided Emotion-Aware Gesture Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.23414)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-19
 
 <details><summary>Code verification details / 核验依据</summary>
 
