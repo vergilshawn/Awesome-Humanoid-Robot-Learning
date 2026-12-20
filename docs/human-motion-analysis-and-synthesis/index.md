@@ -36,7 +36,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -304,7 +304,7 @@ Socially competent humanoid robots must communicate affect and intent through ge
 ## PASSAGE: Scaling Scene-Aligned Motion Learning for Perceptive Humanoid Traversal in Cluttered Environments
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.18732)
-- **Code checked:** 2026-11-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 

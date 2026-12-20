@@ -24,7 +24,7 @@ Papers with real humanoid robot deployment and experiments.
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -51,7 +51,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +77,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +104,7 @@ Humanoid teleoperation is an important tool for collecting whole-body manipulati
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -130,7 +130,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -157,7 +157,7 @@ Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoi
 ## PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18951)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -182,7 +182,7 @@ Estimating a humanoid robot's orientation, velocity, and position from proprioce
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
 - **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -212,7 +212,7 @@ Building autonomous humanoid robots requires not only diverse motor skills but a
 ## RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18229)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4031,7 +4031,7 @@ Humanoid loco-manipulation requires adaptive whole-body coordination to seamless
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.16644)
 - **Project:** [Project page](https://wholebodywam.github.io/)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4057,7 +4057,7 @@ World Action Models (WAMs) offer a promising approach to general-purpose robot m
 ## DWMP: Leveraging Dual World Models for Humanoid Obstacle Traversal
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.12347)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4083,7 +4083,7 @@ Humanoid robots must traverse cluttered obstacle fields using onboard propriocep
 ## CAP: Continuously Adaptive Perception-Blind Humanoid Locomotion via Learned Denoising
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.11553)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4108,7 +4108,7 @@ Humanoid locomotion across complex terrain demands forward-looking exteroception
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.10286)
 - **Project:** [Project page](https://humanoid-gm-locomotion.github.io/HUMANOID-GM/)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4135,7 +4135,7 @@ Humanoid locomotion on granular terrain remains a significant challenge due to i
 ## TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.09158)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4166,7 +4166,7 @@ We study the problem of navigating cluttered indoor environments with a humanoid
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.08905)
 - **Project:** [Project page](https://generalroboticslab.com/DukeHumanoidv2)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4193,7 +4193,7 @@ Workspace analysis measures where a robot can place its end effector. For visual
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.08511)
 - **Project:** [Project page](https://luyili.github.io/pgmt/)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4220,7 +4220,7 @@ Humanoid motion trackers can reproduce diverse whole-body motions, but their per
 ## RoboDreamer: Anticipatory Humanoid Locomotion with Predictive State-Space Models
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.07096)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5465,15 +5465,13 @@ Humanoid and legged robots interact with the environment through intermittent co
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.15336)
 - **Project:** [Project page](https://horizonrobotics.github.io/robot_lab/holomotion/)
 - **Repository:** [Code](https://github.com/HorizonRobotics/HoloMotion)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/HorizonRobotics/HoloMotion
-- Detected 485 implementation files; examples: deployment/holomotion_teleop/holomotion_teleop_mjviewer.py, deployment/holomotion_teleop/holomotion_teleop_node.py, deployment/holomotion_teleop/tests/test_holomotion_teleop_node.py, deployment/unitree_g1_ros2_29dof/scripts/check_v2_motion_model.py, deployment/unitree_g1_ros2_29dof/scripts/control_ownership.py
-- Completeness and reproducibility have not been verified
-- Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion
-- Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion
+- Project page has insufficient readable content; may require JavaScript
+- Detected 929 source files; examples: benchmarks/motionchallenge/convert_weights.py, benchmarks/motionchallenge/evaluate.py, benchmarks/motionchallenge/tensor_adapter.py, benchmarks/motionchallenge/validate_inference.py, holoboxing/__main__.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

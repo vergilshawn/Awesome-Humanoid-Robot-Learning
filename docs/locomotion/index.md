@@ -46,7 +46,7 @@
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +73,7 @@ Humanoid motion trackers trained in simulation can lose accuracy on real hardwar
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +98,7 @@ Humanoid badminton couples whole-body balance, precise racket--shuttle contact, 
 ## WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21440)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -127,7 +127,7 @@ A control policy trained on one robot usually fails on a changed one. Two recent
 ## MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19352)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -154,7 +154,7 @@ For humanoid robots to be deployed in cluttered real-world environments, they mu
 ## 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19342)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -181,7 +181,7 @@ Learning scene-aware humanoid locomotion from human demonstrations requires simu
 ## SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18505)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -208,7 +208,7 @@ Imitating human motion helps humanoid robots learn diverse whole-body skills. Mo
 ## Kin-$π$: Physics-Normalized Policies for Zero-Shot Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18220)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -236,7 +236,7 @@ Zero-shot motion tracking across unseen humanoids typically relies on randomly g
 ## HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.17873)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 

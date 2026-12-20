@@ -45,7 +45,7 @@
 ## HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26246)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -74,7 +74,7 @@ Teaching humanoids human-like whole-body interactions in everyday rooms is bottl
 ## Extending Behavior Foundation Models for Interaction-Aware Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26057)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -101,7 +101,7 @@ Humanoid control requires accurate responses to diverse commands, coordinated wh
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -128,7 +128,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.24638)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -157,7 +157,7 @@ Human-like path-conditioned humanoid locomotion presents two challenges. Local p
 ## $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23701)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -187,7 +187,7 @@ Humanoid loco-manipulation requires a robot to preserve a hand-object interactio
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23596)
 - **Project:** [Project page](https://supervisualmimic.github.io/)
 - **Repository:** [Code](https://github.com/SuperVisualMimic/SuperVisualMimic)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -216,7 +216,7 @@ While recent model-based methods have made learning humanoid whole-body control 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22962)
 - **Project:** [Project page](https://supersafe-humanoid.github.io/)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -245,7 +245,7 @@ General and expressive humanoid whole-body control requires tracking diverse hum
 ## DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22298)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -275,7 +275,7 @@ While motion tracking has advanced humanoid whole-body control, versatile contro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21739)
 - **Project:** [Project page](https://tianyuzhang503.github.io/STREAM-Nav/)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -301,7 +301,7 @@ Humanoid navigation in dynamic crowds requires coordinating route choice and pas
 ## SeeBFM: Behavior Foundation Model That Sees
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20633)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -329,7 +329,7 @@ Can a humanoid climb stairs with the same prompt it uses to walk on flat ground?
 ## Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19425)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -356,7 +356,7 @@ Humanoid skills are often trained with reinforcement learning (RL) on top of a w
 ## Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18778)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 

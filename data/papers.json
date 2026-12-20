@@ -10,7 +10,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:33.478329+00:00",
+    "code_checked_at": "2026-12-20T13:14:17.923253+00:00",
     "authors": [
       "Haozhe Jia",
       "Yufan Zhou",
@@ -57,7 +57,7 @@
       "Detected 27 source files; examples: src/motif/captioning/api.py, src/motif/captioning/cli.py, src/motif/captioning/clip_tokens.py, src/motif/captioning/hand_rules.py, src/motif/captioning/measurements.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-19T13:06:33.554676+00:00",
+    "code_checked_at": "2026-12-20T13:14:18.014682+00:00",
     "authors": [
       "Jooyoung Bae",
       "Kyung-Rok Rho",
@@ -96,7 +96,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-19T13:06:34.505737+00:00",
+    "code_checked_at": "2026-12-20T13:14:18.919343+00:00",
     "authors": [
       "Xiefeng Wu",
       "Shu Zhang",
@@ -143,7 +143,7 @@
       "Detected 19 source files; examples: scripts/list_envs.py, scripts/random_agent.py, scripts/rsl_rl/cli_args.py, scripts/rsl_rl/play.py, scripts/rsl_rl/train.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-19T13:06:35.542780+00:00",
+    "code_checked_at": "2026-12-20T13:14:19.858026+00:00",
     "authors": [
       "Bozhou Chen",
       "Xingyun Wang",
@@ -180,7 +180,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.494969+00:00",
+    "code_checked_at": "2026-12-20T13:14:20.755658+00:00",
     "authors": [
       "Tianyu Xiong",
       "Yi Lu",
@@ -219,7 +219,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.542607+00:00",
+    "code_checked_at": "2026-12-20T13:14:20.880139+00:00",
     "authors": [
       "Tuan Anh Tran",
       "Phan Trong Dai",
@@ -275,7 +275,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.588533+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.002373+00:00",
     "authors": [
       "Wenxi Chen",
       "Vittorio Pastore",
@@ -315,7 +315,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.626007+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.134160+00:00",
     "authors": [
       "Kangning Yin",
       "Weishuai Zeng",
@@ -358,7 +358,7 @@
     "code_evidence": [
       "Publication/project page: code and demo are coming soon"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.673390+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.281708+00:00",
     "authors": [
       "Bin Wang",
       "Zenghao Tang",
@@ -407,7 +407,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.746172+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.361162+00:00",
     "authors": [
       "Hang Zhou",
       "Zhenqi Wei",
@@ -449,7 +449,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.801409+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.404864+00:00",
     "authors": [
       "Yu Du",
       "Huaijin Pi",
@@ -493,7 +493,7 @@
     "code_evidence": [
       "Publication/project page: Code and benchmark will be released"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.835045+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.448821+00:00",
     "authors": [
       "Guanxiang Jing",
       "Zhiling Chen",
@@ -535,7 +535,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.905381+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.505184+00:00",
     "authors": [
       "Zerong Guan",
       "Xuhua Song",
@@ -581,7 +581,7 @@
       "Detected 108 source files; examples: baselines/php/make_split.py, baselines/php/rollout_student.py, baselines/php/score_rollouts.py, baselines/php/train_port.py, robot/g1_deploy/controller.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-19T13:06:36.941861+00:00",
+    "code_checked_at": "2026-12-20T13:14:21.625790+00:00",
     "authors": [
       "Yilang Liu",
       "Haoxiang You",
@@ -617,13 +617,14 @@
     "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
     "paper_url": "https://arxiv.org/abs/2612.23185",
     "project_url": "https://swjthedad.github.io/hmh/",
-    "repository_url": null,
+    "repository_url": "https://github.com/swjTheDad/HMH",
     "comments": "Technical report, 25 pages",
-    "code_status": "coming_soon",
+    "code_status": "available",
     "code_evidence": [
-      "Publication/project page: Code coming soon"
+      "Detected 724 source files; examples: pipeline/audit_stage_a_loco.py, pipeline/cluster_workspace.py, pipeline/e2e_paths.py, pipeline/eval_joint_v3_6axis.py, pipeline/expand_cluster.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-19T13:06:37.716561+00:00",
+    "code_checked_at": "2026-12-20T13:14:22.557113+00:00",
     "authors": [
       "Weijie Shen",
       "Yitian Liu",
@@ -651,7 +652,7 @@
       "Loco-Manipulation and Whole-Body Control"
     ],
     "real_robot": false,
-    "open_source": false,
+    "open_source": true,
     "platform": null,
     "summary": "",
     "primary_category": "Manipulation"
@@ -667,7 +668,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:37.765366+00:00",
+    "code_checked_at": "2026-12-20T13:14:23.548477+00:00",
     "authors": [
       "Sangli Teng",
       "Huixuan Cheng",
@@ -708,7 +709,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:37.874618+00:00",
+    "code_checked_at": "2026-12-20T13:14:23.669227+00:00",
     "authors": [
       "Xialin He",
       "Runpei Dong",
@@ -747,7 +748,7 @@
       "Detected 28 source files; examples: direct/buffer.py, direct/denoiser.py, direct/dimensions.py, direct/ema.py, direct/env.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-19T13:06:38.015599+00:00",
+    "code_checked_at": "2026-12-20T13:14:23.768957+00:00",
     "authors": [
       "Zichong Meng",
       "Zeyu Han",
@@ -785,7 +786,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:38.929486+00:00",
+    "code_checked_at": "2026-12-20T13:14:24.705060+00:00",
     "authors": [
       "Dongyun Kang",
       "Sowoo Lee",
@@ -828,7 +829,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.005664+00:00",
+    "code_checked_at": "2026-12-20T13:14:24.786262+00:00",
     "authors": [
       "Matteo Calabria",
       "Marvin Lichtsteiner",
@@ -865,7 +866,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.090757+00:00",
+    "code_checked_at": "2026-12-20T13:14:24.855300+00:00",
     "authors": [
       "Chengqun Yang",
       "Fulong Liu",
@@ -905,7 +906,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.131985+00:00",
+    "code_checked_at": "2026-12-20T13:14:24.897105+00:00",
     "authors": [
       "Mincheol Kim",
       "Junwon Yang",
@@ -949,7 +950,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.164755+00:00",
+    "code_checked_at": "2026-12-20T13:14:24.984431+00:00",
     "authors": [
       "Tianyu Zhang",
       "Zhiyuan Ma",
@@ -991,7 +992,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.252242+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.059733+00:00",
     "authors": [
       "Jia Luo",
       "Jiaqi Bai"
@@ -1031,7 +1032,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.287007+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.105315+00:00",
     "authors": [
       "Zixuan Liu",
       "Mingkai Jia",
@@ -1071,7 +1072,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.320125+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.146462+00:00",
     "authors": [
       "Shaohang Xu",
       "Shing Ming Wong",
@@ -1110,7 +1111,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.370591+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.321222+00:00",
     "authors": [
       "Thanh Ly",
       "Truong-Duy Dang",
@@ -1153,7 +1154,7 @@
       "Project page has insufficient readable content; may require JavaScript",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-12-19T13:06:39.404704+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.363939+00:00",
     "authors": [
       " Current Robotics Research Team",
       "Yaxuan Li",
@@ -1197,7 +1198,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.265264+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.826172+00:00",
     "authors": [
       "Devin Crowley",
       "Aayam Shrestha",
@@ -1234,7 +1235,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.300345+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.871603+00:00",
     "authors": [
       "Beichen Wang",
       "Malek Swilam",
@@ -1271,7 +1272,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.373584+00:00",
+    "code_checked_at": "2026-12-20T13:14:25.983866+00:00",
     "authors": [
       "Beichen Wang",
       "Chujiang Wu",
@@ -1311,7 +1312,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.452438+00:00",
+    "code_checked_at": "2026-12-20T13:14:26.044123+00:00",
     "authors": [
       "Seokju Lee",
       "Jeongtae Lee",
@@ -1346,7 +1347,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.551312+00:00",
+    "code_checked_at": "2026-12-20T13:14:26.180220+00:00",
     "authors": [
       "Gilbert Tanner",
       "Matthias Heyrman",
@@ -1384,7 +1385,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.655421+00:00",
+    "code_checked_at": "2026-12-20T13:14:26.314712+00:00",
     "authors": [
       "Nicholas Adrian",
       "Charles Khazoom",
@@ -1423,7 +1424,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:40.697626+00:00",
+    "code_checked_at": "2026-12-20T13:14:26.361997+00:00",
     "authors": [
       " Thinker Team",
       "Peng Gao",
@@ -1475,7 +1476,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:41.880834+00:00",
+    "code_checked_at": "2026-12-20T13:14:27.679488+00:00",
     "authors": [
       "Haitong He",
       "Hairuo Wei",
@@ -1518,7 +1519,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-19T13:06:41.918329+00:00",
+    "code_checked_at": "2026-12-20T13:14:27.726772+00:00",
     "authors": [
       "Sheng Yin",
       "Rui Li",
@@ -1569,7 +1570,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:42.982540+00:00",
+    "code_checked_at": "2026-12-20T13:14:28.570214+00:00",
     "authors": [
       "Jiankun Peng",
       "Yuechuan Ma",
@@ -1608,7 +1609,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:43.052451+00:00",
+    "code_checked_at": "2026-12-20T13:14:28.614561+00:00",
     "authors": [
       "Mohamed Adjel"
     ],
@@ -1644,7 +1645,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-19T13:06:43.088897+00:00",
+    "code_checked_at": "2026-12-20T13:14:28.665087+00:00",
     "authors": [
       "Lequn Fu",
       "Xiao Li",
@@ -11790,13 +11791,10 @@
     "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/HorizonRobotics/HoloMotion",
-      "Detected 485 implementation files; examples: deployment/holomotion_teleop/holomotion_teleop_mjviewer.py, deployment/holomotion_teleop/holomotion_teleop_node.py, deployment/holomotion_teleop/tests/test_holomotion_teleop_node.py, deployment/unitree_g1_ros2_29dof/scripts/check_v2_motion_model.py, deployment/unitree_g1_ros2_29dof/scripts/control_ownership.py",
-      "Completeness and reproducibility have not been verified",
-      "Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion",
-      "Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion"
+      "Detected 929 source files; examples: benchmarks/motionchallenge/convert_weights.py, benchmarks/motionchallenge/evaluate.py, benchmarks/motionchallenge/tensor_adapter.py, benchmarks/motionchallenge/validate_inference.py, holoboxing/__main__.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-20T00:00:00+08:00",
+    "code_checked_at": "2026-12-20T13:14:32.782376+00:00",
     "authors": [
       "Xihan Ma",
       "Bo Zhang",
@@ -19555,7 +19553,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-19T16:39:24.292199+00:00",
+    "code_checked_at": "2026-12-20T13:14:30.616380+00:00",
     "authors": [
       "Sitong Chen",
       "Fatemeh Zargarbashi",
@@ -19595,7 +19593,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-19T16:39:24.417138+00:00",
+    "code_checked_at": "2026-12-20T13:14:30.662310+00:00",
     "authors": [
       "Ruiming Wu",
       "Shuang Li",
@@ -19640,7 +19638,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-19T16:39:24.554555+00:00",
+    "code_checked_at": "2026-12-20T13:14:30.706193+00:00",
     "authors": [
       "Yuxuan Ma",
       "Zicheng Zeng",
@@ -19690,7 +19688,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-19T16:39:24.608976+00:00",
+    "code_checked_at": "2026-12-20T13:14:30.821924+00:00",
     "authors": [
       "Bikram Pandit",
       "Mohitvishnu S. Gadde",
@@ -19726,7 +19724,7 @@
       "Detected 22 source files; examples: .vscode/tools/setup_vscode.py, scripts/list_envs.py, scripts/rsl_rl/cli_args.py, scripts/rsl_rl/eval.py, scripts/rsl_rl/play.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-19T16:39:24.927955+00:00",
+    "code_checked_at": "2026-12-20T13:14:31.329954+00:00",
     "authors": [
       "Liu Cao",
       "Xingze Wu",
@@ -19768,7 +19766,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:24.677650+00:00",
+    "code_checked_at": "2026-12-20T13:14:37.516726+00:00",
     "authors": [
       "Zhuo Li",
       "Yiming Yao",
@@ -19807,7 +19805,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:24.980390+00:00",
+    "code_checked_at": "2026-12-20T13:14:37.644723+00:00",
     "authors": [
       "Mohitvishnu S. Gadde",
       "Ashish Malik",
@@ -19850,7 +19848,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:25.031672+00:00",
+    "code_checked_at": "2026-12-20T13:14:37.689392+00:00",
     "authors": [
       "Gechen Qu",
       "Tong Zhang",
@@ -19886,12 +19884,11 @@
     "project_url": "https://logosintelligencelab.github.io/x-wbc/",
     "repository_url": "https://github.com/LogosIntelligenceLab/x-wbc",
     "comments": "Accepted to CoRL 2026 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
-    "code_status": "coming_soon",
+    "code_status": "empty",
     "code_evidence": [
-      "Official README identifies the paper and states that implementation, checkpoints and training assets are being prepared for release: https://github.com/LogosIntelligenceLab/x-wbc",
-      "Supplemental source review on 2026-11-20: https://github.com/LogosIntelligenceLab/x-wbc"
+      "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-11-20T00:00:00+08:00",
+    "code_checked_at": "2026-12-20T13:14:33.643907+00:00",
     "authors": [
       "Juntong Zhang",
       "Chun Gu",
@@ -19932,7 +19929,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:25.175953+00:00",
+    "code_checked_at": "2026-12-20T13:14:37.730004+00:00",
     "authors": [
       "Mohamed Dawod"
     ],
@@ -19965,7 +19962,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:26.116774+00:00",
+    "code_checked_at": "2026-12-20T13:14:37.998684+00:00",
     "authors": [
       "Yi Lu",
       "Tianhao Jiang",
@@ -20009,7 +20006,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:26.358289+00:00",
+    "code_checked_at": "2026-12-20T13:14:38.045767+00:00",
     "authors": [
       "Rongjun Jin",
       "Jianming Ma",
@@ -20044,7 +20041,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:26.402459+00:00",
+    "code_checked_at": "2026-12-20T13:14:38.095985+00:00",
     "authors": [
       "Hongjin Chen",
       "Zijun Xu",
@@ -20085,7 +20082,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-11-20T07:27:26.447295+00:00",
+    "code_checked_at": "2026-12-20T13:14:38.147272+00:00",
     "authors": [
       "Chenbo Xia",
       "Chao Ye"
@@ -20133,7 +20130,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:27.405766+00:00",
+    "code_checked_at": "2026-12-20T13:14:39.264920+00:00",
     "authors": [
       "Junnosuke Kamohara",
       "Feiyang Wu",
@@ -20173,7 +20170,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:27.694094+00:00",
+    "code_checked_at": "2026-12-20T13:14:39.369289+00:00",
     "authors": [
       "Yujie Xiong",
       "Peng Zhai",
@@ -20216,10 +20213,10 @@
     "comments": "project page:  this https URL [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Detected 61 source files; examples: scripts/export/agent.py, scripts/export/encoder.py, src/vibe/core/_legacy_paths.py, src/vibe/core/_mjlab_compat.py, src/vibe/core/cnn_encoder.py",
+      "Detected 62 source files; examples: scripts/export/agent.py, scripts/export/encoder.py, src/vibe/core/_legacy_paths.py, src/vibe/core/_mjlab_compat.py, src/vibe/core/cnn_encoder.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-20T07:27:27.801631+00:00",
+    "code_checked_at": "2026-12-20T13:14:39.411884+00:00",
     "authors": [
       "Lokesh Krishna",
       "Sarvesh Venkatesan",
@@ -20263,7 +20260,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:28.882896+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.369321+00:00",
     "authors": [
       "Anqi Li",
       "Yuxin Chen",
@@ -20311,7 +20308,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:28.927909+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.413489+00:00",
     "authors": [
       "Boxi Xia",
       "Zijiang Yang",
@@ -20351,7 +20348,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.133719+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.497800+00:00",
     "authors": [
       "Hongyi Li",
       "Li Peizhuo",
@@ -20396,7 +20393,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.345543+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.661910+00:00",
     "authors": [
       "Lixing Fang",
       "Ziyan Xiong",
@@ -20434,7 +20431,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.386231+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.713015+00:00",
     "authors": [
       "Kazuki Sugihara",
       "Kei Okada"
@@ -20473,7 +20470,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.425620+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.763402+00:00",
     "authors": [
       "Aulon Bajrami",
       "Mohamed Elshamouty",
@@ -20509,7 +20506,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.530119+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.815547+00:00",
     "authors": [
       "Zhe Li",
       "Yangyang Wei",
@@ -20550,7 +20547,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.670112+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.869737+00:00",
     "authors": [
       "Zhangchen Ye",
       "Enxuan Ruan",
@@ -20592,13 +20589,14 @@
     "title": "Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior",
     "paper_url": "https://arxiv.org/abs/2609.06591",
     "project_url": "https://jiann-li.github.io/chip-project/",
-    "repository_url": null,
+    "repository_url": "https://github.com/jiann-li/chip_release",
     "comments": "Accepted at SIGGRAPH Asia 2026. Project page:  this https URL [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
-    "code_status": "no_repository",
+    "code_status": "partial",
     "code_evidence": [
-      "No repository link found in inspected publication/project content"
+      "README: [ ] Release the training",
+      "Detected 83 source files"
     ],
-    "code_checked_at": "2026-11-20T07:27:29.926490+00:00",
+    "code_checked_at": "2026-12-20T13:14:40.989591+00:00",
     "authors": [
       "Jianan Li",
       "Xiao Chen",
@@ -27993,16 +27991,14 @@
     "paper_url": "https://arxiv.org/abs/2605.15336",
     "project_url": "https://horizonrobotics.github.io/robot_lab/holomotion/",
     "repository_url": "https://github.com/HorizonRobotics/HoloMotion",
-    "comments": "",
+    "comments": "20 pages, 4 figures, 6 tables. Technical report [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/HorizonRobotics/HoloMotion",
-      "Detected 485 implementation files; examples: deployment/holomotion_teleop/holomotion_teleop_mjviewer.py, deployment/holomotion_teleop/holomotion_teleop_node.py, deployment/holomotion_teleop/tests/test_holomotion_teleop_node.py, deployment/unitree_g1_ros2_29dof/scripts/check_v2_motion_model.py, deployment/unitree_g1_ros2_29dof/scripts/control_ownership.py",
-      "Completeness and reproducibility have not been verified",
-      "Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion",
-      "Supplemental source review on 2026-11-20: https://github.com/HorizonRobotics/HoloMotion"
+      "Project page has insufficient readable content; may require JavaScript",
+      "Detected 929 source files; examples: benchmarks/motionchallenge/convert_weights.py, benchmarks/motionchallenge/evaluate.py, benchmarks/motionchallenge/tensor_adapter.py, benchmarks/motionchallenge/validate_inference.py, holoboxing/__main__.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-20T00:00:00+08:00",
+    "code_checked_at": "2026-12-20T13:14:34.521134+00:00",
     "authors": [
       "Maiyue Chen",
       "Kaihui Wang",
@@ -32286,17 +32282,15 @@
     "arxiv_id": "2511.07820",
     "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
     "paper_url": "https://arxiv.org/abs/2511.07820",
-    "project_url": "https://nvlabs.github.io/SONIC/",
+    "project_url": "https://nvlabs.github.io/GEAR-SONIC/",
     "repository_url": "https://github.com/NVlabs/GR00T-WholeBodyControl",
     "comments": "Project page: https://nvlabs.github.io/SONIC/",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/NVlabs/GR00T-WholeBodyControl",
-      "Detected 1389 implementation files; examples: check_environment.py, decoupled_wbc/control/base/env.py, decoupled_wbc/control/base/humanoid_env.py, decoupled_wbc/control/base/policy.py, decoupled_wbc/control/base/sensor.py",
-      "Completeness and reproducibility have not been verified",
-      "Supplemental source review on 2026-11-20: https://github.com/NVlabs/GR00T-WholeBodyControl"
+      "Detected 1389 source files; examples: check_environment.py, decoupled_wbc/control/base/env.py, decoupled_wbc/control/base/humanoid_env.py, decoupled_wbc/control/base/policy.py, decoupled_wbc/control/base/sensor.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-20T00:00:00+08:00",
+    "code_checked_at": "2026-12-20T13:14:35.463596+00:00",
     "authors": [],
     "published": "2025-11",
     "published_date": "2025-11-01",
@@ -34258,15 +34252,14 @@
     "paper_url": "https://arxiv.org/abs/2509.11839",
     "project_url": "https://jiachengliu3.github.io/TrajBooster/",
     "repository_url": "https://github.com/OpenHelix-Team/OpenTrajBooster",
-    "comments": "",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "available",
     "code_evidence": [
-      "Inspected Git default-branch file tree and README (no checkout/execution): https://github.com/OpenHelix-Team/OpenTrajBooster",
-      "Detected 919 implementation files; examples: OpenWBC_to_Lerobot/convert_3views_to_lerobot.py, OpenWBC_to_Lerobot/convert_to_lerobot.py, OpenWBC_to_Lerobot/task_rename_preprocess.py, OpenWBC_to_Lerobot/tet.py, VLA_model/gr00t_modified_for_OpenWBC/deployment_scripts/action_head_utils.py",
-      "Completeness and reproducibility have not been verified",
-      "Supplemental source review on 2026-11-20: https://github.com/OpenHelix-Team/OpenTrajBooster"
+      "Selected repository explicitly linked in paper metadata; other project-page links may be related work: https://github.com/OpenHelix-Team/OpenTrajBooster",
+      "Detected 919 source files; examples: OpenWBC_to_Lerobot/convert_3views_to_lerobot.py, OpenWBC_to_Lerobot/convert_to_lerobot.py, OpenWBC_to_Lerobot/task_rename_preprocess.py, OpenWBC_to_Lerobot/tet.py, VLA_model/gr00t_modified_for_OpenWBC/deployment_scripts/action_head_utils.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-20T00:00:00+08:00",
+    "code_checked_at": "2026-12-20T13:14:36.511275+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",

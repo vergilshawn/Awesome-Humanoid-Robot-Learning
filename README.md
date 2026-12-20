@@ -4,7 +4,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 - **Total Papers:** 1149
 - **Real Robot Papers:** 196
-- **Code Availability:** 236
+- **Code Availability:** 237
 
 🌟 indicates detected implementation files; completeness and reproducibility are unverified.
 
@@ -358,7 +358,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 - [Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2511.11218), [website](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning/) — `Reinforcement Learning`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Robot Crash Course: Learning Soft and Stylized Falling](https://arxiv.org/abs/2511.10635) — `Loco-Manipulation and Whole-Body Control`
 - [Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots](https://arxiv.org/abs/2511.09241) — `Humanoid`, `Impact`, `Loco-Manipulation and Whole-Body Control`
-- 🌟 [SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control](https://arxiv.org/abs/2511.07820), [website](https://nvlabs.github.io/SONIC/), [code](https://github.com/NVlabs/GR00T-WholeBodyControl) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
+- 🌟 [SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control](https://arxiv.org/abs/2511.07820), [website](https://nvlabs.github.io/GEAR-SONIC/), [code](https://github.com/NVlabs/GR00T-WholeBodyControl) — `Whole-Body Control`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - [Unified Humanoid Fall-Safety Policy from a Few Demonstrations](https://arxiv.org/abs/2511.07407), [website](https://firm2025.github.io/), [code](https://github.com/LeCAR-Lab/FIRM) — `Safety`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
 - [Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning](https://arxiv.org/abs/2511.06371), [website](https://ahc-humanoid.github.io/) — `Humanoid`, `Fine-tuning`, `Distillation`, `Loco-Manipulation and Whole-Body Control`
 - [GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction](https://arxiv.org/abs/2511.04679), [website](https://gentle-humanoid.axell.top/) — `Humanoid`, `Loco-Manipulation and Whole-Body Control`
@@ -527,7 +527,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
-- [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185), [website](https://swjthedad.github.io/hmh/) — `Manipulation`, `MuJoCo`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`
+- 🌟 [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185), [website](https://swjthedad.github.io/hmh/), [code](https://github.com/swjTheDad/HMH) — `Manipulation`, `MuJoCo`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) — `Manipulation`, `Humanoid`, `Vision-Language`, `Policy Learning`, `Real Robot`
 - [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531), [website](https://current-robotics.com/currentdojo/) — `Manipulation`, `Humanoid`, `Benchmark`, `Simulation Benchmark`, `Loco-Manipulation and Whole-Body Control`
 - [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](https://arxiv.org/abs/2612.18819), [website](https://leggedrobotics.github.io/dexanchor/) — `Motion Retargeting`, `Humanoid`, `Trajectory Optimization`, `Collision`, `Manipulation`
@@ -1727,7 +1727,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 - [ECHO-G: Embodied Co-speech Humanoid mOtion Generation](https://arxiv.org/abs/2609.39575), [website](https://echo-g-project.github.io/) — `Transformer`, `Humanoid`, `Benchmark`, `Dataset`, `PPO`, `Diffusion`
 - [SocialHumanoid: Towards Expressive Humanoid Behavior via One-Step Co-Speech Motion Generation](https://arxiv.org/abs/2609.33311), [website](https://rex0191.github.io/SocialHumanoid/) — `Whole-Body Control`, `Humanoid`, `Dataset`, `PPO`, `Physics-Based Character Animation`, `Human Motion Analysis and Synthesis`
-- [Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior](https://arxiv.org/abs/2609.06591), [website](https://jiann-li.github.io/chip-project/) — `Locomotion`, `Manipulation`, `Humanoid`, `PPO`, `Physics-Based Character Animation`
+- [Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior](https://arxiv.org/abs/2609.06591), [website](https://jiann-li.github.io/chip-project/), [code](https://github.com/jiann-li/chip_release) — `Locomotion`, `Manipulation`, `Humanoid`, `PPO`, `Physics-Based Character Animation`
 
 ### 2026-08
 

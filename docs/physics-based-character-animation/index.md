@@ -44,7 +44,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
 - **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
 - **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +73,7 @@ Text-driven humanoid control either pairs a kinematic motion generator with a se
 ## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -97,7 +97,7 @@ Generating expressive humanoid motion from speech is essential for natural human
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.18668)
 - **Project:** [Project page](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
-- **Code checked:** 2026-12-19
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -575,11 +575,13 @@ Humanoid robots are increasingly expected to serve as embodied social agents tha
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.06591)
 - **Project:** [Project page](https://jiann-li.github.io/chip-project/)
-- **Code checked:** 2026-11-20
+- **Repository:** [Code](https://github.com/jiann-li/chip_release)
+- **Code checked:** 2026-12-20
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- README: [ ] Release the training
+- Detected 83 source files
 
 </details>
 
