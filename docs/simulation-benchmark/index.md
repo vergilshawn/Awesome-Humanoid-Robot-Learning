@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**63 papers** in this category.
+**65 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (13 papers)
+- [2026-12](/simulation-benchmark/2026-12) (15 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,12 +29,69 @@
 
 ## Recent Papers
 
+## Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.30428)
+- **Project:** [Project page](https://macstepien.github.io/PAO/)
+- **Code checked:** 2026-12-21
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code (coming soon
+
+</details>
+
+- **Authors:** Maciej Stępień, Constant Roux, Olivier Stasse
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Robustness
+  - Humanoid
+  - Benchmark
+  - PPO
+  - Simulation Benchmark
+
+### Summary
+
+Achieving versatile humanoid control requires a single policy that can execute many diverse motions while remaining robust to unobserved environment conditions, such as payloads carried in the robot's hands. Each of these requirements is demanding on its own, and combining them compounds the difficulty: the same policy must represent motions with very different dynamics and, for each of them, infer conditions it never observes directly.
+
+---
+
+## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.30257)
+- **Code checked:** 2026-12-21
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xiaolei Chu, Guanren Zhou, Ziqi Wang, Khalid Mosalam
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - MuJoCo
+  - Humanoid
+  - Gait
+  - Fine-tuning
+  - Friction
+  - PPO
+  - Simulation Benchmark
+
+### Summary
+
+Differentiable world models promise sample-efficient humanoid control, yet stiff analytical contacts trigger stick-slip gradient spikes. Outside massive fixed-surface simulation, learned models, even grey-box rigid-body hybrids, instead suffer gradient exploitation: policies score high in imagination yet collapse in execution.
+
+---
+
 ## ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28589)
 - **Project:** [Project page](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - **Repository:** [Code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +119,7 @@ Humanoid soccer skills are usually learned on top of a motion prior built from h
 ## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -90,7 +147,7 @@ Scaling humanoid control requires executable motion across diverse inputs and ro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -540,63 +597,5 @@ Humanoid box pushing is challenging when the physical properties of the task, su
 ### Summary
 
 LocoMuJoCo is an open-source benchmark for imitation learning (IL) and reinforcement learning (RL) on whole-body control. The library couples MuJoCo (CPU) with MJX and the MjWarp backend (GPU) under a single API, exposes 9 humanoid, 3 (musculo-)skeletal, and 4 quadruped embodiments, and ships a curated native motion-capture dataset for every humanoid, to which it can also retarget AMASS and LAFAN1.
-
----
-
-## Social Humanoid: Socially Responsive Human-Humanoid Interaction
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.08407)
-- **Project:** [Project page](https://von31.github.io/social-humanoid/)
-- **Code checked:** 2026-12-13
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Vongani H. Maluleke, James Ni, Kie Horiuchi, Lea Wilken, Jiahui Lei, Evonne Ng et al. (10 authors)
-- **Published:** 2026-11
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Contact Dynamics
-  - Benchmark
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-Humanoid robots are typically trained as solitary agents, leaving them unable to coordinate physically with human partners who naturally anticipate and adjust to one another. To bridge this gap, we present Social Humanoid, a hierarchical system that generates and executes socially responsive whole-body motion on a 29-DoF Unitree G1 conditioned on a human partner's motion.
-
----
-
-## $\nabla$Mimic: Ultra-Efficient Humanoid Control with Differentiable Simulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.41654)
-- **Project:** [Project page](https://sailab.ai/nablamimic/)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Weyl Lu, Yubei Chen
-- **Published:** 2026-10
-- **Tags:**
-  - Whole-Body Control
-  - Simulator
-  - MuJoCo
-  - Humanoid
-  - Contact Dynamics
-  - Policy Learning
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-Robot policy learning is dominated by zeroth-order methods such as PPO, which treat the simulator as a black box and pay for it with enormous sample counts. First-order policy learning differentiates through the dynamics, but on contact-rich whole-body control it has rarely worked: its gradients explode.
 
 ---

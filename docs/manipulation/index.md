@@ -1,10 +1,10 @@
 # Manipulation
 
-**95 papers** in this category.
+**96 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (7 papers)
+- [2026-12](/manipulation/2026-12) (8 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -37,12 +37,38 @@
 
 ## Recent Papers
 
+## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.29980)
+- **Code checked:** 2026-12-21
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yufei Zhu, Runyi Yu, Yinhuai Wang, Xingyu Chen, Tao Huang, Mengyang Li et al. (12 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Vision-Language
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot imposes human contacts on a different body, leaving hands inside objects and feet sliding.
+
+---
+
 ## 🌟 Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23185)
 - **Project:** [Project page](https://swjthedad.github.io/hmh/)
 - **Repository:** [Code](https://github.com/swjTheDad/HMH)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -68,7 +94,7 @@ Everyday activities offer a rich source of whole-body manipulation demonstration
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -95,7 +121,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.19531)
 - **Project:** [Project page](https://current-robotics.com/currentdojo/)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -558,31 +584,5 @@ Currently, dexterous humanoid robot hands are widely considered the final hardwa
 ### Summary
 
 Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry. To address this, we present COWBOY, a scalable sim-to-real framework for learning such contextual whole-body manipulation.
-
----
-
-## EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.27242)
-- **Project:** [Project page](https://embodyhoi.github.io/)
-- **Code checked:** 2026-12-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Chaitanya Chawla, Kartik Sharma, Ananya Bal, Laszlo A. Jeni, Guanya Shi
-- **Published:** 2026-10
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - Policy Learning
-
-### Summary
-
-Humanoid dexterous manipulation needs reference motions that are both semantically rich and kinematically feasible for the target robot. Text-conditioned hand-object interaction (HOI) generators supply diverse, language-specified demonstrations, but they synthesize motion in human (MANO) space.
 
 ---

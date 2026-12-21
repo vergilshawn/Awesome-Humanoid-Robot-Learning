@@ -24,7 +24,7 @@ Papers with real humanoid robot deployment and experiments.
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -51,7 +51,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +77,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +104,7 @@ Humanoid teleoperation is an important tool for collecting whole-body manipulati
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -130,7 +130,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4247,7 +4247,7 @@ Humanoid locomotion requires control policies that remain stable under imperfect
 ## Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.05361)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4273,7 +4273,7 @@ Human-robot interaction (HRI) enables intuitive and intelligent collaboration be
 ## FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.03889)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4300,7 +4300,7 @@ Contact-rich loco-manipulation requires a bridge between semantic action generat
 ## FOCUS: Foot Observation Confidence for Robust Humanoid Proprioceptive Odometry
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2609.02222)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4356,7 +4356,7 @@ Proprioception in musculoskeletal humanoids is typically estimated primarily fro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.21550)
 - **Project:** [Project page](https://golem-humanoid.github.io/)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4473,7 +4473,7 @@ We propose HODAgent, a System-2 embodied agent for humanoid robots in service se
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.17027)
 - **Project:** [Project page](https://orayyan.com/fetchman)
 - **Repository:** [Code](https://github.com/omarrayyann/fetchman)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4651,7 +4651,7 @@ Existing humanoid whole-body control systems still fall short of the way humans 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.28623)
 - **Project:** [Project page](https://lzyang2000.github.io/perceptive_cbf_rl/)
 - **Repository:** [Code](https://github.com/lzyang2000/perceptive_cbf_rl)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4787,7 +4787,7 @@ Vision-language-action policies are a promising foundation for general robot con
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.16187)
 - **Project:** [Project page](https://handroid.org/)
 - **Repository:** [Code](https://github.com/ruoguliii/handroid)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 

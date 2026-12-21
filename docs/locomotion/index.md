@@ -1,10 +1,10 @@
 # Locomotion
 
-**320 papers** in this category.
+**321 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (37 papers)
+- [2026-12](/locomotion/2026-12) (38 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,10 +43,37 @@
 
 ## Recent Papers
 
+## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.29589)
+- **Code checked:** 2026-12-21
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Fangcheng Jin, Yuqi Wang, Xiaoze Yuan, Guodong Yang, Zhengtao Zhang, En Li et al. (11 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - Safety
+  - Simulator
+  - Humanoid
+  - Friction
+  - Locomotion
+
+### Summary
+
+World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts.
+
+---
+
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +100,7 @@ Humanoid motion trackers trained in simulation can lose accuracy on real hardwar
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +125,7 @@ Humanoid badminton couples whole-body balance, precise racket--shuttle contact, 
 ## WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21440)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -545,33 +572,5 @@ Reinforcement Learning enables humanoids to learn agile whole-body skills direct
 ### Summary
 
 Training humanoid walking policies on sand requires predicting how yielding terrain changes foot contact forces. The material point method (MPM) resolves this interaction accurately, but simulating particles makes policy training expensive.
-
----
-
-## Kinodynamic Motion Diffusion via Temporal-Difference Learning
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.12040)
-- **Code checked:** 2026-12-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Firas Al-Hafez, Matteo Pirotta, Jan Peters, Alessandro Lazaric
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - World Model
-  - Real Robot
-  - Humanoid
-  - Goal-Conditioned
-  - Diffusion
-  - Locomotion
-
-### Summary
-
-Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute.
 
 ---

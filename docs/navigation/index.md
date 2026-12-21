@@ -1,10 +1,10 @@
 # Navigation
 
-**33 papers** in this category.
+**34 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (4 papers)
+- [2026-12](/navigation/2026-12) (5 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,37 @@
 
 ## Recent Papers
 
+## Targeted Reinforcement Learning via Agentic Programmatic Exploration
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.29497)
+- **Code checked:** 2026-12-21
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Bowen Li, Ziyong Ma, Matteo Merler, Yichao Liang, Yifan Lin, Qianwei Wang et al. (10 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Sim-to-Real
+  - Manipulation
+  - Humanoid
+  - Navigation
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies.
+
+---
+
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -544,30 +571,5 @@ Robust local navigation in unstructured and dynamic environments remains a signi
 ### Summary
 
 Bipedal robots have advantages in maneuvering human-centered environments, but face greater failure risk compared to other stable mobile platforms such as wheeled or quadrupedal robots. While learning-based traversability has been widely studied for these platforms, bipedal traversability has instead relied on manually designed rules with limited consideration of locomotion stability on rough terrain.
-
----
-
-## 🌟 Thinking in 360: Humanoid Visual Search in the Wild
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2511.20351)
-- **Project:** [Project page](https://humanoid-vstar.github.io/)
-- **Repository:** [Code](https://github.com/humanoid-vstar/hstar)
-- **Code checked:** 2026-12-04
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 111 source files; examples: vagen/env/alfworld/env.py, vagen/env/alfworld/env_config.py, vagen/env/alfworld/prompt.py, vagen/env/alfworld/service.py, vagen/env/alfworld/service_config.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Published:** 2025-11
-- **Tags:**
-  - Humanoid
-  - Navigation
-
-### Summary
-
-Humans rely on the synergistic control of head (cephalomotor) and eye (oculomotor) to efficiently search for visual information in 360°. However, prior approaches to visual search are limited to a static image, neglecting the physical embodiment and its interaction with the 3D world.
 
 ---

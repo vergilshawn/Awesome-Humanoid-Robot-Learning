@@ -2,23 +2,23 @@
 
 A curated and automatically updated collection of humanoid robot learning research papers.
 
-- **Total Papers:** 1149
+- **Total Papers:** 1156
 - **Real Robot Papers:** 196
-- **Code Availability:** 237
+- **Code Availability:** 238
 
 🌟 indicates detected implementation files; completeness and reproducibility are unverified.
 
 ## Contents
 
-- [Loco-Manipulation and Whole-Body Control](#loco-manipulation-and-whole-body-control) (397)
-- [Manipulation](#manipulation) (95)
+- [Loco-Manipulation and Whole-Body Control](#loco-manipulation-and-whole-body-control) (399)
+- [Manipulation](#manipulation) (96)
 - [Teleoperation](#teleoperation) (55)
-- [Locomotion](#locomotion) (320)
-- [Navigation](#navigation) (33)
+- [Locomotion](#locomotion) (321)
+- [Navigation](#navigation) (34)
 - [State Estimation](#state-estimation) (40)
 - [Sim-to-Real](#sim-to-real) (15)
 - [Hardware Design](#hardware-design) (34)
-- [Simulation Benchmark](#simulation-benchmark) (63)
+- [Simulation Benchmark](#simulation-benchmark) (65)
 - [Physics-Based Character Animation](#physics-based-character-animation) (62)
 - [Human Motion Analysis and Synthesis](#human-motion-analysis-and-synthesis) (35)
 - [Usage](#usage)
@@ -29,6 +29,8 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359) — `Reinforcement Learning`, `Sim-to-Real`, `Manipulation`, `Humanoid`, `Goal-Conditioned`, `Foundation Model`
+- [PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose](https://arxiv.org/abs/2612.30626), [website](https://jkyovo.github.io/PhyRes/) — `Whole-Body Control`, `World Model`, `Zero-Shot`, `Humanoid`, `Walking`, `Trajectory Optimization`
 - [HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction](https://arxiv.org/abs/2612.26246) — `Teleoperation`, `Manipulation`, `Zero-Shot`, `Humanoid`, `Walking`, `Benchmark`
 - [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](https://arxiv.org/abs/2612.26057) — `Whole-Body Control`, `Sim-to-Real`, `Locomotion`, `Humanoid`, `Foundation Model`, `Loco-Manipulation and Whole-Body Control`
 - [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](https://arxiv.org/abs/2612.25410) — `Teleoperation`, `Manipulation`, `Human Demonstration`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Real Robot`
@@ -527,6 +529,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) — `Teleoperation`, `Manipulation`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
 - 🌟 [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185), [website](https://swjthedad.github.io/hmh/), [code](https://github.com/swjTheDad/HMH) — `Manipulation`, `MuJoCo`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
 - [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) — `Manipulation`, `Humanoid`, `Vision-Language`, `Policy Learning`, `Real Robot`
 - [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531), [website](https://current-robotics.com/currentdojo/) — `Manipulation`, `Humanoid`, `Benchmark`, `Simulation Benchmark`, `Loco-Manipulation and Whole-Body Control`
@@ -822,6 +825,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation](https://arxiv.org/abs/2612.29589) — `World Model`, `Safety`, `Simulator`, `Humanoid`, `Friction`, `Locomotion`
 - [URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.29055) — `Transformer`, `World Model`, `Simulator`, `Humanoid`, `Locomotion`
 - 🌟 [FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives](https://arxiv.org/abs/2612.26546), [code](https://github.com/ailab-pku/BadmintonLab-Motion) — `Reinforcement Learning`, `Humanoid`, `Locomotion`, `Code Available`
 - [WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440) — `World Model`, `Simulator`, `MuJoCo`, `Humanoid`, `Walking`, `Gradient-Based`
@@ -1001,7 +1005,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 ### 2026-08
 
 - [Learning Agile Perceptive Traversal of Sparse 3D Structures for Humanoids](https://arxiv.org/abs/2608.29769) — `Humanoid`, `PPO`, `Locomotion`
-- [Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters](https://arxiv.org/abs/2608.28090) — `Sim-to-Real`, `Locomotion`, `Manipulation`, `Zero-Shot`, `Humanoid`, `Proprioception`
+- 🌟 [Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters](https://arxiv.org/abs/2608.28090), [website](https://kan5r.github.io/stay-seated/), [code](https://github.com/kan5r/stay-seated) — `Sim-to-Real`, `Locomotion`, `Manipulation`, `Zero-Shot`, `Humanoid`, `Proprioception`
 - [SOLO: Stable Omni-terrain Long-Horizon Perceptive Humanoid Locomotion](https://arxiv.org/abs/2608.26583), [website](https://sunpihai-up.github.io/solo/) — `Locomotion`, `Zero-Shot`, `Humanoid`, `Proprioception`, `Distillation`, `PPO`
 - [Closing the Loop on the Poppy Humanoid: Bipedal Locomotion with Linear-Quadratic Control and Learned Cost Functions](https://arxiv.org/abs/2608.26505) — `Locomotion`, `Biped`, `Humanoid`, `Walking`
 - 🌟 [Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking](https://arxiv.org/abs/2608.20087), [website](https://humanoidtennis.github.io/AdaPT/), [code](https://github.com/noitom-robotics/AdaPT) — `Sim-to-Real`, `Robustness`, `Real Robot`, `Humanoid`, `Motion Planning`, `Locomotion`
@@ -1246,6 +1250,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) — `Reinforcement Learning`, `Sim-to-Real`, `Manipulation`, `Humanoid`, `Navigation`, `Loco-Manipulation and Whole-Body Control`
 - [Learning Contact-Guided Blind Navigation for Humanoid Robots](https://arxiv.org/abs/2612.20769) — `Reinforcement Learning`, `Locomotion`, `Navigation`, `Safety`, `Humanoid`, `Real Robot`
 - [RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation](https://arxiv.org/abs/2612.18229) — `Navigation`, `Humanoid`, `Vision-Language`, `DAgger`, `Real Robot`
 - [HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2612.12609) — `Reinforcement Learning`, `Sim-to-Real`, `Locomotion`, `Navigation`, `Humanoid`, `Gait`
@@ -1574,6 +1579,8 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing](https://arxiv.org/abs/2612.30428), [website](https://macstepien.github.io/PAO/) — `Reinforcement Learning`, `Robustness`, `Humanoid`, `Benchmark`, `PPO`, `Simulation Benchmark`
+- [STANCE: Contact-Routed World Models for Differentiable Humanoid Control](https://arxiv.org/abs/2612.30257) — `World Model`, `MuJoCo`, `Humanoid`, `Gait`, `Fine-tuning`, `Friction`
 - [ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement](https://arxiv.org/abs/2612.28589), [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/), [code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer) — `Locomotion`, `Humanoid`, `Dataset`, `PPO`, `Q-Learning`, `Simulation Benchmark`
 - [MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids](https://arxiv.org/abs/2612.26521) — `MuJoCo`, `Humanoid`, `Benchmark`, `Diffusion`, `Simulation Benchmark`, `Human Motion Analysis and Synthesis`
 - [Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities](https://arxiv.org/abs/2612.22832), [website](https://matcha-humanoid.github.io/) — `Manipulation`, `MuJoCo`, `Humanoid`, `Simulation Benchmark`

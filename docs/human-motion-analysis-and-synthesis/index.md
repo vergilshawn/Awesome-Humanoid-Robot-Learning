@@ -36,7 +36,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -329,7 +329,7 @@ Humanoid robots can step over, squeeze past, and duck under obstacles, but learn
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.28693)
 - **Project:** [Project page](https://robogesture.github.io/)
 - **Repository:** [Code](https://github.com/GalaxyGeneralRobotics/RoboGesture)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-21
 
 <details><summary>Code verification details / 核验依据</summary>
 
