@@ -1,10 +1,10 @@
 # Physics-Based Character Animation
 
-**62 papers** in this category.
+**63 papers** in this category.
 
 ## Months
 
-- [2026-12](/physics-based-character-animation/2026-12) (5 papers)
+- [2026-12](/physics-based-character-animation/2026-12) (6 papers)
 - [2026-11](/physics-based-character-animation/2026-11) (6 papers)
 - [2026-10](/physics-based-character-animation/2026-10) (6 papers)
 - [2026-09](/physics-based-character-animation/2026-09) (3 papers)
@@ -39,12 +39,43 @@
 
 ## Recent Papers
 
+## Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35514)
+- **Project:** [Project page](https://simon-agentic-humanoid.github.io/)
+- **Repository:** [Code](https://github.com/amazon-far/SIMON-Agent)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Repository inspection failed (404); API and public page unavailable
+
+</details>
+
+- **Authors:** Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu
+- **Published:** 2026-12
+- **Tags:**
+  - Sim-to-Real
+  - Motion Retargeting
+  - Manipulation
+  - Humanoid
+  - Walking
+  - Benchmark
+  - Physics-Based Character Animation
+  - Locomotion
+
+### Summary
+
+We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates.
+
+---
+
 ## 🌟 Direct Text-Driven Humanoid Control as Motion Diffusion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
 - **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
 - **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +104,7 @@ Text-driven humanoid control either pairs a kinematic motion generator with a se
 ## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -568,34 +599,5 @@ Generating full-body co-speech motion for humanoid robots requires coordinating 
 ### Summary
 
 Humanoid robots are increasingly expected to serve as embodied social agents that communicate naturally with humans through face-to-face interaction. During such communication, humanoid robots require body behaviors that are synchronized with speech, affectively expressive, and suitable for real-time execution.
-
----
-
-## Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.06591)
-- **Project:** [Project page](https://jiann-li.github.io/chip-project/)
-- **Repository:** [Code](https://github.com/jiann-li/chip_release)
-- **Code checked:** 2026-12-20
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- README: [ ] Release the training
-- Detected 83 source files
-
-</details>
-
-- **Authors:** Jianan Li, Xiao Chen, Tien-Tsin Wong
-- **Published:** 2026-09
-- **Tags:**
-  - Locomotion
-  - Manipulation
-  - Humanoid
-  - PPO
-  - Physics-Based Character Animation
-
-### Summary
-
-Developing unified physics-based humanoid controllers that can navigate complex 3D scenes and manipulate objects remains a longstanding challenge. Existing approaches are often specialized for either locomotion or object-centric manipulation, or rely on task-specific reward engineering that does not scale well across diverse behaviors.
 
 ---

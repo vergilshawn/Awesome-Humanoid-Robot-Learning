@@ -36,11 +36,11 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 27 source files; examples: src/motif/captioning/api.py, src/motif/captioning/cli.py, src/motif/captioning/clip_tokens.py, src/motif/captioning/hand_rules.py, src/motif/captioning/measurements.py
+- Detected 44 source files; examples: pipelines/bvh_to_smplx/bvh.py, pipelines/bvh_to_smplx/convert.py, pipelines/bvh_to_smplx/merge_repaired.py, pipelines/bvh_to_smplx/repair_branches.py, pipelines/bvh_to_smplx/scan_jumps.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -410,7 +410,7 @@ Humanoid motion imitation requires not only accurate perception of human kinemat
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.16600)
 - **Repository:** [Code](https://github.com/pairs-lab/WaveSync)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 

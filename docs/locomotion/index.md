@@ -1,10 +1,10 @@
 # Locomotion
 
-**321 papers** in this category.
+**327 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (38 papers)
+- [2026-12](/locomotion/2026-12) (44 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,10 +43,159 @@
 
 ## Recent Papers
 
+## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35051)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
+- **Published:** 2026-12
+- **Tags:**
+  - Safety
+  - Humanoid
+  - PPO
+  - Locomotion
+
+### Summary
+
+Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness.
+
+---
+
+## SemMimic: Language as the Reference for Humanoid Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.34482)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zejian Kang, Kai Zheng, Xiangru Huang
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Natural language lets people direct a humanoid without having to demonstrate how each movement should be performed. Many systems first generate a reference motion from text, yet even an accurate reference can lose a requested detail when the robot tracks it.
+
+---
+
+## Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.34182)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Runze Zheng, Wei Zhu, Mitsuhiro Hayashibe
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Whole-Body Control
+  - Locomotion
+  - Manipulation
+  - Zero-Shot
+  - Simulator
+  - MuJoCo
+  - Biped
+
+### Summary
+
+Wheeled bipedal robots enable more agile and efficient loco-manipulation than purely legged robots. However, due to their inherently unstable dynamics, arm-induced dynamic coupling readily degrades both locomotion tracking accuracy and body stability.
+
+---
+
+## What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.33674)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Jiyao Wang, Haozhe Li, Haoyu Ruan, Zhijie Yi, Jinghao Huang, Yanying Zhu et al. (8 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - PPO
+  - Locomotion
+
+### Summary
+
+For novices lifting weights, coaching involves both learning how to move and judging whether to continue. Humanoid robots could use their hands to show how far to move and physiological signals to inform advice, yet how novices interpret and use this guidance as exercise demands change remains unclear.
+
+---
+
+## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.32191)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yuzhi Jiang, Yujun Liang, Junhao Li, Zeru Zhao, Aoyang Li, Han Ding et al. (7 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Iterative self-augmentation aims to expand a humanoid motion library from existing recordings without new capture, yet two challenges complicate selection and evaluation: synthetic motions must be feasible, challenging, and non-redundant to earn practice time, while extra updates on a fixed library alone continue to improve tracking and confound library growth with continued training. We introduce the Policy-Aware Coverage Expansion Method (PACEM) and evaluate it against a matched-budget continuation control on a simulated Unitree G1.
+
+---
+
+## When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.31783)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yutong Zhang, Alessandro Roncone, Nikolaus Correll
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Manipulation
+  - Humanoid
+
+### Summary
+
+When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy.
+
+---
+
 ## ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29589)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -73,7 +222,7 @@ World-model humanoid trackers can now train on a single GPU, yet their dynamics 
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -100,7 +249,7 @@ Humanoid motion trackers trained in simulation can lose accuracy on real hardwar
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -125,7 +274,7 @@ Humanoid badminton couples whole-body balance, precise racket--shuttle contact, 
 ## WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21440)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -411,166 +560,5 @@ Unexpected contact alters the control requirements while the task objective rema
 ### Summary
 
 Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules.
-
----
-
-## Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.14487)
-- **Code checked:** 2026-12-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jinghao Huang, Haozhe Li, Mary Lin, Jiyao Wang, Dengbo He
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Locomotion
-
-### Summary
-
-Heart-rate (HR) feedback is widely used to regulate running intensity, yet runners may still exceed prescribed intensity during low-intensity training. Conventional wearables present physiological and pacing information but leave runners to interpret it and execute pace changes, creating an experience-dependent feedback-to-action gap.
-
----
-
-## 🌟 SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.14127)
-- **Project:** [Project page](https://yhc-1.github.io/SoLO/)
-- **Repository:** [Code](https://github.com/yhc-1/SoLO)
-- **Code checked:** 2026-12-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 53 source files; examples: experiments/launch.py, experiments/methods.py, path_following/evaluate.py, path_following/generate_courses.py, path_following/score.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Yuhao Chen, Yifeng Xu
-- **Published:** 2026-12
-- **Tags:**
-  - Robustness
-  - Humanoid
-  - Gait
-  - Benchmark
-  - Locomotion
-
-### Summary
-
-Recent advances in latent humanoid control have enabled high-level skills such as playing tennis and soccer, yet trajectory tracking, reproducing a target path at a commanded speed, remains underexplored for latent policies. Existing interfaces either command explicit speeds, which leave the path unspecified and yield jerky corrective motion, or prescribe dense windows of timed waypoints, which over-specify future motion and produce sliding gaits that break down in sharp, high-speed turns.
-
----
-
-## ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.12375)
-- **Code checked:** 2026-12-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Chence Yang, Yuhao Lei, Xiaomeng Yang, Jingwu Luo, Yi Gao, Ci Zhang et al. (10 authors)
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Vision-Language
-  - Locomotion
-
-### Summary
-
-Visual adversarial patches optimized through digital image overlays can lose effectiveness during physical robot execution, as they overlook perspective projection, spatial-frequency attenuation from image resampling, and dynamic occlusions in uncalibrated environments. We present ProxyPilot, a render-aware physical patch approach against vision-language-action (VLA) models and world action models (WAMs).
-
----
-
-## Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.12968)
-- **Code checked:** 2026-12-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Gao Zhu, Weyl Lu, Weijie Lai, Yifan Xu, Yubei Chen
-- **Published:** 2026-12
-- **Tags:**
-  - Locomotion
-  - Zero-Shot
-  - Robustness
-  - Humanoid
-  - Foundation Model
-  - Distillation
-
-### Summary
-
-Motion Atlas enables zero-shot humanoid control by coupling a promptable controller with execution-aware search. The controller is trained end to end on one GPU without distillation.
-
----
-
-## Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.12774)
-- **Code checked:** 2026-12-17
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Nico Bohlinger, Jan Peters, Carmelo Sferrazza
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Reinforcement Learning
-  - Locomotion
-  - Manipulation
-  - Transformer
-  - Humanoid
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Reinforcement Learning enables humanoids to learn agile whole-body skills directly from depth images. However, the real world is highly partially observable, so policies must be able to remember observations multiple seconds or even minutes ago.
-
----
-
-## Scalable Simulation of Humanoid Walking on Sand with Learned Contact
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.12146)
-- **Code checked:** 2026-12-16
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Mohammad Amin Nabian, Mohammadmehdi Ataei, Junnosuke Kamohara, Clemens Schwarke, Yunrong Guo, Yashraj Narang et al. (8 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Zero-Shot
-  - Simulator
-  - Humanoid
-  - Walking
-  - Locomotion
-  - State Estimation
-  - Simulation Benchmark
-
-### Summary
-
-Training humanoid walking policies on sand requires predicting how yielding terrain changes foot contact forces. The material point method (MPM) resolves this interaction accurately, but simulating particles makes policy training expensive.
 
 ---

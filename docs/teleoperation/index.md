@@ -31,7 +31,7 @@
 ## XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23821)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -60,7 +60,7 @@ Robot-to-robot motion retargeting adapts existing humanoid motions to robots wit
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -86,7 +86,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -216,7 +216,7 @@ Whole-body motion tracking has enabled humanoid dancing, athletic motions, and t
 ## ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.14985)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 

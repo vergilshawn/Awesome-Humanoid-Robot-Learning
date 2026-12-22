@@ -1,10 +1,10 @@
 # Navigation
 
-**34 papers** in this category.
+**35 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (5 papers)
+- [2026-12](/navigation/2026-12) (6 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,39 @@
 
 ## Recent Papers
 
+## Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.31680)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Pablo Valle, Paola Roggero, Julio Sebastian Zevallos, Miren Illarramendi, Shaukat Ali, Aitor Arrieta
+- **Published:** 2026-12
+- **Tags:**
+  - Navigation
+  - Zero-Shot
+  - Safety
+  - Simulator
+  - MuJoCo
+  - Humanoid
+  - Vision-Language
+  - Collision
+
+### Summary
+
+Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks.
+
+---
+
 ## Targeted Reinforcement Learning via Agentic Programmatic Exploration
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29497)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -59,7 +88,7 @@ Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agent
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -547,29 +576,5 @@ Deploying humanoid robots in real-world settings is fundamentally challenging, a
 ### Summary
 
 Robust local navigation in unstructured and dynamic environments remains a significant challenge for humanoid robots, requiring a delicate balance between long-range navigation targets and immediate motion stability. In this paper, we propose FocusNav, a spatial selective attention framework that adaptively modulates the robot's perceptual field based on navigational intent and real-time stability.
-
----
-
-## 🌟 STATE-NAV: Stability-Aware Traversability Estimation for Bipedal Navigation on Rough Terrain
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2506.01046)
-- **Repository:** [Code](https://github.com/yzwfromk/STATE-NAV)
-- **Code checked:** 2026-12-03
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 46 source files; examples: examples/demo_mppi/demo_map_provider.py, examples/demo_mppi/demo_mppi_tracking.py, examples/demo_mppi/demo_result_plot.py, examples/demo_mppi/flat_demo_map.py, examples/demo_mppi/global_path_publisher_node.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Published:** 2025-12
-- **Tags:**
-  - Navigation
-  - Biped
-
-### Summary
-
-Bipedal robots have advantages in maneuvering human-centered environments, but face greater failure risk compared to other stable mobile platforms such as wheeled or quadrupedal robots. While learning-based traversability has been widely studied for these platforms, bipedal traversability has instead relied on manually designed rules with limited consideration of locomotion stability on rough terrain.
 
 ---

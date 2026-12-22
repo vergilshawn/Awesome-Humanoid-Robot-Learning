@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (399)",
+            "text": "Loco-Manipulation and Whole-Body Control (409)",
             "collapsed": true,
             "items": [
                   {
@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (321)",
+            "text": "Locomotion (327)",
             "collapsed": true,
             "items": [
                   {
@@ -544,7 +544,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Navigation (34)",
+            "text": "Navigation (35)",
             "collapsed": true,
             "items": [
                   {
@@ -634,7 +634,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "State Estimation (40)",
+            "text": "State Estimation (41)",
             "collapsed": true,
             "items": [
                   {
@@ -700,7 +700,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Sim-to-Real (15)",
+            "text": "Sim-to-Real (16)",
             "collapsed": true,
             "items": [
                   {
@@ -938,7 +938,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Physics-Based Character Animation (62)",
+            "text": "Physics-Based Character Animation (63)",
             "collapsed": true,
             "items": [
                   {

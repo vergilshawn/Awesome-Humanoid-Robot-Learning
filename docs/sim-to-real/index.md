@@ -1,10 +1,10 @@
 # Sim-to-Real
 
-**15 papers** in this category.
+**16 papers** in this category.
 
 ## Months
 
-- [2026-12](/sim-to-real/2026-12) (1 papers)
+- [2026-12](/sim-to-real/2026-12) (2 papers)
 - [2026-11](/sim-to-real/2026-11) (1 papers)
 - [2026-07](/sim-to-real/2026-07) (1 papers)
 - [2026-06](/sim-to-real/2026-06) (1 papers)
@@ -22,10 +22,37 @@
 
 ## Recent Papers
 
+## Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.33252)
+- **Project:** [Project page](https://gepetto.github.io/robot-motion/certified-sysid/)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Constant Roux, Mathias Gatineau, Vincent Bonnet, Thomas Flayols, Olivier Stasse, Philippe Souères
+- **Published:** 2026-12
+- **Tags:**
+  - Sim-to-Real
+  - Simulator
+  - Humanoid
+  - Friction
+  - Collision
+
+### Summary
+
+Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion.
+
+---
+
 ## World-Model-Based System Identification and Adaptive Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25700)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 

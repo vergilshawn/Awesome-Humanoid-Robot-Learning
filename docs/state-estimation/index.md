@@ -1,10 +1,10 @@
 # State Estimation
 
-**40 papers** in this category.
+**41 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (6 papers)
+- [2026-12](/state-estimation/2026-12) (7 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -23,10 +23,42 @@
 
 ## Recent Papers
 
+## MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.34555)
+- **Project:** [Project page](https://yeelou.github.io/MirrorMan-web/)
+- **Repository:** [Code](https://github.com/YeeLou/MirrorMan)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- README: Training Code (Coming Soon
+- Detected 73 source files
+
+</details>
+
+- **Authors:** Yi Lu, Tianyu Xiong, Qiu Shen, Xun Cao
+- **Published:** 2026-12
+- **Tags:**
+  - Motion Retargeting
+  - World Model
+  - Zero-Shot
+  - Humanoid
+  - Pose Estimation
+  - Distillation
+  - State Estimation
+  - Human Motion Analysis and Synthesis
+
+### Summary
+
+Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors compound along the chain and cap physical stability, while multi-frame optimization over future video adds seconds of latency.
+
+---
+
 ## PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23708)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -293,7 +325,7 @@ Learning-based methods now let humanoids run robustly, and they have begun to co
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.15112)
 - **Repository:** [Code](https://github.com/yichg/elastra)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -537,31 +569,5 @@ Learning from Demonstration (LfD) allows robots to learn new skills from human e
 ### Summary
 
 Estimating a humanoid robot's internal state from video has a wide range of real-world applications but remains unexplored. During interactions with a robot, its onboard state information may be unavailable due to privacy, ownership, or communication constraints.
-
----
-
-## CompliantWBC: Whole-Body Compliance for Heavy Humanoids via Force Latent Estimation and Residual Impedance Targets
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2609.33310)
-- **Project:** [Project page](https://dotandung.github.io/compliantwbc/)
-- **Code checked:** 2026-12-18
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Tan-Dzung Do, Cuc T. Trinh, Tuan Dat Phuong, Chien Le, Thanh Ly, Vien Anh Ngo et al. (7 authors)
-- **Published:** 2026-09
-- **Tags:**
-  - Humanoid
-  - Compliant Control
-  - State Estimation
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Whole-body compliant control is essential for deploying heavy humanoids under high payload in human-centric environments. Most prior force-aware learning-based pipelines focus on end-effector resistance, per-link upper-body springs, or end-effector stiffness modulation, leaving arbitrary-site perturbations on heavy platforms with lower-body engagement largely unaddressed.
 
 ---

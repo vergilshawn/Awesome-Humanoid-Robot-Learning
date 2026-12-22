@@ -6,13 +6,13 @@ Papers with real humanoid robot deployment and experiments.
 
 - **ASIMO:** 1 papers
 - **Atlas:** 1 papers
-- **Booster:** 3 papers
+- **Booster:** 4 papers
 - **Digit:** 4 papers
 - **Figure:** 29 papers
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
-- **Unitree G1:** 125 papers
+- **Unitree G1:** 127 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 27 papers
 - **iCub:** 1 papers
@@ -21,10 +21,102 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
+- **Project:** [Project page](https://colm-humanoid.github.io/)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Han Jiang, Siheng Zhao, Ting-Hsuan Chen, Yue Wang
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Dataset
+  - PPO
+  - SAC
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physically executable. However, collecting such motion data through teleoperation or motion capture is costly, while existing generative approaches do not model or control the manipulated object.
+
+---
+
+## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Shihe Zhou, Yichao Zhong, Haoguang Mai, Zhiqiang Zhang, Hongyang Li, Zhenjie Yang
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Booster
+- **Tags:**
+  - Simulator
+  - Real Robot
+  - Humanoid
+  - Walking
+  - Fine-tuning
+  - Friction
+  - PPO
+  - DAgger
+
+### Summary
+
+Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop.
+
+---
+
+## WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
+- **Project:** [Project page](https://wbc-agent.github.io/)
+- **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
+- **Code checked:** 2026-12-22
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No implementation files detected (documentation/assets only); review required
+
+</details>
+
+- **Authors:** Siheng Zhao, Toan Nguyen, Ting-Hsuan Chen, Louison Lu, Daniel Seita, Yue Wang
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Whole-Body Control
+  - Locomotion
+  - Manipulation
+  - Humanoid
+  - Distillation
+  - Benchmark
+  - Loco-Manipulation and Whole-Body Control
+  - Simulation Benchmark
+
+### Summary
+
+Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control.
+
+---
+
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -51,7 +143,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -77,7 +169,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +196,7 @@ Humanoid teleoperation is an important tool for collecting whole-body manipulati
 ## AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20951)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -130,7 +222,7 @@ Learning policies for dexterous manipulation and humanoid control requires colle
 ## Learning Contact-Guided Blind Navigation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.20769)
-- **Code checked:** 2026-12-21
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1679,7 +1771,7 @@ Long-horizon navigation from indoors to outdoors remains an open problem for hum
 ## ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.14985)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4386,7 +4478,7 @@ Disassembling end-of-life electric vehicle (EV) battery packs is dull and danger
 ## Demonstration-Guided Humanoid Stand-Up on an Emulated Deformable Surface
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.20852)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4876,7 +4968,7 @@ As humanoid robots become increasingly dynamic, coupling them with reinforcement
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.30362)
 - **Project:** [Project page](https://xiao-chen.tech/reactivebfm/)
 - **Repository:** [Code](https://github.com/zjwzcx/ReactiveBFM)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4996,7 +5088,7 @@ High-level humanoid planners often output sparse task-space, low-rate trajectori
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.22998)
 - **Project:** [Project page](https://jianuocao.github.io/TEXEDO/)
 - **Repository:** [Code](https://github.com/JianuoCao/TEXEDO)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5108,11 +5200,11 @@ Falls are one of the leading causes of injury and hospitalization among elderly 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.11092)
 - **Project:** [Project page](https://opendrivelab.com/RoboNaldo/)
 - **Repository:** [Code](https://github.com/opendrivelab/RoboNaldo)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 23 source files; examples: scripts/csv_to_npz.py, scripts/rsl_rl/cli_args.py, scripts/rsl_rl/eval.py, scripts/rsl_rl/play.py, scripts/rsl_rl/train.py
+- Detected 80 source files; examples: evaluate.py, runtime/IsaacLab-score-rl/source/isaaclab_rl/isaaclab_rl/rl_games/pbt/mutation.py, runtime/IsaacLab-score-rl/source/isaaclab_rl/isaaclab_rl/rl_games/pbt/pbt.py, runtime/IsaacLab-score-rl/source/isaaclab_rl/isaaclab_rl/rl_games/pbt/pbt_cfg.py, runtime/IsaacLab-score-rl/source/isaaclab_rl/isaaclab_rl/rl_games/pbt/pbt_utils.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -5224,7 +5316,7 @@ Enabling humanoid robots to operate in complex, dynamic environments remains a c
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.06493)
 - **Project:** [Project page](https://lzyang2000.github.io/HANDOFF/)
 - **Repository:** [Code](https://github.com/lzyang2000/HANDOFF)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5257,11 +5349,11 @@ Humanoid loco-manipulation benefits from one controller to coordinate locomotion
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.05160)
 - **Project:** [Project page](https://research.nvidia.com/labs/dair/grail/)
 - **Repository:** [Code](https://github.com/NVlabs/GRAIL)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 1436 source files; examples: grail/adapters/depth.py, grail/adapters/foundation_pose.py, grail/adapters/gem_smpl.py, grail/adapters/gem_smpl_crop.py, grail/adapters/gem_x_soma.py
+- Detected 1809 source files; examples: extensions/blender/build.py, extensions/blender/grail_g1_retargeting/runtime_adapter.py, extensions/blender/grail_hoi_refinement/_support.py, extensions/blender/grail_hoi_refinement/stage2.py, extensions/blender/grail_hoi_refinement/tests/blender_repair_smoke.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -5290,7 +5382,7 @@ Scaling humanoid loco-manipulation requires robot-compatible demonstrations acro
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.05254)
 - **Project:** [Project page](https://flashwam.github.io/)
 - **Repository:** [Code](https://github.com/NU-World-Model-Embodied-AI/Flash-WAM)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5320,7 +5412,7 @@ World-action models (WAMs) jointly generate future video and robot actions throu
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.04829)
 - **Repository:** [Code](https://github.com/Renforce-Dynamics/MultiModalWBC)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5352,7 +5444,7 @@ Building a general-purpose whole-body controller is essential for enabling diver
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.03476)
 - **Project:** [Project page](https://huangtc233.github.io/human2humanoid_website/)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-22
 
 <details><summary>Code verification details / 核验依据</summary>
 
