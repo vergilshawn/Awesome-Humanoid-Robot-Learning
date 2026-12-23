@@ -1,10 +1,10 @@
 # Navigation
 
-**35 papers** in this category.
+**36 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (6 papers)
+- [2026-12](/navigation/2026-12) (7 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,34 @@
 
 ## Recent Papers
 
+## Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35882)
+- **Code checked:** 2026-12-23
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Georgia Kouvoutsakis, Caio Mucchiani, Pamodya Peiris, Elena Kokkoni, Konstantinos Karydis
+- **Published:** 2026-12
+- **Tags:**
+  - Safety
+  - Humanoid
+  - Navigation
+
+### Summary
+
+Infant contingency learning environments typically use tangible interactive tools that offer a single reward. Aerial robots, capable of dynamic three-dimensional motion, offer the potential for more dynamic, targeted rewards.
+
+---
+
 ## Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.31680)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -61,7 +85,7 @@ Vision-Language-Action (VLA) models aim to guide autonomous robots directly from
 ## Targeted Reinforcement Learning via Agentic Programmatic Exploration
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29497)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -202,7 +226,8 @@ Recent agentic vision-and-language navigation (VLN) methods improve the flexibil
 ## X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.17598)
-- **Code checked:** 2026-11-21
+- **Project:** [Project page](https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html)
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -554,27 +579,5 @@ We present EgoNav, a system that enables a humanoid robot to traverse diverse, u
 ### Summary
 
 Deploying humanoid robots in real-world settings is fundamentally challenging, as it demands tight integration of perception, locomotion, and manipulation under partial-information observations and dynamically changing environments. As well as transitioning robustly between sub-tasks of different types.
-
----
-
-## FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2601.12790)
-- **Code checked:** 2026-11-25
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2026-01
-- **Tags:**
-  - Navigation
-  - Humanoid
-
-### Summary
-
-Robust local navigation in unstructured and dynamic environments remains a significant challenge for humanoid robots, requiring a delicate balance between long-range navigation targets and immediate motion stability. In this paper, we propose FocusNav, a spatial selective attention framework that adaptively modulates the robot's perceptual field based on navigational intent and real-time stability.
 
 ---

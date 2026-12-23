@@ -1,10 +1,10 @@
 # Manipulation
 
-**96 papers** in this category.
+**97 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (8 papers)
+- [2026-12](/manipulation/2026-12) (9 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -37,10 +37,40 @@
 
 ## Recent Papers
 
+## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
+- **Project:** [Project page](https://hojjunekim.github.io/kit/)
+- **Code checked:** 2026-12-23
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Hojune Kim, Vishal Subbiah, Kota Kondo, Evonne Johnson, Timothy Chen, Mac Schwager
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - World Model
+  - Human Demonstration
+  - Simulator
+  - Humanoid
+  - 3D Reconstruction
+  - Policy Learning
+  - PPO
+
+### Summary
+
+Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction.
+
+---
+
 ## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29980)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -68,7 +98,7 @@ General-purpose humanoid loco-manipulation in human environments demands large-s
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23185)
 - **Project:** [Project page](https://swjthedad.github.io/hmh/)
 - **Repository:** [Code](https://github.com/swjTheDad/HMH)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -556,33 +586,5 @@ Humanoid dexterous hands are a core component of embodied intelligence, enabling
 ### Summary
 
 Currently, dexterous humanoid robot hands are widely considered the final hardware bottleneck that hampers generalist robots from physically assisting people at home and work. As conventional tendon-driven designs suffer from high cost, demanding maintenance, poor reliability, and short durability, alternative linkage-driven designs have increasingly gained attention.
-
----
-
-## COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.28948)
-- **Project:** [Project page](https://cowboy-manip.com/)
-- **Code checked:** 2026-12-13
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jiahui Yang, Jason Jingzhou Liu, Ray Muxin Liu, Andrew E. Wang, Kenneth Shaw, Deepak Pathak et al. (7 authors)
-- **Published:** 2026-10
-- **Tags:**
-  - Whole-Body Control
-  - Sim-to-Real
-  - Manipulation
-  - Zero-Shot
-  - Collision
-  - Loco-Manipulation and Whole-Body Control
-
-### Summary
-
-Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry. To address this, we present COWBOY, a scalable sim-to-real framework for learning such contextual whole-body manipulation.
 
 ---

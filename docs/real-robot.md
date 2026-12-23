@@ -12,7 +12,7 @@ Papers with real humanoid robot deployment and experiments.
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
-- **Unitree G1:** 127 papers
+- **Unitree G1:** 129 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 27 papers
 - **iCub:** 1 papers
@@ -21,15 +21,71 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
-## CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation
+## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
-- **Project:** [Project page](https://colm-humanoid.github.io/)
-- **Code checked:** 2026-12-22
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
 - No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Bowen Li, Ziyong Ma, Yifan Lin, Jonathan Li, Zihan Wang, Carlton Cort et al. (19 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Manipulation
+  - Simulator
+  - Humanoid
+  - Benchmark
+  - Large Language Model
+  - Simulation Benchmark
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time.
+
+---
+
+## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
+- **Code checked:** 2026-12-23
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Gio Huh, Cayden Gu, Takara E. Truong, Justin Gu, C. Karen Liu, Guy Tevet
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Humanoid
+  - Vision-Language
+  - PPO
+  - Locomotion
+
+### Summary
+
+We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier vision-language models (VLMs), self-collected scene context, and reusable robot skills to support generalization across tasks and environments without task-specific training or human intervention.
+
+---
+
+## CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
+- **Project:** [Project page](https://colm-humanoid.github.io/)
+- **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
+- **Code checked:** 2026-12-23
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No implementation files detected (documentation/assets only); review required
 
 </details>
 
@@ -54,7 +110,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -86,7 +142,7 @@ Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
 - **Project:** [Project page](https://wbc-agent.github.io/)
 - **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -116,7 +172,7 @@ Scaling autonomous self-improvement offers a path toward general-purpose humanoi
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -143,7 +199,7 @@ We present EgoTrack, a two-stage framework for learning humanoid loco-manipulati
 ## SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21978)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -169,7 +225,7 @@ Extended reality (XR) headsets offer a reusable interface for teleoperating high
 ## PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21807)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1742,7 +1798,8 @@ Recent humanoid loco-manipulation in articulated environments has largely focuse
 ## X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.17598)
-- **Code checked:** 2026-11-21
+- **Project:** [Project page](https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html)
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4627,7 +4684,7 @@ Humanoid robots hold great promise as general-purpose agents in human-centered e
 ## Throwing a Tight Spiral American Football by a Humanoid Robot
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.16642)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4685,7 +4742,7 @@ This article presents a kinematic-inertial-LiDAR-visual odometry for humanoid ro
 ## Toward Geometry-Scalable Whole-Body Touch for Humanoids: A 3D-Printed Conformal EIT Skin
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.02080)
-- **Code checked:** 2026-11-20
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4771,7 +4828,7 @@ We present PAC-MAN, a perception-aware CBF-RL framework that couples control-bar
 ## Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.26567)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4798,7 +4855,7 @@ Humanoid robots increasingly require multi-modal understanding for natural inter
 ## Closing the Lab-to-Store Gap: A Data-Efficient Post-Training and Experience-Driven Learning VLA Framework for Retail Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.20345)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4826,7 +4883,7 @@ Closing the gap between benchmark performance and reliable real-world operation 
 ## Learning Diverse Humanoid Tasks via Synthetic Video Scenarios without Real World Data
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.21648)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 

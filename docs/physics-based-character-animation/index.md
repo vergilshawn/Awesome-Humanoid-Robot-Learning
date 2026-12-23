@@ -44,7 +44,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35514)
 - **Project:** [Project page](https://simon-agentic-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/amazon-far/SIMON-Agent)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -75,7 +75,7 @@ We study agentic humanoid robot learning through self-improving motion synthesis
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22772)
 - **Project:** [Project page](https://neu-3dvi.github.io/DIRECT/)
 - **Repository:** [Code](https://github.com/neu-3dvi/DIRECT)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -104,7 +104,7 @@ Text-driven humanoid control either pairs a kinematic motion generator with a se
 ## SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.21790)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 

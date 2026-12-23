@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**65 papers** in this category.
+**66 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (15 papers)
+- [2026-12](/simulation-benchmark/2026-12) (16 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,40 @@
 
 ## Recent Papers
 
+## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
+- **Code checked:** 2026-12-23
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Bowen Li, Ziyong Ma, Yifan Lin, Jonathan Li, Zihan Wang, Carlton Cort et al. (19 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Manipulation
+  - Simulator
+  - Humanoid
+  - Benchmark
+  - Large Language Model
+  - Simulation Benchmark
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time.
+
+---
+
 ## Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.30428)
 - **Project:** [Project page](https://macstepien.github.io/PAO/)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -60,7 +89,7 @@ Achieving versatile humanoid control requires a single policy that can execute m
 ## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.30257)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +120,7 @@ Differentiable world models promise sample-efficient humanoid control, yet stiff
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28589)
 - **Project:** [Project page](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - **Repository:** [Code](https://github.com/rsi-humanoid-soccer/rsi_humanoid_soccer)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -119,7 +148,7 @@ Humanoid soccer skills are usually learned on top of a motion prior built from h
 ## MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26521)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -147,7 +176,7 @@ Scaling humanoid control requires executable motion across diverse inputs and ro
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.22832)
 - **Project:** [Project page](https://matcha-humanoid.github.io/)
-- **Code checked:** 2026-12-22
+- **Code checked:** 2026-12-23
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -566,36 +595,5 @@ Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavi
 ### Summary
 
 Humanoid box pushing is challenging when the physical properties of the task, such as the box mass and the ramp inclination, are unknown before the push begins. This paper presents PushMimic, a framework that learns adaptive humanoid box pushing from a single level-ground kinematic reference motion.
-
----
-
-## 🌟 LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.26293)
-- **Repository:** [Code](https://github.com/robfiras/loco-mujoco)
-- **Code checked:** 2026-11-28
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 212 source files; examples: examples/replay_datasets/example.py, examples/replay_datasets/smpl_example.py, examples/speed_test.py, examples/training_examples/jax_amp/eval.py, examples/training_examples/jax_amp/experiment.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Firas Al-Hafez, Davide Tateo, Oleg Kaidanov, Aditya Bhatt, Artur Zelik, Zhengyi Luo et al. (7 authors)
-- **Published:** 2026-11
-- **Tags:**
-  - Reinforcement Learning
-  - Imitation Learning
-  - Whole-Body Control
-  - Sim-to-Real
-  - Domain Randomization
-  - MuJoCo
-  - Humanoid
-  - Benchmark
-
-### Summary
-
-LocoMuJoCo is an open-source benchmark for imitation learning (IL) and reinforcement learning (RL) on whole-body control. The library couples MuJoCo (CPU) with MJX and the MjWarp backend (GPU) under a single API, exposes 9 humanoid, 3 (musculo-)skeletal, and 4 quadruped embodiments, and ships a curated native motion-capture dataset for every humanoid, to which it can also retarget AMASS and LAFAN1.
 
 ---
