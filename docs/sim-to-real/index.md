@@ -26,7 +26,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.33252)
 - **Project:** [Project page](https://gepetto.github.io/robot-motion/certified-sysid/)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -52,7 +52,7 @@ Humanoid policies are often trained with the manufacturer's (CAD) model, which d
 ## World-Model-Based System Identification and Adaptive Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25700)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -110,7 +110,7 @@ Humanoid robots on deformable elastic terrains face a surface whose position and
 ## Optimization of sim-to-real transfer in the humanoid robot NICO
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.18210)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 

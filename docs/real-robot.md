@@ -24,7 +24,7 @@ Papers with real humanoid robot deployment and experiments.
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -53,7 +53,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -81,7 +81,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
 - **Project:** [Project page](https://colm-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -110,7 +110,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -142,7 +142,7 @@ Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
 - **Project:** [Project page](https://wbc-agent.github.io/)
 - **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -172,7 +172,7 @@ Scaling autonomous self-improvement offers a path toward general-purpose humanoi
 ## EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.25410)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1768,7 +1768,7 @@ We study supported reaching to extend a humanoid robot's workspace by bracing ag
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.18976)
 - **Project:** [Project page](https://humanoid-tma.github.io/)
-- **Code checked:** 2026-11-22
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4907,7 +4907,7 @@ The human-like morphology of humanoid robots grants them exceptional potential f
 ## Closing the Loop in Humanoid VLA: Persistent 3D Object Tokens for Verifiable Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2607.18016)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4964,7 +4964,7 @@ Dexterous hands and humanoid robots are typically developed as distinct embodime
 ## RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.31836)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4993,7 +4993,7 @@ In the field of robot learning, large-scale and diverse demonstration trajectori
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.31807)
 - **Project:** [Project page](https://www.youtube.com/watch?v=-_APcOS7uFo)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5056,7 +5056,7 @@ While current Behavior Foundation Models (BFMs) provide robust control priors fo
 ## Booster Lab: A Data-Centric Pipeline for Learning Deployable Humanoid Locomotion Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.27813)
-- **Code checked:** 2026-11-21
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5085,7 +5085,7 @@ Humanoid robot motion learning requires not only task-oriented control policies 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.26425)
 - **Project:** [Project page](https://www.youtube.com/playlist?list=PLJK5CTyotYqsfgfnXb-09YNFeBose6uEY)
-- **Code checked:** 2026-11-22
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5115,7 +5115,7 @@ Humanoid robots could take on physically demanding, hazardous, and repetitive wo
 ## Learning Asynchronous Upper-body Task-space Trajectory Tracking Policy for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.25706)
-- **Code checked:** 2026-11-22
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 

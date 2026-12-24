@@ -1,10 +1,10 @@
 # State Estimation
 
-**41 papers** in this category.
+**42 papers** in this category.
 
 ## Months
 
-- [2026-12](/state-estimation/2026-12) (7 papers)
+- [2026-12](/state-estimation/2026-12) (8 papers)
 - [2026-11](/state-estimation/2026-11) (9 papers)
 - [2026-10](/state-estimation/2026-10) (4 papers)
 - [2026-09](/state-estimation/2026-09) (8 papers)
@@ -23,12 +23,38 @@
 
 ## Recent Papers
 
+## Fine-Tuning World Models Without Losing Their Sense of External Forces
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.38820)
+- **Code checked:** 2026-12-24
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Niraj Pudasaini, Nikolaus Correll
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - Humanoid
+  - Fine-tuning
+  - System Identification
+  - State Estimation
+
+### Summary
+
+World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by the hand or carries a load must sense such forces.
+
+---
+
 ## MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34555)
 - **Project:** [Project page](https://yeelou.github.io/MirrorMan-web/)
 - **Repository:** [Code](https://github.com/YeeLou/MirrorMan)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -58,7 +84,7 @@ Monocular video-driven humanoid imitation typically chains human pose estimation
 ## PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.23708)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -544,30 +570,5 @@ Humanoid-human interaction requires robots to operate under severe partial obser
 ### Summary
 
 Learning from Demonstration (LfD) allows robots to learn new skills from human examples; however, many vision-based methods require large datasets and resource-intensive end-to-end training. This paper introduces a data-efficient LfD framework for humanoid robots that learns manipulation skills from compact, task-specific features instead of raw images.
-
----
-
-## Vision as Proprioception: Estimating Humanoid Robot Pose from Video
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.25288)
-- **Repository:** [Code](https://github.com/eth-siplab/HumanoidPose)
-- **Code checked:** 2026-12-15
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No implementation files detected (documentation/assets only); review required
-
-</details>
-
-- **Authors:** Jiaxi Jiang, Matthias Heyrman, René Zurbrügg, Marco Hutter, Christian Holz
-- **Published:** 2026-10
-- **Tags:**
-  - Humanoid
-  - Proprioception
-  - State Estimation
-
-### Summary
-
-Estimating a humanoid robot's internal state from video has a wide range of real-world applications but remains unexplored. During interactions with a robot, its onboard state information may be unavailable due to privacy, ownership, or communication constraints.
 
 ---

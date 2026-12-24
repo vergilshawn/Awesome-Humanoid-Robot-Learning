@@ -41,7 +41,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
 - **Project:** [Project page](https://hojjunekim.github.io/kit/)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -70,7 +70,7 @@ Recording human demonstrations for every new humanoid loco-manipulation task is 
 ## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29980)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -434,7 +434,7 @@ Nowadays, robots need to be retrained whenever their operating environment chang
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.18976)
 - **Project:** [Project page](https://humanoid-tma.github.io/)
-- **Code checked:** 2026-11-22
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 

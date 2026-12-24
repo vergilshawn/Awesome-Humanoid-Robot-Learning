@@ -1,10 +1,10 @@
 # Locomotion
 
-**329 papers** in this category.
+**332 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (46 papers)
+- [2026-12](/locomotion/2026-12) (49 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,10 +43,87 @@
 
 ## Recent Papers
 
+## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.39768)
+- **Code checked:** 2026-12-24
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - Zero-Shot
+  - Humanoid
+  - Collision
+  - Gradient-Based
+  - Locomotion
+
+### Summary
+
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average.
+
+---
+
+## Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.39146)
+- **Project:** [Project page](https://tohoku-neurobotics.github.io/aimp/)
+- **Code checked:** 2026-12-24
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Irfan Tito Kurniawan, Guanda Li, Wei Zhu, Mitsuhiro Hayashibe
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Locomotion
+  - Zero-Shot
+  - Humanoid
+
+### Summary
+
+Diverse locomotion styles help humanoid robots communicate intent and gain social acceptance. With deep reinforcement learning (DRL), making each style controllable and terrain-adaptive typically requires dedicated rewards, motion data across speeds and terrains, or extra networks and training stages.
+
+---
+
+## ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.38709)
+- **Project:** [Project page](https://sorenshi.github.io/retone-project-page/)
+- **Code checked:** 2026-12-24
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Publication/project page: Code  (coming soon
+
+</details>
+
+- **Authors:** Junyu Shi, Yong Sun, Yuyang Xu, Zhiyuan Zhang, Qiang Nie
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Pretrained humanoid motion trackers run frozen on robots that drift from their training hardware, as when actuators weaken, gains are retuned, payloads change, or delay grows. A fixed gain table cannot serve them all, since weak joints and loads need a stiffer servo whereas delay requires a softer one.
+
+---
+
 ## RGBMimic: Direct Humanoid Control from Monocular RGB Video
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37182)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -70,7 +147,7 @@ A single camera could let a performer control a remote humanoid without wearing 
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -96,7 +173,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 ## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35051)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -121,7 +198,7 @@ Rapid advances in physical AI and humanoid robotics are opening new possibilitie
 ## SemMimic: Language as the Reference for Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34482)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -144,7 +221,7 @@ Natural language lets people direct a humanoid without having to demonstrate how
 ## Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34182)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -173,7 +250,7 @@ Wheeled bipedal robots enable more agile and efficient loco-manipulation than pu
 ## What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.33674)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -198,7 +275,7 @@ For novices lifting weights, coaching involves both learning how to move and jud
 ## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32191)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -221,7 +298,7 @@ Iterative self-augmentation aims to expand a humanoid motion library from existi
 ## When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.31783)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -245,7 +322,7 @@ When a standing humanoid moves one arm along a prescribed path, the reaction til
 ## ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29589)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -273,7 +350,7 @@ World-model humanoid trackers can now train on a single GPU, yet their training 
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -300,7 +377,7 @@ Humanoid motion trackers trained in simulation can lose accuracy on real hardwar
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.26546)
 - **Repository:** [Code](https://github.com/ailab-pku/BadmintonLab-Motion)
-- **Code checked:** 2026-12-23
+- **Code checked:** 2026-12-24
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -480,85 +557,5 @@ Zero-shot motion tracking across unseen humanoids typically relies on randomly g
 ### Summary
 
 A humanoid arm can reach the same wrist pose with different elbow postures. Over an uninterrupted stream of wrist commands, each posture determines which configurations the arm can reach on the next step.
-
----
-
-## 🌟 CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.17317)
-- **Project:** [Project page](https://canonmimic.github.io/)
-- **Repository:** [Code](https://github.com/seerier/CanonMimic)
-- **Code checked:** 2026-12-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 122 source files; examples: src/canonmimic/body_generator/build.py, src/canonmimic/body_generator/draw.py, src/canonmimic/body_generator/ranges.py, src/canonmimic/components/actor.py, src/canonmimic/components/context.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Gaoxiang Zhao, Geng Chen, Lingjie Liu
-- **Published:** 2026-12
-- **Tags:**
-  - World Model
-  - Zero-Shot
-  - Humanoid
-  - Locomotion
-
-### Summary
-
-Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids.
-
----
-
-## BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.16671)
-- **Code checked:** 2026-12-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yiwen Wang, Sicen Li, Xikun Liu, Ruiqi Yu, Linqiang Zheng, Chao Li et al. (8 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Locomotion
-  - Zero-Shot
-  - Humanoid
-  - Point Cloud
-  - State Estimation
-
-### Summary
-
-Humanoid robots require reliable terrain perception when traversing complex terrains such as stairs, high platforms, and gaps. Light detection and ranging (LiDAR) height maps can provide structured terrain information, but point cloud noise, occlusion, and odometry drift cause real-world height maps to deviate from simulation inputs, degrading foot-placement accuracy and locomotion stability.
-
----
-
-## TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.16392)
-- **Code checked:** 2026-12-19
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Tianyu Xiong, Yi Lu, Qingrui Zhao, Xiao-Xiao Long, Qiu Shen, Xun Cao
-- **Published:** 2026-12
-- **Tags:**
-  - World Model
-  - Zero-Shot
-  - Humanoid
-  - Benchmark
-  - Locomotion
-
-### Summary
-
-Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition. However, because reference estimation is decoupled from closed-loop control, even kinematically accurate video estimates frequently drift or lose balance during execution.
 
 ---
