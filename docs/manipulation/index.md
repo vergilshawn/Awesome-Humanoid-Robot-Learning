@@ -1,10 +1,10 @@
 # Manipulation
 
-**97 papers** in this category.
+**98 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (9 papers)
+- [2026-12](/manipulation/2026-12) (10 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -37,11 +37,39 @@
 
 ## Recent Papers
 
+## 🌟 YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.41243)
+- **Project:** [Project page](https://forgeai-robotics.github.io/YanLing/)
+- **Repository:** [Code](https://github.com/ForgeAI-Robotics/YanLing)
+- **Code checked:** 2026-12-25
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 308 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung et al. (8 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Human Demonstration
+  - Humanoid
+  - PPO
+  - Manipulation
+
+### Summary
+
+YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces.
+
+---
+
 ## Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
 - **Project:** [Project page](https://hojjunekim.github.io/kit/)
-- **Code checked:** 2026-12-24
+- **Code checked:** 2026-12-25
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -70,7 +98,7 @@ Recording human demonstrations for every new humanoid loco-manipulation task is 
 ## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29980)
-- **Code checked:** 2026-12-24
+- **Code checked:** 2026-12-25
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -560,31 +588,5 @@ Catching arbitrary objects requires generalization to novel projectiles and real
 ### Summary
 
 Humanoid dexterous hands are a core component of embodied intelligence, enabling robots to translate high-level intent into rich and adaptive physical interaction. However, existing designs remain constrained by a persistent trade-off among anthropomorphic kinematic complexity, mechanical robustness, load capacity and control simplicity, limiting dexterous manipulation in unstructured environments.
-
----
-
-## PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.29030)
-- **Project:** [Project page](https://www.linkedin.com/posts/neeladwani_humanoids2026-robotics-humanoidrobots-ugcPost-7514419716610797568-7apZ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7514419822374559744&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAABtRrmIBntFjKL2yy-iArTo9aTDQ0oLPOcA)
-- **Code checked:** 2026-12-13
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: Code: coming soon
-
-</details>
-
-- **Authors:** Neel Adwani, Muhaiminul Islam Akash, Saffia Ouali, Ethan Liu, Cong Wang
-- **Published:** 2026-10
-- **Real Robot:** ✅ — Digit
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - Hardware Design
-
-### Summary
-
-Currently, dexterous humanoid robot hands are widely considered the final hardware bottleneck that hampers generalist robots from physically assisting people at home and work. As conventional tendon-driven designs suffer from high cost, demanding maintenance, poor reliability, and short durability, alternative linkage-driven designs have increasingly gained attention.
 
 ---

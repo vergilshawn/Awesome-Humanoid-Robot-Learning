@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (412)",
+            "text": "Loco-Manipulation and Whole-Body Control (416)",
             "collapsed": true,
             "items": [
                   {
@@ -190,7 +190,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Manipulation (97)",
+            "text": "Manipulation (98)",
             "collapsed": true,
             "items": [
                   {
@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (332)",
+            "text": "Locomotion (334)",
             "collapsed": true,
             "items": [
                   {
@@ -1068,7 +1068,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Human Motion Analysis and Synthesis (35)",
+            "text": "Human Motion Analysis and Synthesis (36)",
             "collapsed": true,
             "items": [
                   {

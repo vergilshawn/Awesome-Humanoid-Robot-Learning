@@ -26,7 +26,7 @@
 ## Fine-Tuning World Models Without Losing Their Sense of External Forces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.38820)
-- **Code checked:** 2026-12-24
+- **Code checked:** 2026-12-25
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -54,7 +54,7 @@ World models give gradients for training controllers and learn from a robot's lo
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34555)
 - **Project:** [Project page](https://yeelou.github.io/MirrorMan-web/)
 - **Repository:** [Code](https://github.com/YeeLou/MirrorMan)
-- **Code checked:** 2026-12-24
+- **Code checked:** 2026-12-25
 
 <details><summary>Code verification details / 核验依据</summary>
 

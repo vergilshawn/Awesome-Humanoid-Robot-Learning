@@ -2,25 +2,25 @@
 
 A curated and automatically updated collection of humanoid robot learning research papers.
 
-- **Total Papers:** 1188
-- **Real Robot Papers:** 201
-- **Code Availability:** 238
+- **Total Papers:** 1196
+- **Real Robot Papers:** 204
+- **Code Availability:** 240
 
 🌟 indicates detected implementation files; completeness and reproducibility are unverified.
 
 ## Contents
 
-- [Loco-Manipulation and Whole-Body Control](#loco-manipulation-and-whole-body-control) (412)
-- [Manipulation](#manipulation) (97)
+- [Loco-Manipulation and Whole-Body Control](#loco-manipulation-and-whole-body-control) (416)
+- [Manipulation](#manipulation) (98)
 - [Teleoperation](#teleoperation) (55)
-- [Locomotion](#locomotion) (332)
+- [Locomotion](#locomotion) (334)
 - [Navigation](#navigation) (36)
 - [State Estimation](#state-estimation) (42)
 - [Sim-to-Real](#sim-to-real) (16)
 - [Hardware Design](#hardware-design) (34)
 - [Simulation Benchmark](#simulation-benchmark) (66)
 - [Physics-Based Character Animation](#physics-based-character-animation) (63)
-- [Human Motion Analysis and Synthesis](#human-motion-analysis-and-synthesis) (35)
+- [Human Motion Analysis and Synthesis](#human-motion-analysis-and-synthesis) (36)
 - [Usage](#usage)
 
 ---
@@ -29,6 +29,10 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](https://arxiv.org/abs/2612.41247) — `Locomotion`, `Manipulation`, `Humanoid`, `Trajectory Optimization`, `Loco-Manipulation and Whole-Body Control`
+- [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209), [website](https://engineai-robotics.github.io/Awaken/) — `Locomotion`, `Manipulation`, `Zero-Shot`, `Simulator`, `Real Robot`, `Humanoid`
+- [SteerWBC: Precise and Steerable Whole-Body Control for Humanoids](https://arxiv.org/abs/2612.40660) — `Whole-Body Control`, `Manipulation`, `Transformer`, `Humanoid`, `PPO`, `Loco-Manipulation and Whole-Body Control`
+- 🌟 [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](https://arxiv.org/abs/2612.39819), [website](https://rcl-robotics.github.io/ssparc-project/), [code](https://github.com/Ce1estia1/SSPARC_Pub) — `Whole-Body Control`, `World Model`, `Zero-Shot`, `Humanoid`, `Fine-tuning`, `PPO`
 - [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) — `Whole-Body Control`, `Sim-to-Real`, `Zero-Shot`, `Humanoid`, `Foundation Model`, `Loco-Manipulation and Whole-Body Control`
 - [CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.36576) — `Teleoperation`, `Manipulation`, `Humanoid`, `Benchmark`, `PPO`, `Loco-Manipulation and Whole-Body Control`
 - [MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs](https://arxiv.org/abs/2612.36166), [website](https://dscho1234.github.io/MemSeek/) — `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
@@ -542,6 +546,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- 🌟 [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://arxiv.org/abs/2612.41243), [website](https://forgeai-robotics.github.io/YanLing/), [code](https://github.com/ForgeAI-Robotics/YanLing) — `Human Demonstration`, `Humanoid`, `PPO`, `Manipulation`, `Code Available`
 - [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691), [website](https://hojjunekim.github.io/kit/) — `Manipulation`, `World Model`, `Human Demonstration`, `Simulator`, `Humanoid`, `3D Reconstruction`
 - [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) — `Teleoperation`, `Manipulation`, `Humanoid`, `Vision-Language`, `Loco-Manipulation and Whole-Body Control`
 - 🌟 [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185), [website](https://swjthedad.github.io/hmh/), [code](https://github.com/swjTheDad/HMH) — `Manipulation`, `MuJoCo`, `Humanoid`, `Loco-Manipulation and Whole-Body Control`, `Code Available`
@@ -839,6 +844,8 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](https://arxiv.org/abs/2612.40767) — `Safety`, `Humanoid`, `Locomotion`
+- [What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing](https://arxiv.org/abs/2612.39999) — `Humanoid`, `Vision-Language`, `Diffusion`, `Locomotion`, `Real Robot`
 - [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) — `World Model`, `Zero-Shot`, `Humanoid`, `Collision`, `Gradient-Based`, `Locomotion`
 - [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](https://arxiv.org/abs/2612.39146), [website](https://tohoku-neurobotics.github.io/aimp/) — `Reinforcement Learning`, `Locomotion`, `Zero-Shot`, `Humanoid`
 - [ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers](https://arxiv.org/abs/2612.38709), [website](https://sorenshi.github.io/retone-project-page/) — `Humanoid`, `Locomotion`
@@ -1892,6 +1899,7 @@ A curated and automatically updated collection of humanoid robot learning resear
 
 ### 2026-12
 
+- [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758) — `Teleoperation`, `Manipulation`, `Humanoid`, `Motion Prediction`, `Human Motion Analysis and Synthesis`, `Loco-Manipulation and Whole-Body Control`
 - 🌟 [MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers](https://arxiv.org/abs/2612.28923), [website](https://motifdataset.github.io/), [code](https://github.com/kyungrokrho/motif_dataset) — `Locomotion`, `Humanoid`, `Dataset`, `PPO`, `Human Motion Analysis and Synthesis`, `Simulation Benchmark`
 - [MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model](https://arxiv.org/abs/2612.12622) — `World Model`, `MuJoCo`, `Humanoid`, `Human Motion Analysis and Synthesis`
 

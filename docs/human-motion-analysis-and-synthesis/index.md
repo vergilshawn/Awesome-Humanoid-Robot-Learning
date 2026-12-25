@@ -1,10 +1,10 @@
 # Human Motion Analysis and Synthesis
 
-**35 papers** in this category.
+**36 papers** in this category.
 
 ## Months
 
-- [2026-12](/human-motion-analysis-and-synthesis/2026-12) (2 papers)
+- [2026-12](/human-motion-analysis-and-synthesis/2026-12) (3 papers)
 - [2026-11](/human-motion-analysis-and-synthesis/2026-11) (2 papers)
 - [2026-10](/human-motion-analysis-and-synthesis/2026-10) (3 papers)
 - [2026-09](/human-motion-analysis-and-synthesis/2026-09) (4 papers)
@@ -31,12 +31,39 @@
 
 ## Recent Papers
 
+## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.40758)
+- **Code checked:** 2026-12-25
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji, Jingming Wu et al. (13 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Teleoperation
+  - Manipulation
+  - Humanoid
+  - Motion Prediction
+  - Human Motion Analysis and Synthesis
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks.
+
+---
+
 ## 🌟 MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.28923)
 - **Project:** [Project page](https://motifdataset.github.io/)
 - **Repository:** [Code](https://github.com/kyungrokrho/motif_dataset)
-- **Code checked:** 2026-12-24
+- **Code checked:** 2026-12-25
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -524,28 +551,5 @@ Egocentric manipulation videos are highly challenging due to severe occlusions d
 ### Summary
 
 Understanding and generating multi-person interactions is a fundamental challenge with broad implications for robotics and social computing. While humans naturally coordinate in groups, modeling such interactions remains difficult due to long temporal horizons, strong inter-agent dependencies, and variable group sizes.
-
----
-
-## 🌟 Efficient and Scalable Monocular Human-Object Interaction Motion Reconstruction
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2512.00960)
-- **Repository:** [Code](https://github.com/wenboran2002/open4dhoi_code)
-- **Code checked:** 2026-12-03
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 538 source files; examples: 4dhoi_annotator/app.py, 4dhoi_annotator/geometry.py, 4dhoi_annotator/ivd_predictor.py, 4dhoi_annotator/solver/config.py, 4dhoi_annotator/solver/hoi_solver.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Published:** 2025-12
-- **Tags:**
-  - Human Motion Analysis and Synthesis
-
-### Summary
-
-Generalized robots must learn from diverse, large-scale human-object interactions (HOI) to operate robustly in the real world. Monocular internet videos offer a nearly limitless and readily available source of data, capturing an unparalleled diversity of human activities, objects, and environments.
 
 ---
