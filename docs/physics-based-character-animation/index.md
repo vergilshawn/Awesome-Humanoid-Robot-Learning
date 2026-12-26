@@ -44,7 +44,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35514)
 - **Project:** [Project page](https://simon-agentic-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/amazon-far/SIMON-Agent)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 

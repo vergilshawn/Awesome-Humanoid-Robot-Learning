@@ -42,7 +42,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41243)
 - **Project:** [Project page](https://forgeai-robotics.github.io/YanLing/)
 - **Repository:** [Code](https://github.com/ForgeAI-Robotics/YanLing)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -69,7 +69,7 @@ YanLing turns language requests and human demonstrations into whole-body humanoi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
 - **Project:** [Project page](https://hojjunekim.github.io/kit/)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +98,7 @@ Recording human demonstrations for every new humanoid loco-manipulation task is 
 ## InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29980)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 

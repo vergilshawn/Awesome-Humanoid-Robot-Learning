@@ -46,7 +46,7 @@
 ## Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40767)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -70,7 +70,7 @@ Service robots are increasingly deployed in human-shared environments to provide
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -96,7 +96,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 ## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39768)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -124,7 +124,7 @@ We present MimicNow, a humanoid motion-tracking framework that trains in 15 minu
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39146)
 - **Project:** [Project page](https://tohoku-neurobotics.github.io/aimp/)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -150,7 +150,7 @@ Diverse locomotion styles help humanoid robots communicate intent and gain socia
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.38709)
 - **Project:** [Project page](https://sorenshi.github.io/retone-project-page/)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -173,7 +173,7 @@ Pretrained humanoid motion trackers run frozen on robots that drift from their t
 ## RGBMimic: Direct Humanoid Control from Monocular RGB Video
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37182)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -197,7 +197,7 @@ A single camera could let a performer control a remote humanoid without wearing 
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -223,7 +223,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 ## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35051)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -248,7 +248,7 @@ Rapid advances in physical AI and humanoid robotics are opening new possibilitie
 ## SemMimic: Language as the Reference for Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34482)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -271,7 +271,7 @@ Natural language lets people direct a humanoid without having to demonstrate how
 ## Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34182)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -300,7 +300,7 @@ Wheeled bipedal robots enable more agile and efficient loco-manipulation than pu
 ## What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.33674)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -325,7 +325,7 @@ For novices lifting weights, coaching involves both learning how to move and jud
 ## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32191)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -348,7 +348,7 @@ Iterative self-augmentation aims to expand a humanoid motion library from existi
 ## When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.31783)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -372,7 +372,7 @@ When a standing humanoid moves one arm along a prescribed path, the reaction til
 ## ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29589)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -400,7 +400,7 @@ World-model humanoid trackers can now train on a single GPU, yet their training 
 ## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 

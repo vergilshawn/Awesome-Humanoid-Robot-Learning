@@ -25,7 +25,7 @@ Papers with real humanoid robot deployment and experiments.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -55,7 +55,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -83,7 +83,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -114,7 +114,7 @@ Natural language offers an intuitive interface for controlling humanoid robots, 
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -143,7 +143,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -171,7 +171,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
 - **Project:** [Project page](https://colm-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -200,7 +200,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -232,7 +232,7 @@ Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
 - **Project:** [Project page](https://wbc-agent.github.io/)
 - **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
-- **Code checked:** 2026-12-25
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1764,7 +1764,7 @@ Achieving human-like behavior on humanoid robots has advanced rapidly by leverag
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.19998)
 - **Project:** [Project page](https://movicproject.github.io/)
-- **Code checked:** 2026-11-24
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5618,7 +5618,7 @@ Retargeting human motion to humanoid robots is critical for teleoperation, imita
 ## Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.00637)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5646,7 +5646,7 @@ Although reinforcement learning has significantly advanced humanoid locomotion, 
 ## Unified Walking, Running, and Recovery for Humanoids via State-Dependent Adversarial Motion Priors
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.18611)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5672,7 +5672,7 @@ We propose a unified reinforcement learning framework that enables a single poli
 ## PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.17681)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5732,7 +5732,7 @@ HoloMotion-1 combines video-derived and motion-capture training data with a mixt
 ## Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.12347)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5762,7 +5762,7 @@ Stable, low-latency whole-body teleoperation of humanoid robots is an open resea
 ## Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2605.09944)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5789,7 +5789,7 @@ Robust humanoid stair climbing remains challenging due to geometric discontinuit
 ## A Rapid Deployment Pipeline for Autonomous Humanoid Grasping Based on Foundation Models
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2604.17258)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5819,7 +5819,7 @@ Deploying a humanoid robot to manipulate a new object has traditionally required
 ## Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2604.17335)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -5848,7 +5848,7 @@ Whole-body humanoid locomotion is challenging due to high-dimensional control, m
 ## Omnidirectional Humanoid Locomotion on Stairs via Unsafe Stepping Penalty and Sparse LiDAR Elevation Mapping
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2603.07928)
-- **Code checked:** 2026-11-23
+- **Code checked:** 2026-12-26
 
 <details><summary>Code verification details / 核验依据</summary>
 
