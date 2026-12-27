@@ -25,7 +25,7 @@ Papers with real humanoid robot deployment and experiments.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -55,7 +55,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -83,7 +83,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -114,7 +114,7 @@ Natural language offers an intuitive interface for controlling humanoid robots, 
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -143,7 +143,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -171,7 +171,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
 - **Project:** [Project page](https://colm-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -200,7 +200,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -232,7 +232,7 @@ Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
 - **Project:** [Project page](https://wbc-agent.github.io/)
 - **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1707,7 +1707,7 @@ Learning-based methods now let humanoids run robustly, and they have begun to co
 ## ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.20950)
-- **Code checked:** 2026-11-25
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1733,7 +1733,7 @@ Natural, coherent full-face dynamic expressions are central to making humanoid r
 ## Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.20888)
-- **Code checked:** 2026-11-25
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -4685,7 +4685,7 @@ Humanoid robots have recently demonstrated promising capabilities in real-world 
 ## HODAgent: Towards On-Demand, Responsive Humanoids for Physical World Human Interaction
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2608.17584)
-- **Code checked:** 2026-11-24
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 

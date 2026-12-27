@@ -32,7 +32,7 @@
 ## Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35882)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -56,7 +56,7 @@ Infant contingency learning environments typically use tangible interactive tool
 ## Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.31680)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -562,7 +562,7 @@ We present EgoNav, a system that enables a humanoid robot to traverse diverse, u
 ## EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2602.04515)
-- **Code checked:** 2026-11-24
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 

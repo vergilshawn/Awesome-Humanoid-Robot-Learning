@@ -34,7 +34,7 @@
 ## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40758)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -489,7 +489,7 @@ Whole-body Humanoid-Object Interaction (HOI) is bottlenecked by the scarcity of 
 ## EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2602.23205)
-- **Code checked:** 2026-11-24
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 

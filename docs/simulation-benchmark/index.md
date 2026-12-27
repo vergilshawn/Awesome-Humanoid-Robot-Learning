@@ -32,7 +32,7 @@
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +62,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.30428)
 - **Project:** [Project page](https://macstepien.github.io/PAO/)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -89,7 +89,7 @@ Achieving versatile humanoid control requires a single policy that can execute m
 ## STANCE: Contact-Routed World Models for Differentiable Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.30257)
-- **Code checked:** 2026-12-26
+- **Code checked:** 2026-12-27
 
 <details><summary>Code verification details / 核验依据</summary>
 

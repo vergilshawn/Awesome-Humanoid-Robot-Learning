@@ -10,7 +10,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:55.800916+00:00",
+    "code_checked_at": "2026-12-27T14:28:19.911862+00:00",
     "authors": [
       "Wenxuan Ma",
       "Jens Beißwenger",
@@ -49,7 +49,7 @@
       "Detected 308 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-26T14:03:55.826854+00:00",
+    "code_checked_at": "2026-12-27T14:28:20.022084+00:00",
     "authors": [
       "Minghua Liu",
       "Bingqing Zhao",
@@ -89,7 +89,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.658132+00:00",
+    "code_checked_at": "2026-12-27T14:28:20.902984+00:00",
     "authors": [
       "Haoyin Fan",
       "Yifan Zhang",
@@ -157,7 +157,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.698843+00:00",
+    "code_checked_at": "2026-12-27T14:28:21.002645+00:00",
     "authors": [
       "Michael Danner",
       "Jan Weber",
@@ -193,7 +193,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.721402+00:00",
+    "code_checked_at": "2026-12-27T14:28:21.083137+00:00",
     "authors": [
       "Ming Yang",
       "Lulu Tang",
@@ -242,7 +242,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.747774+00:00",
+    "code_checked_at": "2026-12-27T14:28:21.159331+00:00",
     "authors": [
       "Jingze Zhang",
       "Ziyu Meng",
@@ -286,7 +286,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.784133+00:00",
+    "code_checked_at": "2026-12-27T14:28:21.265638+00:00",
     "authors": [
       "Xinyuan Liu",
       "Ransalu Senanayake"
@@ -321,7 +321,7 @@
       "Detected 13 source files; examples: scripts/run_controller.py, src/controller/tracker.py, src/controller/tracking_video.py, src/controller/unisupermimic/rl/algos/supermimic/geometry.py, src/controller/unisupermimic/rl/algos/supermimic/networks.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-26T14:03:56.809466+00:00",
+    "code_checked_at": "2026-12-27T14:28:21.342388+00:00",
     "authors": [
       "Jinyi Sun",
       "Zuxing Lu",
@@ -365,7 +365,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.703836+00:00",
+    "code_checked_at": "2026-12-27T14:28:22.214701+00:00",
     "authors": [
       "Yen-Jen Wang",
       "Shuying Deng",
@@ -405,7 +405,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.728425+00:00",
+    "code_checked_at": "2026-12-27T14:28:22.344331+00:00",
     "authors": [
       "Zeru Zhao",
       "Junhao Li",
@@ -446,7 +446,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.750906+00:00",
+    "code_checked_at": "2026-12-27T14:28:22.440865+00:00",
     "authors": [
       "Irfan Tito Kurniawan",
       "Guanda Li",
@@ -482,7 +482,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.810607+00:00",
+    "code_checked_at": "2026-12-27T14:28:22.705681+00:00",
     "authors": [
       "Niraj Pudasaini",
       "Nikolaus Correll"
@@ -517,7 +517,7 @@
     "code_evidence": [
       "Publication/project page: Code  (coming soon"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.834416+00:00",
+    "code_checked_at": "2026-12-27T14:28:22.852366+00:00",
     "authors": [
       "Junyu Shi",
       "Yong Sun",
@@ -552,7 +552,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:57.902104+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.065566+00:00",
     "authors": [
       "Hojune Kim",
       "Vishal Subbiah",
@@ -596,7 +596,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.022209+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.296738+00:00",
     "authors": [
       "Bowen Li",
       "Ziyong Ma",
@@ -651,7 +651,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.046657+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.377398+00:00",
     "authors": [
       "Zejian Kang",
       "Xiangbo Wang",
@@ -685,7 +685,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.073209+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.440350+00:00",
     "authors": [
       "Tianjiao Liang",
       "Yu Huang",
@@ -732,7 +732,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.102163+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.545653+00:00",
     "authors": [
       "Daesol Cho",
       "Wontaek Kim",
@@ -780,7 +780,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.192717+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.736309+00:00",
     "authors": [
       "Gio Huh",
       "Cayden Gu",
@@ -818,7 +818,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.214461+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.814171+00:00",
     "authors": [
       "Georgia Kouvoutsakis",
       "Caio Mucchiani",
@@ -854,7 +854,7 @@
     "code_evidence": [
       "Repository inspection failed (404); API and public page unavailable"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.237501+00:00",
+    "code_checked_at": "2026-12-27T14:28:23.897516+00:00",
     "authors": [
       "Runpei Dong",
       "Xialin He",
@@ -899,7 +899,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-26T14:03:58.706700+00:00",
+    "code_checked_at": "2026-12-27T14:28:24.447443+00:00",
     "authors": [
       "Han Jiang",
       "Siheng Zhao",
@@ -940,7 +940,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.621989+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.538775+00:00",
     "authors": [
       "Shihe Zhou",
       "Yichao Zhong",
@@ -987,7 +987,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.647231+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.620879+00:00",
     "authors": [
       "Xinyuan Lv",
       "Zhen Zhao",
@@ -1029,7 +1029,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.708847+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.752500+00:00",
     "authors": [
       "Jun Xue",
       "Wei Zhang"
@@ -1071,7 +1071,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.734728+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.839468+00:00",
     "authors": [
       "Sihoo Yoon",
       "Kanghyeok Yang",
@@ -1107,7 +1107,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.758723+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.898258+00:00",
     "authors": [
       "Zehui Zhao",
       "Jiajun Hu",
@@ -1158,7 +1158,7 @@
       "README: Training Code (Coming Soon",
       "Detected 73 source files"
     ],
-    "code_checked_at": "2026-12-26T14:03:59.783350+00:00",
+    "code_checked_at": "2026-12-27T14:28:25.967344+00:00",
     "authors": [
       "Yi Lu",
       "Tianyu Xiong",
@@ -1199,7 +1199,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.743242+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.093518+00:00",
     "authors": [
       "Zejian Kang",
       "Kai Zheng",
@@ -1232,7 +1232,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.767114+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.165864+00:00",
     "authors": [
       "Runze Zheng",
       "Wei Zhu",
@@ -1264,87 +1264,44 @@
     "primary_category": "Locomotion"
   },
   {
-    "arxiv_id": "2612.33269",
-    "title": "RITE: Reference Interrupts for Time-Critical Evasion in Humanoids",
-    "paper_url": "https://arxiv.org/abs/2612.33269",
+    "arxiv_id": "2612.33674",
+    "title": "What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training",
+    "paper_url": "https://arxiv.org/abs/2612.33674",
     "project_url": null,
     "repository_url": null,
-    "comments": "14 pages, 9 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
     "code_status": "not_found",
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.790600+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.233650+00:00",
     "authors": [
-      "Rui Song",
-      "Shuyang Shi",
-      "Zheyan Xu",
-      "Tianshu Wu",
-      "Tianxiang Gui",
-      "Jingya Wang",
-      "Hao Dong",
-      "Heng Tao Shen",
-      "Yunfan Ren"
+      "Jiyao Wang",
+      "Haozhe Li",
+      "Haoyu Ruan",
+      "Zhijie Yi",
+      "Jinghao Huang",
+      "Yanying Zhu",
+      "Dengbo He",
+      "Jiangbo Yu"
     ],
     "published": "2026-12",
     "published_date": "2026-12-20",
-    "abstract": "Animals can interrupt ongoing activity with an innate protective reflex when danger appears. A humanoid facing an incoming threat must detect it, choose an escape, and move clear within the available warning time, while making protection reusable across ongoing tasks without retraining task policies or whole-body controllers. We propose Reference Interrupts for Time-Critical Evasion (RITE), a reflex layer between a high-level task source and a frozen whole-body tracker. RITE predicts contact from head-mounted depth, gives a protective motion temporary priority independently of task updates, and blends back to the advancing task reference so one frozen tracker executes both motions. In simulation, RITE avoids contact without falling in 75.5% of 5,019 frontal walking encounters, 66.8% during everyday actions, and 64.8% across seven held-out dances, transferring to two loco-manipulation policies and two additional frozen trackers (GMT, TWIST2). In a broader walking evaluation, joint tracking recovers about 1.4 s after a duck trigger and 2.5 s after a side-hop trigger. Each 100 ms added to RITE's decision lowers success by 6.2 percentage points, predominantly within the predicted reflex band. On a physical Unitree G1, RITE avoided 22 of 30 incoming threats (73.3%) with zero falls across standing, walking, and dancing.",
+    "abstract": "For novices lifting weights, coaching involves both learning how to move and judging whether to continue. Humanoid robots could use their hands to show how far to move and physiological signals to inform advice, yet how novices interpret and use this guidance as exercise demands change remains unclear. In a 2x2 Wizard-of-Oz study, a certified trainer teleoperated a humanoid coach for 48 novices, with contact and access to heart-rate (HR) information varied between participants. Participants completed four exercises across two phases; 44 were interviewed. Neither manipulation produced overall differences in ratings or expert-rated movement quality. With contact, trust in the robot's judgement varied across exercises and was highest for the seated shoulder press. Helpfulness declined less across phases with HR-informed than visual guidance. Interviews showed that hand targets clarified movement endpoints, while touches on the body could leave the intended adjustment or target muscle unclear. These findings inform how humanoid coaches communicate physical corrections and support novices as exercise demands change.",
     "categories": [
-      "Loco-Manipulation and Whole-Body Control",
       "Locomotion"
     ],
     "tags": [
-      "Whole-Body Control",
       "Manipulation",
       "Humanoid",
-      "Walking",
-      "Loco-Manipulation and Whole-Body Control",
+      "PPO",
       "Locomotion"
     ],
     "real_robot": false,
     "open_source": false,
-    "platform": "Unitree G1",
+    "platform": null,
     "summary": "",
-    "primary_category": "Loco-Manipulation and Whole-Body Control"
-  },
-  {
-    "arxiv_id": "2612.33252",
-    "title": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
-    "paper_url": "https://arxiv.org/abs/2612.33252",
-    "project_url": "https://gepetto.github.io/robot-motion/certified-sysid/",
-    "repository_url": null,
-    "comments": "https://gepetto.github.io/robot-motion/certified-sysid/",
-    "code_status": "no_repository",
-    "code_evidence": [
-      "No repository link found in inspected publication/project content"
-    ],
-    "code_checked_at": "2026-12-26T14:04:00.813613+00:00",
-    "authors": [
-      "Constant Roux",
-      "Mathias Gatineau",
-      "Vincent Bonnet",
-      "Thomas Flayols",
-      "Olivier Stasse",
-      "Philippe Souères"
-    ],
-    "published": "2026-12",
-    "published_date": "2026-12-20",
-    "abstract": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature designs, even with the same prior on the products of inertia of the legs. On the robot, a leg design that misses the coupling bound gives a model about 20% worse, while one that meets the certificate predicts as well as ours from a longer motion. Our identified model, with flexible joints and load-dependent friction, divides the torque error of the CAD model by four on the arm and two on the legs on exciting motions. Over 60 robot runs, imitation policies trained with a model identified this way rather than the CAD one drift less, track the base velocity better and use less mechanical work. Their joint angle errors grow by at most 0.2 degrees. Under the same generic randomization, the effort and base velocity gains remain. For each of the 14 measures, the identified simulator is closer to the robot in at least two thirds of the runs. Model and code: https://gepetto.github.io/robot-motion/certified-sysid/",
-    "categories": [
-      "Sim-to-Real"
-    ],
-    "tags": [
-      "Sim-to-Real",
-      "Simulator",
-      "Humanoid",
-      "Friction",
-      "Collision"
-    ],
-    "real_robot": false,
-    "open_source": false,
-    "platform": "Unitree H1",
-    "summary": "",
-    "primary_category": "Sim-to-Real"
+    "primary_category": "Locomotion"
   },
   {
     "arxiv_id": "2612.33213",
@@ -1357,7 +1314,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.854073+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.311987+00:00",
     "authors": [
       "Tinghong Ye",
       "Wendong Bu",
@@ -1402,7 +1359,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.878938+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.388195+00:00",
     "authors": [
       "Feifan Liu",
       "Yongyan Wen",
@@ -1429,6 +1386,89 @@
     "primary_category": "Loco-Manipulation and Whole-Body Control"
   },
   {
+    "arxiv_id": "2612.33269",
+    "title": "RITE: Reference Interrupts for Time-Critical Evasion in Humanoids",
+    "paper_url": "https://arxiv.org/abs/2612.33269",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "14 pages, 9 figures [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-27T14:28:27.449855+00:00",
+    "authors": [
+      "Rui Song",
+      "Shuyang Shi",
+      "Zheyan Xu",
+      "Tianshu Wu",
+      "Tianxiang Gui",
+      "Jingya Wang",
+      "Hao Dong",
+      "Heng Tao Shen",
+      "Yunfan Ren"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-20",
+    "abstract": "Animals can interrupt ongoing activity with an innate protective reflex when danger appears. A humanoid facing an incoming threat must detect it, choose an escape, and move clear within the available warning time, while making protection reusable across ongoing tasks without retraining task policies or whole-body controllers. We propose Reference Interrupts for Time-Critical Evasion (RITE), a reflex layer between a high-level task source and a frozen whole-body tracker. RITE predicts contact from head-mounted depth, gives a protective motion temporary priority independently of task updates, and blends back to the advancing task reference so one frozen tracker executes both motions. In simulation, RITE avoids contact without falling in 75.5% of 5,019 frontal walking encounters, 66.8% during everyday actions, and 64.8% across seven held-out dances, transferring to two loco-manipulation policies and two additional frozen trackers (GMT, TWIST2). In a broader walking evaluation, joint tracking recovers about 1.4 s after a duck trigger and 2.5 s after a side-hop trigger. Each 100 ms added to RITE's decision lowers success by 6.2 percentage points, predominantly within the predicted reflex band. On a physical Unitree G1, RITE avoided 22 of 30 incoming threats (73.3%) with zero falls across standing, walking, and dancing.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control",
+      "Locomotion"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Manipulation",
+      "Humanoid",
+      "Walking",
+      "Loco-Manipulation and Whole-Body Control",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.33252",
+    "title": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
+    "paper_url": "https://arxiv.org/abs/2612.33252",
+    "project_url": "https://gepetto.github.io/robot-motion/certified-sysid/",
+    "repository_url": null,
+    "comments": "https://gepetto.github.io/robot-motion/certified-sysid/",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-27T14:28:27.553642+00:00",
+    "authors": [
+      "Constant Roux",
+      "Mathias Gatineau",
+      "Vincent Bonnet",
+      "Thomas Flayols",
+      "Olivier Stasse",
+      "Philippe Souères"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-20",
+    "abstract": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature designs, even with the same prior on the products of inertia of the legs. On the robot, a leg design that misses the coupling bound gives a model about 20% worse, while one that meets the certificate predicts as well as ours from a longer motion. Our identified model, with flexible joints and load-dependent friction, divides the torque error of the CAD model by four on the arm and two on the legs on exciting motions. Over 60 robot runs, imitation policies trained with a model identified this way rather than the CAD one drift less, track the base velocity better and use less mechanical work. Their joint angle errors grow by at most 0.2 degrees. Under the same generic randomization, the effort and base velocity gains remain. For each of the 14 measures, the identified simulator is closer to the robot in at least two thirds of the runs. Model and code: https://gepetto.github.io/robot-motion/certified-sysid/",
+    "categories": [
+      "Sim-to-Real"
+    ],
+    "tags": [
+      "Sim-to-Real",
+      "Simulator",
+      "Humanoid",
+      "Friction",
+      "Collision"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree H1",
+    "summary": "",
+    "primary_category": "Sim-to-Real"
+  },
+  {
     "arxiv_id": "2612.32725",
     "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
     "paper_url": "https://arxiv.org/abs/2612.32725",
@@ -1439,7 +1479,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-26T14:04:00.902298+00:00",
+    "code_checked_at": "2026-12-27T14:28:27.726239+00:00",
     "authors": [
       "Siheng Zhao",
       "Toan Nguyen",
@@ -1472,46 +1512,6 @@
     "primary_category": "Loco-Manipulation and Whole-Body Control"
   },
   {
-    "arxiv_id": "2612.33674",
-    "title": "What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training",
-    "paper_url": "https://arxiv.org/abs/2612.33674",
-    "project_url": null,
-    "repository_url": null,
-    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
-    "code_status": "not_found",
-    "code_evidence": [
-      "No repository link found in inspected publication/project content"
-    ],
-    "code_checked_at": "2026-12-26T14:04:01.661831+00:00",
-    "authors": [
-      "Jiyao Wang",
-      "Haozhe Li",
-      "Haoyu Ruan",
-      "Zhijie Yi",
-      "Jinghao Huang",
-      "Yanying Zhu",
-      "Dengbo He",
-      "Jiangbo Yu"
-    ],
-    "published": "2026-12",
-    "published_date": "2026-12-20",
-    "abstract": "For novices lifting weights, coaching involves both learning how to move and judging whether to continue. Humanoid robots could use their hands to show how far to move and physiological signals to inform advice, yet how novices interpret and use this guidance as exercise demands change remains unclear. In a 2x2 Wizard-of-Oz study, a certified trainer teleoperated a humanoid coach for 48 novices, with contact and access to heart-rate (HR) information varied between participants. Participants completed four exercises across two phases; 44 were interviewed. Neither manipulation produced overall differences in ratings or expert-rated movement quality. With contact, trust in the robot's judgement varied across exercises and was highest for the seated shoulder press. Helpfulness declined less across phases with HR-informed than visual guidance. Interviews showed that hand targets clarified movement endpoints, while touches on the body could leave the intended adjustment or target muscle unclear. These findings inform how humanoid coaches communicate physical corrections and support novices as exercise demands change.",
-    "categories": [
-      "Locomotion"
-    ],
-    "tags": [
-      "Manipulation",
-      "Humanoid",
-      "PPO",
-      "Locomotion"
-    ],
-    "real_robot": false,
-    "open_source": false,
-    "platform": null,
-    "summary": "",
-    "primary_category": "Locomotion"
-  },
-  {
     "arxiv_id": "2612.32191",
     "title": "PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries",
     "paper_url": "https://arxiv.org/abs/2612.32191",
@@ -1522,7 +1522,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.685385+00:00",
+    "code_checked_at": "2026-12-27T14:28:28.576913+00:00",
     "authors": [
       "Yuzhi Jiang",
       "Yujun Liang",
@@ -1559,7 +1559,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.710497+00:00",
+    "code_checked_at": "2026-12-27T14:28:28.654680+00:00",
     "authors": [
       "Hyun Bin Kim",
       "Xinying Guo",
@@ -1604,7 +1604,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.734156+00:00",
+    "code_checked_at": "2026-12-27T14:28:28.763509+00:00",
     "authors": [
       "Yutong Zhang",
       "Alessandro Roncone",
@@ -1638,7 +1638,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.759092+00:00",
+    "code_checked_at": "2026-12-27T14:28:28.886821+00:00",
     "authors": [
       "Pablo Valle",
       "Paola Roggero",
@@ -1683,7 +1683,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.785281+00:00",
+    "code_checked_at": "2026-12-27T14:28:28.945160+00:00",
     "authors": [
       "Yifan Lin",
       "Bowen Li",
@@ -1725,7 +1725,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.808299+00:00",
+    "code_checked_at": "2026-12-27T14:28:29.021782+00:00",
     "authors": [
       "Keyu Ji"
     ],
@@ -1768,7 +1768,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.888957+00:00",
+    "code_checked_at": "2026-12-27T14:28:29.237488+00:00",
     "authors": [
       "Maciej Stępień",
       "Constant Roux",
@@ -1805,7 +1805,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.942229+00:00",
+    "code_checked_at": "2026-12-27T14:28:29.363603+00:00",
     "authors": [
       "Xiaolei Chu",
       "Guanren Zhou",
@@ -1845,7 +1845,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-26T14:04:01.966324+00:00",
+    "code_checked_at": "2026-12-27T14:28:29.442149+00:00",
     "authors": [
       "Yufei Zhu",
       "Runyi Yu",
@@ -9975,7 +9975,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:47.680828+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.752004+00:00",
     "authors": [
       "Yongji Fu",
       "Man Cao",
@@ -10013,7 +10013,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:47.722753+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.821225+00:00",
     "authors": [
       "Murad Dawood",
       "Oezge Drama Berkenkamp",
@@ -10055,7 +10055,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:47.777112+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.890115+00:00",
     "authors": [
       "Markus Peschl",
       "Dana Kianfar",
@@ -10095,7 +10095,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:47.938661+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.959992+00:00",
     "authors": [
       "Nico Bohlinger",
       "Jan Peters"
@@ -23824,7 +23824,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:57.739191+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.090674+00:00",
     "authors": [
       "Wang Warren Chen",
       "Jiahao Zhang",
@@ -31357,7 +31357,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:55.914493+00:00",
+    "code_checked_at": "2026-12-27T14:28:32.151701+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31450,7 +31450,7 @@
       "Detected 67 source files; examples: scripts/analyze_dataset.py, scripts/batch_csv_to_npz.py, scripts/batch_npy_to_csv.py, scripts/batch_pkl_to_csv.py, scripts/csv_to_npz.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-11-24T18:38:55.984147+00:00",
+    "code_checked_at": "2026-12-27T14:28:32.212901+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31481,7 +31481,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:57.820201+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.158630+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31540,7 +31540,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:57.879311+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.240479+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31600,7 +31600,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:57.961995+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.310536+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31810,7 +31810,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.041687+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.384029+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31869,7 +31869,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.123325+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.443295+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -31986,7 +31986,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.239970+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.521794+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32077,7 +32077,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.309794+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.590297+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32106,7 +32106,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.390204+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.705958+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32135,7 +32135,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.468927+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.762559+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32197,7 +32197,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.551656+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.823863+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32226,7 +32226,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.634412+00:00",
+    "code_checked_at": "2026-12-27T14:28:33.937376+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32284,7 +32284,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.694575+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.015068+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32344,7 +32344,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.782058+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.084961+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32373,7 +32373,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.861528+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.143601+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32403,7 +32403,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:58.944367+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.207141+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32461,7 +32461,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.003471+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.287619+00:00",
     "authors": [],
     "published": "2026-02",
     "published_date": "2026-02-01",
@@ -32517,7 +32517,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.062535+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.400327+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32546,7 +32546,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.123522+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.458681+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32576,7 +32576,7 @@
       "Project page inspection failed: ConnectionError",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.191690+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.528453+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32666,7 +32666,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.331744+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.639941+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32755,7 +32755,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-24T18:38:59.415522+00:00",
+    "code_checked_at": "2026-12-27T14:28:34.696085+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32875,7 +32875,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:50.005351+00:00",
+    "code_checked_at": "2026-12-27T14:28:35.043953+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
@@ -32904,7 +32904,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-25T17:58:50.099716+00:00",
+    "code_checked_at": "2026-12-27T14:28:35.110652+00:00",
     "authors": [],
     "published": "2026-01",
     "published_date": "2026-01-01",
