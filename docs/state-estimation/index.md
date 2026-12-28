@@ -26,7 +26,7 @@
 ## Fine-Tuning World Models Without Losing Their Sense of External Forces
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.38820)
-- **Code checked:** 2026-12-27
+- **Code checked:** 2026-12-28
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -54,7 +54,7 @@ World models give gradients for training controllers and learn from a robot's lo
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34555)
 - **Project:** [Project page](https://yeelou.github.io/MirrorMan-web/)
 - **Repository:** [Code](https://github.com/YeeLou/MirrorMan)
-- **Code checked:** 2026-12-27
+- **Code checked:** 2026-12-28
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -325,7 +325,7 @@ We present FAB (Fast and Accurate Body estimation), a human body estimator that 
 ## Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.22445)
-- **Code checked:** 2026-11-26
+- **Code checked:** 2026-12-28
 
 <details><summary>Code verification details / 核验依据</summary>
 

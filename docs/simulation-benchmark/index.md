@@ -32,7 +32,7 @@
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-27
+- **Code checked:** 2026-12-28
 
 <details><summary>Code verification details / 核验依据</summary>
 
