@@ -48,7 +48,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Loco-Manipulation and Whole-Body Control (416)",
+            "text": "Loco-Manipulation and Whole-Body Control (424)",
             "collapsed": true,
             "items": [
                   {
@@ -190,7 +190,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Manipulation (98)",
+            "text": "Manipulation (99)",
             "collapsed": true,
             "items": [
                   {
@@ -398,7 +398,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Locomotion (334)",
+            "text": "Locomotion (339)",
             "collapsed": true,
             "items": [
                   {
@@ -544,7 +544,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Navigation (36)",
+            "text": "Navigation (37)",
             "collapsed": true,
             "items": [
                   {
@@ -848,7 +848,7 @@ export default defineConfig({
             ]
       },
       {
-            "text": "Simulation Benchmark (66)",
+            "text": "Simulation Benchmark (68)",
             "collapsed": true,
             "items": [
                   {

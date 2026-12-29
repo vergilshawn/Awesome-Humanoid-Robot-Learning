@@ -1,10 +1,10 @@
 # Navigation
 
-**36 papers** in this category.
+**37 papers** in this category.
 
 ## Months
 
-- [2026-12](/navigation/2026-12) (7 papers)
+- [2026-12](/navigation/2026-12) (8 papers)
 - [2026-11](/navigation/2026-11) (4 papers)
 - [2026-10](/navigation/2026-10) (2 papers)
 - [2026-09](/navigation/2026-09) (1 papers)
@@ -29,10 +29,41 @@
 
 ## Recent Papers
 
+## Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.44446)
+- **Project:** [Project page](https://humanoid-fdm.github.io/)
+- **Repository:** [Code](https://github.com/humanoid-fdm/humanoid-fdm)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- README: Code coming soon
+- Detected 0 source files
+
+</details>
+
+- **Authors:** Hanjun Kim, Dong-Guw Lee, Ayoung Kim
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Navigation
+  - Humanoid
+  - Walking
+  - Collision
+  - PPO
+  - State Estimation
+
+### Summary
+
+Safe humanoid navigation on stairs and cluttered terrain requires anticipating how a walking policy responds to commands. Learned forward dynamics models (FDMs) predict motion and failure risk, but accuracy on recorded trajectories (rollouts) does not ensure reliable risk ranking among candidate commands from the same state.
+
+---
+
 ## Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35882)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -556,28 +587,5 @@ We present a method for training reference-guided, perceptive reinforcement lear
 ### Summary
 
 We present EgoNav, a system that enables a humanoid robot to traverse diverse, unseen environments by learning entirely from 5 hours of human walking data, with no robot data or finetuning. A diffusion model predicts distributions of plausible future trajectories conditioned on past trajectory, a 360 deg visual memory fusing color, depth, and semantics, and video features from a frozen DINOv3 backbone that capture appearance cues invisible to depth sensors.
-
----
-
-## EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2602.04515)
-- **Code checked:** 2026-12-27
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Published:** 2026-02
-- **Tags:**
-  - Humanoid
-  - Task Planning
-  - Navigation
-
-### Summary
-
-Deploying humanoid robots in real-world settings is fundamentally challenging, as it demands tight integration of perception, locomotion, and manipulation under partial-information observations and dynamically changing environments. As well as transitioning robustly between sub-tasks of different types.
 
 ---

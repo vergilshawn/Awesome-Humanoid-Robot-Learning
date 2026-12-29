@@ -7,25 +7,134 @@ Papers with real humanoid robot deployment and experiments.
 - **ASIMO:** 1 papers
 - **Atlas:** 1 papers
 - **Booster:** 4 papers
-- **Digit:** 4 papers
-- **Figure:** 29 papers
+- **Digit:** 5 papers
+- **Figure:** 30 papers
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
 - **Unitree G1:** 131 papers
 - **Unitree H1:** 2 papers
-- **Unknown Platform:** 28 papers
+- **Unknown Platform:** 30 papers
 - **iCub:** 1 papers
 
 ---
 
 ## All Real Robot Papers
 
+## Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
+- **Project:** [Project page](https://biham2027.github.io/)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yoonyoung Cho, Dongjae Moon, Beomjoon Kim
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Figure
+- **Tags:**
+  - Locomotion
+  - Humanoid
+
+### Summary
+
+General-terrain humanoid locomotion requires coordinated control to accommodate diverse terrain constraints, such as elevation changes, obstacles, and overhead clearances. When learning behaviors that satisfy such diverse conditions, two challenges arise: first, conflicting control constraints across terrains can hinder optimization and potentially yield suboptimal behavior; second, the bilateral morphology of humanoids creates redundancy in skill acquisition, as behaviors for contralateral limbs may need to be learned independently despite their underlying symmetry.
+
+---
+
+## Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.44425)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhaowei Lu, Ziluo Ding, Xin Deng, Ming Yang, Weicong Liang, Siyu Chen et al. (15 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅
+- **Tags:**
+  - Manipulation
+  - Robustness
+  - Biped
+  - Humanoid
+  - Benchmark
+  - VAE
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+World--action models (WAMs) guide robot control by jointly predicting visual dynamics and actions, but their large video-generation backbones limit real-time onboard deployment, and existing efficient WAMs may trade robustness for speed. We present \textbf{Hi-AM}, a compact WAM for humanoid loco-manipulation that rethinks how world dynamics are represented, modeled, and leveraged for action generation.
+
+---
+
+## Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.44265)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai, Xuelong Li
+- **Published:** 2026-12
+- **Real Robot:** ✅
+- **Tags:**
+  - Locomotion
+  - Manipulation
+  - Human Demonstration
+  - Humanoid
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations.
+
+---
+
+## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Lingjun Zhao, Yanwei Du, Andrew Li, Yanyu Zhang, Patricio Vela, James Hays et al. (7 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Digit
+- **Tags:**
+  - World Model
+  - Humanoid
+  - Gaussian Splatting
+  - Contact Dynamics
+  - Dataset
+  - Simulation Benchmark
+
+### Summary
+
+Deploying humanoids safely in warehouses requires digital twins with accurate appearance, geometry, and contact physics. However, existing real-to-sim pipelines primarily focus on visual fidelity, while metric geometry and contact dynamics remain insufficiently constrained by passive perception.
+
+---
+
 ## AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -55,7 +164,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -83,7 +192,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -114,7 +223,7 @@ Natural language offers an intuitive interface for controlling humanoid robots, 
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -143,7 +252,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -171,7 +280,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
 - **Project:** [Project page](https://colm-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -200,7 +309,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -232,7 +341,7 @@ Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that m
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.32725)
 - **Project:** [Project page](https://wbc-agent.github.io/)
 - **Repository:** [Code](https://github.com/sihengz02/WBC-Agent)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 

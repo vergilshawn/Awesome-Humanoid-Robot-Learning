@@ -26,7 +26,7 @@
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.33252)
 - **Project:** [Project page](https://gepetto.github.io/robot-motion/certified-sysid/)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -215,7 +215,7 @@ Reinforcement learning (RL) is widely used for humanoid control, with on-policy 
 ## PolySim: Bridging the Sim-to-Real Gap for Humanoid Control via Multi-Simulator Dynamics Randomization
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2510.01708)
-- **Code checked:** 2026-11-26
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 

@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**66 papers** in this category.
+**68 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (16 papers)
+- [2026-12](/simulation-benchmark/2026-12) (18 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,10 +29,69 @@
 
 ## Recent Papers
 
+## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.45358)
+- **Project:** [Project page](https://mimicduo.github.io)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Project page inspection failed: HTTPError
+- Link discovery incomplete; absence of code cannot be confirmed
+
+</details>
+
+- **Authors:** Yufei Jia, Zhanxiang Cao, Simiao Wang, Zifan Wang, Meng Li, Heng Zhang et al. (9 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - World Model
+  - Zero-Shot
+  - Simulator
+  - MuJoCo
+  - Humanoid
+  - Gait
+  - Collision
+  - Policy Learning
+
+### Summary
+
+Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the library with a learned world model.
+
+---
+
+## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Lingjun Zhao, Yanwei Du, Andrew Li, Yanyu Zhang, Patricio Vela, James Hays et al. (7 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Digit
+- **Tags:**
+  - World Model
+  - Humanoid
+  - Gaussian Splatting
+  - Contact Dynamics
+  - Dataset
+  - Simulation Benchmark
+
+### Summary
+
+Deploying humanoids safely in warehouses requires digital twins with accurate appearance, geometry, and contact physics. However, existing real-to-sim pipelines primarily focus on visual fidelity, while metric geometry and contact dynamics remain insufficiently constrained by passive perception.
+
+---
+
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -538,62 +597,5 @@ Zeroth-order reinforcement learning methods such as PPO treat the simulator as a
 ### Summary
 
 The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize either high-level reasoning or repeated low-level motion execution.
-
----
-
-## Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.35752)
-- **Project:** [Project page](https://perceptive-sonic.github.io/)
-- **Code checked:** 2026-12-05
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Publication/project page: Code (coming soon
-
-</details>
-
-- **Authors:** Zikun Zhuang, Ming Lei, Jun Wang, Malin Wang, Zhiyun Lin
-- **Published:** 2026-11
-- **Tags:**
-  - Humanoid
-  - Foundation Model
-  - Distillation
-  - Dataset
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC.
-
----
-
-## PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.30077)
-- **Project:** [Project page](https://silvery107.github.io/pushmimic/)
-- **Code checked:** 2026-11-30
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yulun Zhuang, Hanyu Zhang, Jingyu Liu, Yanran Ding
-- **Published:** 2026-11
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Trajectory Optimization
-  - Distillation
-  - Sampling-Based
-  - Dataset
-  - Simulation Benchmark
-
-### Summary
-
-Humanoid box pushing is challenging when the physical properties of the task, such as the box mass and the ramp inclination, are unknown before the push begins. This paper presents PushMimic, a framework that learns adaptive humanoid box pushing from a single level-ground kinematic reference motion.
 
 ---

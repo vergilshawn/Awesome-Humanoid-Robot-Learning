@@ -1,10 +1,10 @@
 # Manipulation
 
-**98 papers** in this category.
+**99 papers** in this category.
 
 ## Months
 
-- [2026-12](/manipulation/2026-12) (10 papers)
+- [2026-12](/manipulation/2026-12) (11 papers)
 - [2026-11](/manipulation/2026-11) (8 papers)
 - [2026-10](/manipulation/2026-10) (7 papers)
 - [2026-09](/manipulation/2026-09) (9 papers)
@@ -37,16 +37,45 @@
 
 ## Recent Papers
 
+## XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.44350)
+- **Code checked:** 2026-12-29
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Guodong Zhang, Fangyu Sun, Ao Shen, Tengyu Hou, Zhongyuan Liu, Zhengyuan Xie et al. (13 authors)
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Manipulation
+  - Humanoid
+  - Language-Conditioned
+  - Vision-Language
+  - Fine-tuning
+  - Dataset
+  - DAgger
+
+### Summary
+
+Adapting a pretrained vision-language-action (VLA) model to a humanoid requires the robot to coordinate its body, identify the requested object, and recover from errors during execution. We present XMan-VLA, a three-stage system for autonomous drink retrieval on the AgiBot X2.
+
+---
+
 ## 🌟 YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41243)
 - **Project:** [Project page](https://forgeai-robotics.github.io/YanLing/)
 - **Repository:** [Code](https://github.com/ForgeAI-Robotics/YanLing)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 308 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py
+- Detected 262 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
@@ -69,7 +98,7 @@ YanLing turns language requests and human demonstrations into whole-body humanoi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
 - **Project:** [Project page](https://hojjunekim.github.io/kit/)
-- **Code checked:** 2026-12-28
+- **Code checked:** 2026-12-29
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -563,30 +592,5 @@ Contact transitions allow humanoid robots to redistribute object support across 
 ### Summary
 
 Catching arbitrary objects requires generalization to novel projectiles and real-time adaptation to unpredictable contact dynamics under noisy visual observations. This paper presents Catch It All!, a sim-to-real catching framework for humanoid robots that generalizes and adapts to unseen objects with variable physical properties for underhand and overhand catches, using only one egocentric camera.
-
----
-
-## A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2610.36789)
-- **Code checked:** 2026-12-12
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jihao Li, Jianguo Wang, Haotian Guo, Yanzhe Wang, Guodong Lu, Huixu Dong
-- **Published:** 2026-10
-- **Tags:**
-  - Manipulation
-  - Robustness
-  - Humanoid
-  - PPO
-
-### Summary
-
-Humanoid dexterous hands are a core component of embodied intelligence, enabling robots to translate high-level intent into rich and adaptive physical interaction. However, existing designs remain constrained by a persistent trade-off among anthropomorphic kinematic complexity, mechanical robustness, load capacity and control simplicity, limiting dexterous manipulation in unstructured environments.
 
 ---
