@@ -32,13 +32,12 @@
 ## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45358)
-- **Project:** [Project page](https://mimicduo.github.io)
-- **Code checked:** 2026-12-29
+- **Project:** [Project page](https://mimicduo.github.io/)
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Project page inspection failed: HTTPError
-- Link discovery incomplete; absence of code cannot be confirmed
+- No repository link found in inspected publication/project content
 
 </details>
 
@@ -63,7 +62,7 @@ Training one whole-body humanoid tracking policy on a hundred thousand motions i
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -91,7 +90,7 @@ Deploying humanoids safely in warehouses requires digital twins with accurate ap
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 

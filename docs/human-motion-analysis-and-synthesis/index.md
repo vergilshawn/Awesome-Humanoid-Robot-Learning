@@ -34,7 +34,7 @@
 ## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40758)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -47,14 +47,16 @@
 - **Tags:**
   - Teleoperation
   - Manipulation
+  - Human Demonstration
   - Humanoid
   - Motion Prediction
+  - PPO
   - Human Motion Analysis and Synthesis
   - Loco-Manipulation and Whole-Body Control
 
 ### Summary
 
-Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks.
+Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. Human demonstrations offer an alternative, but effective transfer depends on visual and motion relevance to target tasks.
 
 ---
 

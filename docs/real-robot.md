@@ -12,7 +12,7 @@ Papers with real humanoid robot deployment and experiments.
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
-- **Unitree G1:** 131 papers
+- **Unitree G1:** 133 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 30 papers
 - **iCub:** 1 papers
@@ -21,11 +21,64 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.46645)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Ziming Wang, Wei Sui, Chuanchen Luo, Yuxi Liu, Lijun Han, Shixiang Tang et al. (12 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions often leads to compromise solutions, where compatible motions are learned effectively while motions with conflicting optimization demands remain underfit.
+
+---
+
+## FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.45543)
+- **Project:** [Project page](https://flashmimic.github.io/)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhanxiang Cao, Simiao Wang, Mingrui Yu, Jiaxi Huang, Liangyu Qin, Xiaofan Li et al. (20 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - World Model
+  - Domain Randomization
+  - Humanoid
+  - Fine-tuning
+  - Locomotion
+
+### Summary
+
+Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy.
+
+---
+
 ## Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
 - **Project:** [Project page](https://biham2027.github.io/)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -49,7 +102,7 @@ General-terrain humanoid locomotion requires coordinated control to accommodate 
 ## Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44425)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -75,14 +128,17 @@ World--action models (WAMs) guide robot control by jointly predicting visual dyn
 
 ---
 
-## Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+## 🌟 Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44265)
-- **Code checked:** 2026-12-29
+- **Project:** [Project page](https://gamma0-robotics.github.io/)
+- **Repository:** [Code](https://github.com/Gamma-Robot/Gamma-Zero)
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Detected 26 source files; examples: benchmark/humanoidarena/catalog.py, benchmark/humanoidarena/observation.py, benchmark/humanoidarena/policy.py, benchmark/humanoidarena/run_eval.py, benchmark/humanoidarena/server.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -105,7 +161,7 @@ Humanoid whole-body loco-manipulation requires continuous coordination between h
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -134,7 +190,7 @@ Deploying humanoids safely in warehouses requires digital twins with accurate ap
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -164,7 +220,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -192,7 +248,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -223,7 +279,7 @@ Natural language offers an intuitive interface for controlling humanoid robots, 
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -252,7 +308,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -280,7 +336,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35354)
 - **Project:** [Project page](https://colm-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/CoLM-Humanoid/CoLM)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -309,7 +365,7 @@ Humanoid loco-manipulation requires coordinated whole-body motion that is semant
 ## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35238)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 

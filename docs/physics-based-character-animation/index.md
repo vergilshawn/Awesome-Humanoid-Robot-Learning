@@ -44,7 +44,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35514)
 - **Project:** [Project page](https://simon-agentic-humanoid.github.io/)
 - **Repository:** [Code](https://github.com/amazon-far/SIMON-Agent)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -321,7 +321,7 @@ Humanoid agents in everyday environments are expected to react to diverse cues a
 ## SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.24074)
-- **Code checked:** 2026-11-27
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 

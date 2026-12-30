@@ -1,10 +1,10 @@
 # Locomotion
 
-**339 papers** in this category.
+**344 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (56 papers)
+- [2026-12](/locomotion/2026-12) (61 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,11 +43,140 @@
 
 ## Recent Papers
 
+## OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.46645)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Ziming Wang, Wei Sui, Chuanchen Luo, Yuxi Liu, Lijun Han, Shixiang Tang et al. (12 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions often leads to compromise solutions, where compatible motions are learned effectively while motions with conflicting optimization demands remain underfit.
+
+---
+
+## ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.46631)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xiaozihua Li, Haoze Li, Mingming Zhang, Jun Zhang
+- **Published:** 2026-12
+- **Tags:**
+  - Manipulation
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Humanoid retargeting must preserve object and environment interactions while satisfying geometric constraints and coordinating motion. Laplacian averaging may obscure individual edge errors, while frame-wise methods limit temporal coordination.
+
+---
+
+## Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.46197)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zihao Lian, Junjie Qiao, Chenxu Zhao, Xueguan Song, Ziyun Kan
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - Benchmark
+  - PPO
+  - Locomotion
+
+### Summary
+
+A humanoid can complete a jump without falling yet land before its reference. Early landing can decide whether a robot clears a gap or reaches a target.
+
+---
+
+## EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.45594)
+- **Project:** [Project page](https://mertcookimg.github.io/emolo/)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Masato Kobayashi
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Sim-to-Real
+  - Locomotion
+  - Biped
+  - Walking
+
+### Summary
+
+Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles (Happy, Neutral, and Sad) using a single shared policy.
+
+---
+
+## FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.45543)
+- **Project:** [Project page](https://flashmimic.github.io/)
+- **Code checked:** 2026-12-30
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Zhanxiang Cao, Simiao Wang, Mingrui Yu, Jiaxi Huang, Liangyu Qin, Xiaofan Li et al. (20 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Reinforcement Learning
+  - World Model
+  - Domain Randomization
+  - Humanoid
+  - Fine-tuning
+  - Locomotion
+
+### Summary
+
+Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy.
+
+---
+
 ## Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
 - **Project:** [Project page](https://biham2027.github.io/)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -72,7 +201,7 @@ General-terrain humanoid locomotion requires coordinated control to accommodate 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.43528)
 - **Repository:** [Code](https://github.com/seochan99/RobotEtiquette)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -96,7 +225,7 @@ Language models increasingly plan the actions of robots, including humanoids tha
 ## TurnMimic: Preserving Hand Trajectories During Humanoid Turns
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.43292)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -120,7 +249,7 @@ On a humanoid with a fixed neck, looking sideways turns the shoulders and can pu
 ## AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.42238)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -145,7 +274,7 @@ Humanoid behavior foundation models (BFMs) learn diverse whole-body behaviors th
 ## Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41686)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -170,7 +299,7 @@ Brachiation complements legged locomotion by letting humanoid robots cross obstr
 ## Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40767)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -194,7 +323,7 @@ Service robots are increasingly deployed in human-shared environments to provide
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -220,7 +349,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 ## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39768)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -248,7 +377,7 @@ We present MimicNow, a humanoid motion-tracking framework that trains in 15 minu
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39146)
 - **Project:** [Project page](https://tohoku-neurobotics.github.io/aimp/)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -270,11 +399,11 @@ Diverse locomotion styles help humanoid robots communicate intent and gain socia
 
 ---
 
-## ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers
+## ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.38709)
 - **Project:** [Project page](https://sorenshi.github.io/retone-project-page/)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -286,18 +415,19 @@ Diverse locomotion styles help humanoid robots communicate intent and gain socia
 - **Published:** 2026-12
 - **Tags:**
   - Humanoid
+  - PPO
   - Locomotion
 
 ### Summary
 
-Pretrained humanoid motion trackers run frozen on robots that drift from their training hardware, as when actuators weaken, gains are retuned, payloads change, or delay grows. A fixed gain table cannot serve them all, since weak joints and loads need a stiffer servo whereas delay requires a softer one.
+Pretrained humanoid motion trackers are deployed frozen yet can fail when actuators weaken, drive gains are retuned, payloads are added, or command delay grows. No fixed gain table handles them all: weakened actuators need larger gains, heavy payloads favor stiffer control, and delay limits allowable stiffness.
 
 ---
 
 ## RGBMimic: Direct Humanoid Control from Monocular RGB Video
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37182)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -321,7 +451,7 @@ A single camera could let a performer control a remote humanoid without wearing 
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -347,7 +477,7 @@ We introduce HomeBody, a platform that enables humanoids to perform open-ended t
 ## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35051)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -372,7 +502,7 @@ Rapid advances in physical AI and humanoid robotics are opening new possibilitie
 ## SemMimic: Language as the Reference for Humanoid Control
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34482)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -395,7 +525,7 @@ Natural language lets people direct a humanoid without having to demonstrate how
 ## Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.34182)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -418,131 +548,5 @@ Natural language lets people direct a humanoid without having to demonstrate how
 ### Summary
 
 Wheeled bipedal robots enable more agile and efficient loco-manipulation than purely legged robots. However, due to their inherently unstable dynamics, arm-induced dynamic coupling readily degrades both locomotion tracking accuracy and body stability.
-
----
-
-## What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.33674)
-- **Code checked:** 2026-12-29
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Jiyao Wang, Haozhe Li, Haoyu Ruan, Zhijie Yi, Jinghao Huang, Yanying Zhu et al. (8 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Manipulation
-  - Humanoid
-  - PPO
-  - Locomotion
-
-### Summary
-
-For novices lifting weights, coaching involves both learning how to move and judging whether to continue. Humanoid robots could use their hands to show how far to move and physiological signals to inform advice, yet how novices interpret and use this guidance as exercise demands change remains unclear.
-
----
-
-## PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.32191)
-- **Code checked:** 2026-12-28
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yuzhi Jiang, Yujun Liang, Junhao Li, Zeru Zhao, Aoyang Li, Han Ding et al. (7 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Humanoid
-  - Locomotion
-
-### Summary
-
-Iterative self-augmentation aims to expand a humanoid motion library from existing recordings without new capture, yet two challenges complicate selection and evaluation: synthetic motions must be feasible, challenging, and non-redundant to earn practice time, while extra updates on a fixed library alone continue to improve tracking and confound library growth with continued training. We introduce the Policy-Aware Coverage Expansion Method (PACEM) and evaluate it against a matched-budget continuation control on a simulated Unitree G1.
-
----
-
-## When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.31783)
-- **Code checked:** 2026-12-28
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Yutong Zhang, Alessandro Roncone, Nikolaus Correll
-- **Published:** 2026-12
-- **Tags:**
-  - Locomotion
-  - Manipulation
-  - Humanoid
-
-### Summary
-
-When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy.
-
----
-
-## ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.29589)
-- **Code checked:** 2026-12-26
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Fangcheng Jin, Yuqi Wang, Xiaoze Yuan, Guodong Yang, Zhengtao Zhang, En Li et al. (11 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - World Model
-  - Safety
-  - Simulator
-  - Humanoid
-  - Fine-tuning
-  - Friction
-  - Locomotion
-
-### Summary
-
-World-model humanoid trackers can now train on a single GPU, yet their training transition models rely on privileged simulator states and cannot be applied directly to onboard IMU and encoder logs. We present ShadowMimic, which decouples the privileged training world model from an independently calibrated, frozen proprioceptive predictor reused across two timescales: lightweight online delay compensation and rollout-free fitting of a control-effective actuator surrogate from short onboard logs without motion capture or torque sensors.
-
----
-
-## URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.29055)
-- **Code checked:** 2026-12-26
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Haozhe Jia, Yufan Zhou, Chunlin Peng, Youcheng Fan, Yuan Zhang, Boyu Yue et al. (13 authors)
-- **Published:** 2026-12
-- **Tags:**
-  - Transformer
-  - World Model
-  - Simulator
-  - Humanoid
-  - Locomotion
-
-### Summary
-
-Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning.
 
 ---

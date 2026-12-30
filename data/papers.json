@@ -1,17 +1,257 @@
 [
   {
+    "arxiv_id": "2612.46645",
+    "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
+    "paper_url": "https://arxiv.org/abs/2612.46645",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "14 pages. Accepted to AAAI 2027 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:14.578741+00:00",
+    "authors": [
+      "Ziming Wang",
+      "Wei Sui",
+      "Chuanchen Luo",
+      "Yuxi Liu",
+      "Lijun Han",
+      "Shixiang Tang",
+      "Yonghao He",
+      "Muyi Sun",
+      "Siye Wang",
+      "Huiyuan Fu",
+      "Man Zhang",
+      "Junran Peng"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-29",
+    "abstract": "General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions often leads to compromise solutions, where compatible motions are learned effectively while motions with conflicting optimization demands remain underfit. We identify this failure mode as cross-motion optimization conflict and propose OmniTree, a teacher-student framework that resolves such conflicts through a conflict-driven expert tree. In the teacher phase, OmniTree employs a conflict probe to estimate cross-motion optimization conflicts and recursively grows an expert tree that partitions conflicting motions into optimization-compatible branches. In the student phase, a root-to-leaf curriculum progressively transfers expert knowledge into a single deployable policy. We validate OmniTree on the Unitree G1 humanoid through simulation on more than 20,000 general and challenging motion clips. Experimental results show that our tree-structured teacher achieves near-complete coverage of the training motion repertoire, while our unified student substantially surpasses strong baselines in success rate and tracking fidelity for both seen and unseen challenging motions. We further demonstrate real-world deployment of the unified policy, showcasing its ability to track diverse challenging whole-body motions beyond simulation.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Humanoid",
+      "Locomotion"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.46631",
+    "title": "ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization",
+    "paper_url": "https://arxiv.org/abs/2612.46631",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 5 figures, 4 tables [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:14.658922+00:00",
+    "authors": [
+      "Xiaozihua Li",
+      "Haoze Li",
+      "Mingming Zhang",
+      "Jun Zhang"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-29",
+    "abstract": "Humanoid retargeting must preserve object and environment interactions while satisfying geometric constraints and coordinating motion. Laplacian averaging may obscure individual edge errors, while frame-wise methods limit temporal coordination. We therefore present Edge-based Coordinated Retargeting (ECoRetarget), which directly penalizes relative displacement errors along interaction edges and jointly optimizes robot configurations over overlapping receding horizons. Elastic feasibility restoration handles infeasible initializations; multiplier-guided adaptive horizon expansion revisits earlier frames as needed. On subsets successfully processed by OmniRetarget, ECoRetarget reduces interaction mesh loss by 32.4% on LaFAN1 and 14.3% on OMOMO. Across 4,421 OMOMO sequences, edge-based matching reduces mean wrist position and orientation errors by 8.7% and 17.7% versus Laplacian matching under matched fixed-window settings. With feasible initialization, all 77 LaFAN1 sequences and 92.24% of OMOMO sequences satisfy evaluated constraints throughout. Unitree G1 experiments demonstrate reference motions for reinforcement-learning-based elevated-box jumping and basketball manipulation.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Manipulation",
+      "Humanoid",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.46197",
+    "title": "Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit",
+    "paper_url": "https://arxiv.org/abs/2612.46197",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "8 pages, 5 figures, 3 tables [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:14.770586+00:00",
+    "authors": [
+      "Zihao Lian",
+      "Junjie Qiao",
+      "Chenxu Zhao",
+      "Xueguan Song",
+      "Ziyun Kan"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-29",
+    "abstract": "A humanoid can complete a jump without falling yet land before its reference. Early landing can decide whether a robot clears a gap or reaches a target. We score takeoff, touchdown, airtime, and landing support for flights in the BONES-SEED G1 library. Many references are inconsistent with gravity: their center-of-mass trajectories accelerate downward at a median 0.83 g, so they ask for more airtime than their own takeoff speed allows. On 7,784 such flights, five tracking deployments complete 14% to 35% against reference timing and 33% to 54% against ballistic timing, and the two leading deployments swap order. Much of the launch-speed shortfall lies in the references. When we retime 336 references to their ballistic duration, the executed flights stay close to the originals: against the same ballistic target, completion changes by at most 3 percentage points wherever both runs can be judged. The gain comes mainly from correcting the target, not from new behavior. On a physical G1, median visible airtime stays below the ballistic duration in every tested condition. Benchmarks for dynamic motions should check references against ballistic timing before comparing trackers.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Humanoid",
+      "Benchmark",
+      "PPO",
+      "Locomotion"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.45721",
+    "title": "Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing",
+    "paper_url": "https://arxiv.org/abs/2612.45721",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:14.849162+00:00",
+    "authors": [
+      "Zheng Pan",
+      "Peilin Li",
+      "Xinxiang Huang",
+      "Hao Sun",
+      "Yan Ma",
+      "Liang Yu",
+      "Liang He"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-29",
+    "abstract": "A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front endpoints. During planned stance, a margin incorporating future support correctly ranked 56 of 63 matched pairs of disturbance directions by eventual settling, compared with 48 for instantaneous clearance. Both ranked 62 of 70 pairs correctly for local recovery. In one dance, four of seven corrections sufficed for nominal settling, yet removing the other three led to eight additional failures under disturbance. In another, local changes in timing and posture restored a 270\\,ms single-leg jump. With a 2\\,ms torque delay, the robot settled in only two of four dances tested. These findings distinguish event fidelity from balance over the remaining motion.",
+    "categories": [
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "tags": [
+      "Whole-Body Control",
+      "Humanoid",
+      "PPO",
+      "Loco-Manipulation and Whole-Body Control"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Loco-Manipulation and Whole-Body Control"
+  },
+  {
+    "arxiv_id": "2612.45594",
+    "title": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+    "paper_url": "https://arxiv.org/abs/2612.45594",
+    "project_url": "https://mertcookimg.github.io/emolo/",
+    "repository_url": null,
+    "comments": "7 pages, 7 figures",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:14.931287+00:00",
+    "authors": [
+      "Masato Kobayashi"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-28",
+    "abstract": "Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles (Happy, Neutral, and Sad) using a single shared policy. The policy is trained in simulation with a two-part objective: locomotion terms are inherited from an open-source baseline, while a compact style objective modulates head-pitch posture and motion activity through bounded rewards and a command-dependent gate. Training incorporates sim-to-real considerations such as sensor noise, delay, external pushes, and motor limits, and the controller is exported to ONNX for onboard inference. We evaluate the method in simulation and on hardware under a controlled forward-walking protocol, focusing on trial completion and head-pitch trajectories. The results show successful locomotion with consistent style-dependent head behavior, demonstrating that emotion-inspired expressive modulation can be integrated into a deployable low-cost bipedal controller without multiple policies. Additional material is available at https://mertcookimg.github.io/emolo",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Sim-to-Real",
+      "Locomotion",
+      "Biped",
+      "Walking"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
+    "arxiv_id": "2612.45543",
+    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+    "paper_url": "https://arxiv.org/abs/2612.45543",
+    "project_url": "https://flashmimic.github.io/",
+    "repository_url": null,
+    "comments": "Project page: https://flashmimic.github.io",
+    "code_status": "no_repository",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:15.193082+00:00",
+    "authors": [
+      "Zhanxiang Cao",
+      "Simiao Wang",
+      "Mingrui Yu",
+      "Jiaxi Huang",
+      "Liangyu Qin",
+      "Xiaofan Li",
+      "Tianyue Zhan",
+      "Haoyang Li",
+      "Liyun Yan",
+      "Yang Zhang",
+      "Keqi Zhu",
+      "Yizhi Chen",
+      "Shengcheng Fu",
+      "Chuxuan Huang",
+      "Jiangwei Zhong",
+      "Qiao Sun",
+      "Chen Zhang",
+      "Hanqing Cui",
+      "Yufei Jia",
+      "Yue Gao"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-28",
+    "abstract": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same single-GPU regime. We present FlashMimic, an algorithm-system co-design that pairs a batch-independent residual policy and per-channel distributional value decomposition with single-process dual-stream CUDA graphs and host-pinned zero-copy motion storage. Trained for 1.5 h on one H200 GPU, FlashMimic completes 99.97% of a 129k-clip library fall-free with sub-centimeter local error and 58.9% lower mean root drift than the equal-budget PartyMimic world model; it generalizes to 52 held-out actors (94.13% strict), training-excluded LAFAN1 (62.45% strict), and unseen MotionDecode-228 with the lowest root drift among compared methods. World models retain higher survival on supine floor recovery, while in controlled same-engine experiments our MFRL agent tracked more accurately than our own world-model implementation on flat ground, sharp-edge terrain, multi-contact recovery, and unobservable disturbances. The same framework trains unsharded on consumer GPUs, extends to elevation-aware terrain and a second humanoid morphology, and a hardware-randomized variant runs on a physical Unitree G1 without real-world fine-tuning.",
+    "categories": [
+      "Locomotion"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "World Model",
+      "Domain Randomization",
+      "Humanoid",
+      "Fine-tuning",
+      "Locomotion"
+    ],
+    "real_robot": true,
+    "open_source": false,
+    "platform": "Unitree G1",
+    "summary": "",
+    "primary_category": "Locomotion"
+  },
+  {
     "arxiv_id": "2612.45358",
     "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
     "paper_url": "https://arxiv.org/abs/2612.45358",
-    "project_url": "https://mimicduo.github.io",
+    "project_url": "https://mimicduo.github.io/",
     "repository_url": null,
     "comments": "Project website: https://mimicduo.github.io",
-    "code_status": "unknown",
+    "code_status": "no_repository",
     "code_evidence": [
-      "Project page inspection failed: HTTPError",
-      "Link discovery incomplete; absence of code cannot be confirmed"
+      "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:33.812426+00:00",
+    "code_checked_at": "2026-12-30T15:04:15.333401+00:00",
     "authors": [
       "Yufei Jia",
       "Zhanxiang Cao",
@@ -57,7 +297,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:33.906584+00:00",
+    "code_checked_at": "2026-12-30T15:04:15.463699+00:00",
     "authors": [
       "Yoonyoung Cho",
       "Dongjae Moon",
@@ -90,7 +330,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:34.039594+00:00",
+    "code_checked_at": "2026-12-30T15:04:15.606821+00:00",
     "authors": [
       "Yoontae Cho",
       "Junhyek Han",
@@ -127,7 +367,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:34.166691+00:00",
+    "code_checked_at": "2026-12-30T15:04:15.783175+00:00",
     "authors": [
       "Puyue Wang",
       "Zhiliang Zhu",
@@ -182,7 +422,7 @@
       "README: Code coming soon",
       "Detected 0 source files"
     ],
-    "code_checked_at": "2026-12-29T15:48:34.307913+00:00",
+    "code_checked_at": "2026-12-30T15:04:15.831475+00:00",
     "authors": [
       "Hanjun Kim",
       "Dong-Guw Lee",
@@ -222,7 +462,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:35.681426+00:00",
+    "code_checked_at": "2026-12-30T15:04:17.499364+00:00",
     "authors": [
       "Zhaowei Lu",
       "Ziluo Ding",
@@ -263,66 +503,18 @@
     "primary_category": "Loco-Manipulation and Whole-Body Control"
   },
   {
-    "arxiv_id": "2612.44350",
-    "title": "XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
-    "paper_url": "https://arxiv.org/abs/2612.44350",
-    "project_url": null,
-    "repository_url": null,
-    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
-    "code_status": "not_found",
-    "code_evidence": [
-      "No repository link found in inspected publication/project content"
-    ],
-    "code_checked_at": "2026-12-29T15:48:35.778838+00:00",
-    "authors": [
-      "Guodong Zhang",
-      "Fangyu Sun",
-      "Ao Shen",
-      "Tengyu Hou",
-      "Zhongyuan Liu",
-      "Zhengyuan Xie",
-      "Yilong Chen",
-      "Haonan Li",
-      "Yeyan Zhang",
-      "Siyuan He",
-      "Shoujing Zhu",
-      "Zhihui Peng",
-      "Chengcheng Xu"
-    ],
-    "published": "2026-12",
-    "published_date": "2026-12-28",
-    "abstract": "Adapting a pretrained vision-language-action (VLA) model to a humanoid requires the robot to coordinate its body, identify the requested object, and recover from errors during execution. We present XMan-VLA, a three-stage system for autonomous drink retrieval on the AgiBot X2. First, we align the policy to X2's kinematics using language-conditioned motion data without images. Second, we fine-tune it on robot demonstrations with target-region supervision, action-validity masks, and a kinematic loss. Third, we align action chunks with observation timestamps, incorporate expert corrections through dataset aggregation (DAgger), and train a grasp expert with online reinforcement learning. In X-sim, XMan-VLA with $π_{0.5}$ and ground-truth bounding boxes retrieves the requested drink in 98 of 100 trials, compared with 40 of 100 for direct fine-tuning. Mean completion time on successful trials falls from 24.0 to 12.6 s. To the best of our knowledge, XMan-VLA is the first VLA-based humanoid manipulation system to enter commercial operation at retail kiosks for autonomous drink service. Using online product localization, it operates in more than four cities in China and has fulfilled 98% of more than 10,000 real customer requests without operator intervention.",
-    "categories": [
-      "Manipulation"
-    ],
-    "tags": [
-      "Reinforcement Learning",
-      "Manipulation",
-      "Humanoid",
-      "Language-Conditioned",
-      "Vision-Language",
-      "Fine-tuning",
-      "Dataset",
-      "DAgger"
-    ],
-    "real_robot": false,
-    "open_source": false,
-    "platform": null,
-    "summary": "",
-    "primary_category": "Manipulation"
-  },
-  {
     "arxiv_id": "2612.44265",
     "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
     "paper_url": "https://arxiv.org/abs/2612.44265",
-    "project_url": null,
-    "repository_url": null,
-    "comments": "Tech report, 21 pages [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
-    "code_status": "not_found",
+    "project_url": "https://gamma0-robotics.github.io/",
+    "repository_url": "https://github.com/Gamma-Robot/Gamma-Zero",
+    "comments": "Tech report, 21 pages. Project page: https://gamma0-robotics.github.io/",
+    "code_status": "available",
     "code_evidence": [
-      "No repository link found in inspected publication/project content"
+      "Detected 26 source files; examples: benchmark/humanoidarena/catalog.py, benchmark/humanoidarena/observation.py, benchmark/humanoidarena/policy.py, benchmark/humanoidarena/run_eval.py, benchmark/humanoidarena/server.py",
+      "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-29T15:48:35.835398+00:00",
+    "code_checked_at": "2026-12-30T15:04:17.615278+00:00",
     "authors": [
       "Jiakun Zheng",
       "Zehao Yu",
@@ -346,7 +538,7 @@
       "Loco-Manipulation and Whole-Body Control"
     ],
     "real_robot": true,
-    "open_source": false,
+    "open_source": true,
     "platform": null,
     "summary": "",
     "primary_category": "Loco-Manipulation and Whole-Body Control"
@@ -358,11 +550,11 @@
     "project_url": "https://behavior-humanoid.stanford.edu/",
     "repository_url": null,
     "comments": "60 pages, 17 figures, 15 tables. Project website: http://behavior-humanoid.stanford.edu/",
-    "code_status": "no_repository",
+    "code_status": "unknown",
     "code_evidence": [
-      "No repository link found in inspected publication/project content"
+      "Multiple repository candidates require review: https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid, https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid-Policy"
     ],
-    "code_checked_at": "2026-12-29T15:48:35.913481+00:00",
+    "code_checked_at": "2026-12-30T15:04:19.188319+00:00",
     "authors": [
       "Pengyu Mo",
       "Po-Yun Cheng",
@@ -412,6 +604,55 @@
     "primary_category": "Loco-Manipulation and Whole-Body Control"
   },
   {
+    "arxiv_id": "2612.44350",
+    "title": "XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
+    "paper_url": "https://arxiv.org/abs/2612.44350",
+    "project_url": null,
+    "repository_url": null,
+    "comments": "[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]",
+    "code_status": "not_found",
+    "code_evidence": [
+      "No repository link found in inspected publication/project content"
+    ],
+    "code_checked_at": "2026-12-30T15:04:19.640998+00:00",
+    "authors": [
+      "Guodong Zhang",
+      "Fangyu Sun",
+      "Ao Shen",
+      "Tengyu Hou",
+      "Zhongyuan Liu",
+      "Zhengyuan Xie",
+      "Yilong Chen",
+      "Haonan Li",
+      "Yeyan Zhang",
+      "Siyuan He",
+      "Shoujing Zhu",
+      "Zhihui Peng",
+      "Chengcheng Xu"
+    ],
+    "published": "2026-12",
+    "published_date": "2026-12-28",
+    "abstract": "Adapting a pretrained vision-language-action (VLA) model to a humanoid requires the robot to coordinate its body, identify the requested object, and recover from errors during execution. We present XMan-VLA, a three-stage system for autonomous drink retrieval on the AgiBot X2. First, we align the policy to X2's kinematics using language-conditioned motion data without images. Second, we fine-tune it on robot demonstrations with target-region supervision, action-validity masks, and a kinematic loss. Third, we align action chunks with observation timestamps, incorporate expert corrections through dataset aggregation (DAgger), and train a grasp expert with online reinforcement learning. In X-sim, XMan-VLA with $π_{0.5}$ and ground-truth bounding boxes retrieves the requested drink in 98 of 100 trials, compared with 40 of 100 for direct fine-tuning. Mean completion time on successful trials falls from 24.0 to 12.6 s. To the best of our knowledge, XMan-VLA is the first VLA-based humanoid manipulation system to enter commercial operation at retail kiosks for autonomous drink service. Using online product localization, it operates in more than four cities in China and has fulfilled 98% of more than 10,000 real customer requests without operator intervention.",
+    "categories": [
+      "Manipulation"
+    ],
+    "tags": [
+      "Reinforcement Learning",
+      "Manipulation",
+      "Humanoid",
+      "Language-Conditioned",
+      "Vision-Language",
+      "Fine-tuning",
+      "Dataset",
+      "DAgger"
+    ],
+    "real_robot": false,
+    "open_source": false,
+    "platform": null,
+    "summary": "",
+    "primary_category": "Manipulation"
+  },
+  {
     "arxiv_id": "2612.43538",
     "title": "Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies",
     "paper_url": "https://arxiv.org/abs/2612.43538",
@@ -422,7 +663,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:36.170451+00:00",
+    "code_checked_at": "2026-12-30T15:04:19.726998+00:00",
     "authors": [
       "Filippo Luca Ferretti",
       "Fabio Bergonti",
@@ -463,7 +704,7 @@
       "Detected 20 source files; examples: src/analyze.py, src/figures.py, src/first.py, src/labels.py, src/overview.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-29T15:48:36.237374+00:00",
+    "code_checked_at": "2026-12-30T15:04:19.805042+00:00",
     "authors": [
       "Huichan Seo"
     ],
@@ -494,7 +735,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.299222+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.130666+00:00",
     "authors": [
       "Mingyu Ma",
       "Zejian Kang",
@@ -533,7 +774,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.358481+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.223634+00:00",
     "authors": [
       "Yan Gong",
       "Zheng Chu",
@@ -571,7 +812,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.514114+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.270878+00:00",
     "authors": [
       "Hongming Chen",
       "Yudong Fan",
@@ -630,7 +871,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.609926+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.445936+00:00",
     "authors": [
       "Chao Yang",
       "Yiqing Sun",
@@ -669,7 +910,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.694993+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.493605+00:00",
     "authors": [
       "Lingjun Zhao",
       "Yanwei Du",
@@ -710,7 +951,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.771298+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.551939+00:00",
     "authors": [
       "Yuebo Tan",
       "Chuang Cheng",
@@ -751,7 +992,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.883045+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.634713+00:00",
     "authors": [
       "Wenxuan Ma",
       "Jens Beißwenger",
@@ -787,10 +1028,10 @@
     "comments": "32 pages. Project page https://forgeai-robotics.github.io/YanLing/ . Code https://github.com/ForgeAI-Robotics/YanLing",
     "code_status": "available",
     "code_evidence": [
-      "Detected 262 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py",
+      "Detected 267 source files; examples: DataAugment/approach.py, DataAugment/balance.py, DataAugment/contact_steps.py, DataAugment/coverage.py, DataAugment/fixed_layout.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-29T15:48:37.996255+00:00",
+    "code_checked_at": "2026-12-30T15:04:21.682096+00:00",
     "authors": [
       "Minghua Liu",
       "Bingqing Zhao",
@@ -830,7 +1071,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.264271+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.253825+00:00",
     "authors": [
       "Haoyin Fan",
       "Yifan Zhang",
@@ -898,7 +1139,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.359069+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.400437+00:00",
     "authors": [
       "Michael Danner",
       "Jan Weber",
@@ -934,7 +1175,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.412837+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.447404+00:00",
     "authors": [
       "Ming Yang",
       "Lulu Tang",
@@ -952,7 +1193,7 @@
     ],
     "published": "2026-12",
     "published_date": "2026-12-24",
-    "abstract": "Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks. We propose Hi-H2H, a framework that introduces task-oriented human data as an intermediate training stage between policy pretraining and real-robot post-training. We build a wearable system to synchronously capture egocentric video, whole-body motion, and hand motion during task execution, without requiring a physical robot. We further investigate three motion-supervision interfaces: human-space poses, robot-space joint targets, and simulation-based controller tracking. Our results show that robot-space joint supervision improves motion prediction over human-space poses. Across two policy backbones and five long-horizon tasks, Hi-H2H achieves success rates of \\textbf{84\\%} with GR00T and 76\\% with FasterWAM, matching robot-only training while reducing real-robot demonstration time by up to 66.7\\%.",
+    "abstract": "Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. Human demonstrations offer an alternative, but effective transfer depends on visual and motion relevance to target tasks. We propose Hi-H2H, a framework that introduces task-oriented human-motion mid-training between policy pretraining and real-robot post-training. A wearable system synchronously captures egocentric video, whole-body motion, and hand motion during task execution without requiring a robot. We compare five supervision schemes spanning human-space poses, robot-space joint targets, and simulation-based controller tracking. Robot-space joint supervision improves post-training motion prediction over human-space alternatives. Our data relevance analysis further shows that demonstrations matching both the visual context and motion of target tasks yield better downstream performance. Across five long-horizon loco-manipulation tasks, Hi-H2H uses 25 hours of human data and two hours of robot demonstrations to raise real-world mean success from 50\\% to 84\\% with GR00T and from 34\\% to 76\\% with FasterWAM. These results match the observed mean success of robot-only training with six and four hours of demonstrations, reducing real-robot demonstration time by 66.7\\% and 50\\%, respectively. Our findings support task-relevant, robot-aligned human motion as effective supervision for data-efficient humanoid learning.",
     "categories": [
       "Human Motion Analysis and Synthesis",
       "Loco-Manipulation and Whole-Body Control",
@@ -961,8 +1202,10 @@
     "tags": [
       "Teleoperation",
       "Manipulation",
+      "Human Demonstration",
       "Humanoid",
       "Motion Prediction",
+      "PPO",
       "Human Motion Analysis and Synthesis",
       "Loco-Manipulation and Whole-Body Control"
     ],
@@ -983,7 +1226,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.493378+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.526448+00:00",
     "authors": [
       "Jingze Zhang",
       "Ziyu Meng",
@@ -1027,7 +1270,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.548738+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.573773+00:00",
     "authors": [
       "Xinyuan Liu",
       "Ransalu Senanayake"
@@ -1062,7 +1305,7 @@
       "Detected 13 source files; examples: scripts/run_controller.py, src/controller/tracker.py, src/controller/tracking_video.py, src/controller/unisupermimic/rl/algos/supermimic/geometry.py, src/controller/unisupermimic/rl/algos/supermimic/networks.py",
       "Completeness, dependencies, training assets and reproducibility have not been verified"
     ],
-    "code_checked_at": "2026-12-29T15:48:39.633221+00:00",
+    "code_checked_at": "2026-12-30T15:04:23.652764+00:00",
     "authors": [
       "Jinyi Sun",
       "Zuxing Lu",
@@ -1106,7 +1349,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:40.863688+00:00",
+    "code_checked_at": "2026-12-30T15:04:25.335802+00:00",
     "authors": [
       "Yen-Jen Wang",
       "Shuying Deng",
@@ -1146,7 +1389,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:40.943130+00:00",
+    "code_checked_at": "2026-12-30T15:04:25.382110+00:00",
     "authors": [
       "Zeru Zhao",
       "Junhao Li",
@@ -1187,7 +1430,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:41.054917+00:00",
+    "code_checked_at": "2026-12-30T15:04:25.426323+00:00",
     "authors": [
       "Irfan Tito Kurniawan",
       "Guanda Li",
@@ -1223,7 +1466,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:41.331805+00:00",
+    "code_checked_at": "2026-12-30T15:04:25.688727+00:00",
     "authors": [
       "Niraj Pudasaini",
       "Nikolaus Correll"
@@ -1249,7 +1492,7 @@
   },
   {
     "arxiv_id": "2612.38709",
-    "title": "ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers",
+    "title": "ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker",
     "paper_url": "https://arxiv.org/abs/2612.38709",
     "project_url": "https://sorenshi.github.io/retone-project-page/",
     "repository_url": null,
@@ -1258,7 +1501,7 @@
     "code_evidence": [
       "Publication/project page: Code  (coming soon"
     ],
-    "code_checked_at": "2026-12-29T15:48:41.406601+00:00",
+    "code_checked_at": "2026-12-30T15:04:25.733271+00:00",
     "authors": [
       "Junyu Shi",
       "Yong Sun",
@@ -1268,12 +1511,13 @@
     ],
     "published": "2026-12",
     "published_date": "2026-12-23",
-    "abstract": "Pretrained humanoid motion trackers run frozen on robots that drift from their training hardware, as when actuators weaken, gains are retuned, payloads change, or delay grows. A fixed gain table cannot serve them all, since weak joints and loads need a stiffer servo whereas delay requires a softer one. Held over each control period, a target or torque residual shifts only the torque offset and cannot restore the inner-loop stiffness and damping. Adapting the servo itself cannot simply restore nominal impedance: the adapter must choose each joint's desired impedance before commanding it through the changed hardware, since capping the command for delay leaves a weakened joint too soft. Moreover, exact compensation erases the kinematic evidence of the change from subsequent motion. We present ReTone, which separates impedance choice from hardware compensation without altering targets, using a tone layer to raise desired gains when a momentum residual rises. A recurrent restoration network then converts these desired gains into gain and feed-forward commands by imitating a privileged teacher that caps desired impedance before compensating hardware, using command-referenced signals and per-joint memory to persist once motion recovers. Across five trackers on BodyShift (15,238 scenarios each), ReTone averages 79.6% success, outperforms original gains (56.9%), tuned fixed gains (71.2%), and policy-rate residual adapters, and cuts jerk by 45.3% versus tuned gains. Experiments on a Unitree G1 and an AgiBot X2 Ultra demonstrate real-robot feasibility across payloads, lowered gains, delay, and emulated weakness. Project page: sorenshi.github.io/retone-project-page/.",
+    "abstract": "Pretrained humanoid motion trackers are deployed frozen yet can fail when actuators weaken, drive gains are retuned, payloads are added, or command delay grows. No fixed gain table handles them all: weakened actuators need larger gains, heavy payloads favor stiffer control, and delay limits allowable stiffness. At 50,Hz, a held target or torque residual shifts only the torque offset, leaving the inner servo's unsaturated stiffness and damping unchanged. We present ReTone, a plug-in joint-impedance adapter that lets one frozen tracker handle all these different, even opposing, variations without altering its weights, observations, or targets. ReTone separates desired-impedance choice from hardware compensation: a tone layer raises desired gains when a momentum observer detects unexplained effort, and a recurrent network outputs gain and feed-forward commands. Distilled from a privileged teacher that caps desired stiffness for delay before compensating hardware, the network uses command-referenced telemetry and per-joint memory to sustain compensation even after tracking recovers. Across five trackers on BodyShift (15,238 scenarios each), ReTone averages 79.6% success (vs. 56.9% for original and 71.2% for tuned fixed gains), outperforms 50,Hz residual adapters, and cuts jerk by 45.3% versus tuned gains. Experiments on a Unitree G1 and an AgiBot X2 Ultra show real-robot feasibility across payloads, lowered gains, delay, and actuator weakening. Project page: sorenshi.github.io/retone-project-page/.",
     "categories": [
       "Locomotion"
     ],
     "tags": [
       "Humanoid",
+      "PPO",
       "Locomotion"
     ],
     "real_robot": false,
@@ -1293,7 +1537,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:41.754538+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.023995+00:00",
     "authors": [
       "Hojune Kim",
       "Vishal Subbiah",
@@ -1337,7 +1581,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.169692+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.448052+00:00",
     "authors": [
       "Bowen Li",
       "Ziyong Ma",
@@ -1392,7 +1636,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.233943+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.530331+00:00",
     "authors": [
       "Zejian Kang",
       "Xiangbo Wang",
@@ -1426,7 +1670,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.322466+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.609429+00:00",
     "authors": [
       "Tianjiao Liang",
       "Yu Huang",
@@ -1473,7 +1717,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.391829+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.664995+00:00",
     "authors": [
       "Daesol Cho",
       "Wontaek Kim",
@@ -1521,7 +1765,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.654697+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.853022+00:00",
     "authors": [
       "Gio Huh",
       "Cayden Gu",
@@ -1559,7 +1803,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.723222+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.900586+00:00",
     "authors": [
       "Georgia Kouvoutsakis",
       "Caio Mucchiani",
@@ -1595,7 +1839,7 @@
     "code_evidence": [
       "Repository inspection failed (404); API and public page unavailable"
     ],
-    "code_checked_at": "2026-12-29T15:48:42.778008+00:00",
+    "code_checked_at": "2026-12-30T15:04:26.946541+00:00",
     "authors": [
       "Runpei Dong",
       "Xialin He",
@@ -1640,7 +1884,7 @@
     "code_evidence": [
       "No implementation files detected (documentation/assets only); review required"
     ],
-    "code_checked_at": "2026-12-29T15:48:43.418124+00:00",
+    "code_checked_at": "2026-12-30T15:04:27.817814+00:00",
     "authors": [
       "Han Jiang",
       "Siheng Zhao",
@@ -1681,7 +1925,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:44.710794+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.337287+00:00",
     "authors": [
       "Shihe Zhou",
       "Yichao Zhong",
@@ -1728,7 +1972,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:44.798957+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.385055+00:00",
     "authors": [
       "Xinyuan Lv",
       "Zhen Zhao",
@@ -1770,7 +2014,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:45.010231+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.551087+00:00",
     "authors": [
       "Jun Xue",
       "Wei Zhang"
@@ -1812,7 +2056,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:45.059849+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.628113+00:00",
     "authors": [
       "Sihoo Yoon",
       "Kanghyeok Yang",
@@ -1848,7 +2092,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:45.135831+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.673996+00:00",
     "authors": [
       "Zehui Zhao",
       "Jiajun Hu",
@@ -1899,7 +2143,7 @@
       "README: Training Code (Coming Soon",
       "Detected 73 source files"
     ],
-    "code_checked_at": "2026-12-29T15:48:45.209714+00:00",
+    "code_checked_at": "2026-12-30T15:04:29.723033+00:00",
     "authors": [
       "Yi Lu",
       "Tianyu Xiong",
@@ -1940,7 +2184,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:46.406443+00:00",
+    "code_checked_at": "2026-12-30T15:04:31.256567+00:00",
     "authors": [
       "Zejian Kang",
       "Kai Zheng",
@@ -1973,7 +2217,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-12-29T15:48:46.467568+00:00",
+    "code_checked_at": "2026-12-30T15:04:31.305118+00:00",
     "authors": [
       "Runze Zheng",
       "Wei Zhu",
@@ -10424,7 +10668,7 @@
     "code_evidence": [
       "Publication/project page: Code (coming soon"
     ],
-    "code_checked_at": "2026-11-27T17:20:58.179861+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.503992+00:00",
     "authors": [
       "Qianzhong Chen",
       "Muyuan Lin",
@@ -10472,7 +10716,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:20:58.305141+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.683115+00:00",
     "authors": [
       "Lequn Fu",
       "Yufeng Hu",
@@ -10514,7 +10758,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:20:58.405366+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.797858+00:00",
     "authors": [
       "Zejian Kang",
       "Yeqiang Wang",
@@ -36576,7 +36820,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-26T17:39:50.022613+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.331470+00:00",
     "authors": [],
     "published": "2025-10",
     "published_date": "2025-10-01",
@@ -36606,7 +36850,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-26T17:39:50.151641+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.458566+00:00",
     "authors": [],
     "published": "2025-10",
     "published_date": "2025-10-01",
@@ -36697,7 +36941,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.104068+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.843335+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -36729,7 +36973,7 @@
       "Project page has insufficient readable content; may require JavaScript",
       "Link discovery incomplete; absence of code cannot be confirmed"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.194214+00:00",
+    "code_checked_at": "2026-12-30T15:04:33.953037+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -36912,7 +37156,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.288498+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.118781+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -36943,7 +37187,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.358094+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.164212+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37004,7 +37248,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.397515+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.272750+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37091,7 +37335,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.444444+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.319788+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37120,7 +37364,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.497472+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.364317+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37149,7 +37393,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.543531+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.471552+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37178,7 +37422,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.583802+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.581378+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37207,7 +37451,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.633010+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.627071+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37236,7 +37480,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.739576+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.736598+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37265,7 +37509,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.788272+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.783660+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37326,7 +37570,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.835451+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.892449+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37354,7 +37598,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.880149+00:00",
+    "code_checked_at": "2026-12-30T15:04:34.948949+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37384,7 +37628,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:00.921709+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.064065+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37413,7 +37657,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.013268+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.112672+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37442,7 +37686,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.077227+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.368483+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37500,7 +37744,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.125189+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.474016+00:00",
     "authors": [],
     "published": "2025-09",
     "published_date": "2025-09-01",
@@ -37558,7 +37802,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.177216+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.517896+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37587,7 +37831,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.220067+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.634438+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37617,7 +37861,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.270116+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.678856+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37648,7 +37892,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.334213+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.722775+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37678,7 +37922,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.386915+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.830423+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37738,7 +37982,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.430759+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.940191+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",
@@ -37826,7 +38070,7 @@
     "code_evidence": [
       "No repository link found in inspected publication/project content"
     ],
-    "code_checked_at": "2026-11-27T17:21:01.477428+00:00",
+    "code_checked_at": "2026-12-30T15:04:35.985375+00:00",
     "authors": [],
     "published": "2025-08",
     "published_date": "2025-08-01",

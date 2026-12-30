@@ -34,7 +34,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44446)
 - **Project:** [Project page](https://humanoid-fdm.github.io/)
 - **Repository:** [Code](https://github.com/humanoid-fdm/humanoid-fdm)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -63,7 +63,7 @@ Safe humanoid navigation on stairs and cluttered terrain requires anticipating h
 ## Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.35882)
-- **Code checked:** 2026-12-29
+- **Code checked:** 2026-12-30
 
 <details><summary>Code verification details / 核验依据</summary>
 
