@@ -34,7 +34,7 @@
 ## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40758)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 

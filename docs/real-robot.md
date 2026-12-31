@@ -12,7 +12,7 @@ Papers with real humanoid robot deployment and experiments.
 - **HRP:** 1 papers
 - **NAO:** 1 papers
 - **UBTECH:** 1 papers
-- **Unitree G1:** 133 papers
+- **Unitree G1:** 134 papers
 - **Unitree H1:** 2 papers
 - **Unknown Platform:** 30 papers
 - **iCub:** 1 papers
@@ -21,10 +21,41 @@ Papers with real humanoid robot deployment and experiments.
 
 ## All Real Robot Papers
 
+## AnthroVLA: Towards Human-Like Whole-Body Intelligence
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.49157)
+- **Project:** [Project page](https://galaxygeneralrobotics.github.io/anthrovla/)
+- **Code checked:** 2026-12-31
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu et al. (14 authors)
+- **Published:** 2026-12
+- **Real Robot:** ✅ — Unitree G1
+- **Tags:**
+  - Teleoperation
+  - Locomotion
+  - Manipulation
+  - Human Demonstration
+  - Real Robot
+  - Humanoid
+  - Walking
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously.
+
+---
+
 ## OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.46645)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -49,7 +80,7 @@ General-purpose humanoid robots require motion-tracking policies capable of exec
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45543)
 - **Project:** [Project page](https://flashmimic.github.io/)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -78,7 +109,7 @@ Generalist humanoid whole-body tracking seeks one onboard controller for hundred
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
 - **Project:** [Project page](https://biham2027.github.io/)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -102,7 +133,7 @@ General-terrain humanoid locomotion requires coordinated control to accommodate 
 ## Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44425)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -133,7 +164,7 @@ World--action models (WAMs) guide robot control by jointly predicting visual dyn
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44265)
 - **Project:** [Project page](https://gamma0-robotics.github.io/)
 - **Repository:** [Code](https://github.com/Gamma-Robot/Gamma-Zero)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -161,7 +192,7 @@ Humanoid whole-body loco-manipulation requires continuous coordination between h
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -190,7 +221,7 @@ Deploying humanoids safely in warehouses requires digital twins with accurate ap
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -220,7 +251,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -248,7 +279,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -279,7 +310,7 @@ Natural language offers an intuitive interface for controlling humanoid robots, 
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -308,7 +339,7 @@ While large language model (LLM)-based coding agents show promise in robotic man
 ## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1820,7 +1851,7 @@ As humanoid robots increasingly enter real-world environments, recovering their 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.26596)
 - **Project:** [Project page](https://kl-research.github.io/pgx/)
-- **Code checked:** 2026-11-28
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 

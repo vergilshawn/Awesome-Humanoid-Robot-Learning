@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**68 papers** in this category.
+**69 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (18 papers)
+- [2026-12](/simulation-benchmark/2026-12) (19 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,11 +29,42 @@
 
 ## Recent Papers
 
+## 🌟 OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.47947)
+- **Project:** [Project page](https://fortuneailab.com/blog/openmotion/)
+- **Repository:** [Code](https://github.com/Philip-Niu/OpenMotion)
+- **Code checked:** 2026-12-31
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- Detected 243 source files; examples: benchmarks/six_tasks/reproduce.py, examples/general/contributor_roundtrip/plugin.py, examples/general/score_common_trace.py, examples/general/task_contribution/corridor_hold_controller.py, examples/general/task_contribution/corridor_task.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
+
+</details>
+
+- **Authors:** Philip Niu, Xiaofeng Han, Sylvie Pan, Yang Wang
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Biped
+  - Walking
+  - Benchmark
+  - PPO
+  - Simulation Benchmark
+  - Locomotion
+
+### Summary
+
+Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success.
+
+---
+
 ## MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45358)
 - **Project:** [Project page](https://mimicduo.github.io/)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -62,7 +93,7 @@ Training one whole-body humanoid tracking policy on a hundred thousand motions i
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -90,7 +121,7 @@ Deploying humanoids safely in warehouses requires digital twins with accurate ap
 ## Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37604)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -572,29 +603,5 @@ In the same scene and under the same command, serving different users often requ
 ### Summary
 
 Zeroth-order reinforcement learning methods such as PPO treat the simulator as a black box and require hours to days of compute for whole-body robot control, while existing first-order methods fail on contact-rich dynamics due to exploding gradients and slow differentiable simulators. We introduce NablaPO ($\nabla$PO), a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, our GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.
-
----
-
-## Who and Where Am I? Embodied Cognition-Aware Humanoid Agents
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.37012)
-- **Project:** [Project page](https://embodiedhuman.github.io/)
-- **Code checked:** 2026-12-06
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Fan Lu, Wentao Zhu, Kwan-Yee Lin, Wayne Wu, Yizhou Wang, Guang Chen
-- **Published:** 2026-11
-- **Tags:**
-  - Humanoid
-  - Simulation Benchmark
-
-### Summary
-
-The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize either high-level reasoning or repeated low-level motion execution.
 
 ---

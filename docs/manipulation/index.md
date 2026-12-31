@@ -40,7 +40,7 @@
 ## XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44350)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -71,7 +71,7 @@ Adapting a pretrained vision-language-action (VLA) model to a humanoid requires 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41243)
 - **Project:** [Project page](https://forgeai-robotics.github.io/YanLing/)
 - **Repository:** [Code](https://github.com/ForgeAI-Robotics/YanLing)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -98,7 +98,7 @@ YanLing turns language requests and human demonstrations into whole-body humanoi
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.37691)
 - **Project:** [Project page](https://hojjunekim.github.io/kit/)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 

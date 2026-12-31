@@ -291,15 +291,17 @@ Humanoid motion generation must accommodate evolving task requirements, where lo
 
 ---
 
-## MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers
+## 🌟 MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.26218)
 - **Project:** [Project page](https://binlee26.github.io/MixReact_Page/)
-- **Code checked:** 2026-11-28
+- **Repository:** [Code](https://github.com/BinLee26/MixReact_Official)
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Publication/project page: code will be released
+- Detected 28 source files; examples: mixreact/common.py, mixreact/conditioning.py, mixreact/configuration.py, mixreact/controller.py, mixreact/data.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 

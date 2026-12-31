@@ -34,7 +34,7 @@
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44446)
 - **Project:** [Project page](https://humanoid-fdm.github.io/)
 - **Repository:** [Code](https://github.com/humanoid-fdm/humanoid-fdm)
-- **Code checked:** 2026-12-30
+- **Code checked:** 2026-12-31
 
 <details><summary>Code verification details / 核验依据</summary>
 
