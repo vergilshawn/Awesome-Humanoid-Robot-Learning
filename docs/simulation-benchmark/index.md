@@ -1,10 +1,10 @@
 # Simulation Benchmark
 
-**69 papers** in this category.
+**70 papers** in this category.
 
 ## Months
 
-- [2026-12](/simulation-benchmark/2026-12) (19 papers)
+- [2026-12](/simulation-benchmark/2026-12) (20 papers)
 - [2026-11](/simulation-benchmark/2026-11) (6 papers)
 - [2026-10](/simulation-benchmark/2026-10) (7 papers)
 - [2026-09](/simulation-benchmark/2026-09) (5 papers)
@@ -29,34 +29,56 @@
 
 ## Recent Papers
 
-## 🌟 OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers
+## 🌟 Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most
 
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.47947)
-- **Project:** [Project page](https://fortuneailab.com/blog/openmotion/)
-- **Repository:** [Code](https://github.com/Philip-Niu/OpenMotion)
-- **Code checked:** 2026-12-31
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.50477)
+- **Repository:** [Code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection)
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- Detected 243 source files; examples: benchmarks/six_tasks/reproduce.py, examples/general/contributor_roundtrip/plugin.py, examples/general/score_common_trace.py, examples/general/task_contribution/corridor_hold_controller.py, examples/general/task_contribution/corridor_task.py
+- Detected 33 source files; examples: analyze_branch.py, analyze_touchsel.py, build_scene.py, check_scene.py, gen_grasp_data.py
 - Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
-- **Authors:** Philip Niu, Xiaofeng Han, Sylvie Pan, Yang Wang
+- **Authors:** Naoshi Nishihashi
 - **Published:** 2026-12
 - **Tags:**
-  - Reinforcement Learning
-  - Biped
-  - Walking
-  - Benchmark
-  - PPO
+  - MuJoCo
+  - Humanoid
   - Simulation Benchmark
-  - Locomotion
 
 ### Summary
 
-Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success.
+Small parts on a shelf are often only partly visible, because the shelf board above hides their back from the robot's head camera. Yet the section that the robot can grasp may be in the hidden part.
+
+---
+
+## Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.50307)
+- **Code checked:** 2027-01-01
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Yuzhe Gu, Reva Agarwal, Andrew Tao, Benjamin Irving, Xiaoliang "David'' Wei, Yi Zhang
+- **Published:** 2026-12
+- **Tags:**
+  - Whole-Body Control
+  - Humanoid
+  - Vision-Language
+  - Benchmark
+  - Simulation Benchmark
+  - Loco-Manipulation and Whole-Body Control
+
+### Summary
+
+Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have.
 
 ---
 
@@ -64,7 +86,7 @@ Choosing a controller for a legged robot requires knowing how it performs on the
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45358)
 - **Project:** [Project page](https://mimicduo.github.io/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -93,7 +115,7 @@ Training one whole-body humanoid tracking policy on a hundred thousand motions i
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -570,38 +592,5 @@ Natural-language instructions for robot manipulation can vary in behavioral spec
 ### Summary
 
 In the same scene and under the same command, serving different users often requires different physical behaviors in both final outcomes and execution processes, yet embodied benchmarks largely assume user invariance and only score generic completion of a single canonical goal. We introduce PersonaRobotBench, a benchmark for personalized robot execution that pairs 1,000 shared user profiles (20 MatrAIx background-and-habit attributes and multi-session HRI histories) with 100 daily tasks and 217 fixed-scene counterfactual personas on a Unitree G1 humanoid in NVIDIA Isaac Sim across five outcome-and-process criteria.
-
----
-
-## 🌟 $\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2611.39503)
-- **Project:** [Project page](https://sailab.ai/nablapo/)
-- **Repository:** [Code](https://github.com/sailab-ai/NablaPO)
-- **Code checked:** 2026-12-08
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- Detected 115 source files; examples: baselines/ppo.py, baselines/shac.py, src/nablapo/cli/eval.py, src/nablapo/cli/export.py, src/nablapo/cli/setup_warp.py
-- Completeness, dependencies, training assets and reproducibility have not been verified
-
-</details>
-
-- **Authors:** Weyl Lu, Gao Zhu, Weijie Lai, Zaishuo Xia, Yubei Chen
-- **Published:** 2026-11
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Reinforcement Learning
-  - Simulator
-  - MuJoCo
-  - Humanoid
-  - Fine-tuning
-  - Benchmark
-  - PPO
-  - Simulation Benchmark
-
-### Summary
-
-Zeroth-order reinforcement learning methods such as PPO treat the simulator as a black box and require hours to days of compute for whole-body robot control, while existing first-order methods fail on contact-rich dynamics due to exploding gradients and slow differentiable simulators. We introduce NablaPO ($\nabla$PO), a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, our GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.
 
 ---

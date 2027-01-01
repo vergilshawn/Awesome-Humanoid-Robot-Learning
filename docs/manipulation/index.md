@@ -37,10 +37,10 @@
 
 ## Recent Papers
 
-## XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
+## XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44350)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -71,7 +71,7 @@ Adapting a pretrained vision-language-action (VLA) model to a humanoid requires 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41243)
 - **Project:** [Project page](https://forgeai-robotics.github.io/YanLing/)
 - **Repository:** [Code](https://github.com/ForgeAI-Robotics/YanLing)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 

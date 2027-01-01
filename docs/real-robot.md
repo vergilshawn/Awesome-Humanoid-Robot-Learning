@@ -25,7 +25,7 @@ Papers with real humanoid robot deployment and experiments.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.49157)
 - **Project:** [Project page](https://galaxygeneralrobotics.github.io/anthrovla/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -55,7 +55,7 @@ Humanoid loco-manipulation systems have steadily improved in task success, yet o
 ## OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.46645)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -80,7 +80,7 @@ General-purpose humanoid robots require motion-tracking policies capable of exec
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45543)
 - **Project:** [Project page](https://flashmimic.github.io/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -109,7 +109,7 @@ Generalist humanoid whole-body tracking seeks one onboard controller for hundred
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
 - **Project:** [Project page](https://biham2027.github.io/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -133,7 +133,7 @@ General-terrain humanoid locomotion requires coordinated control to accommodate 
 ## Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44425)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -164,7 +164,7 @@ World--action models (WAMs) guide robot control by jointly predicting visual dyn
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.44265)
 - **Project:** [Project page](https://gamma0-robotics.github.io/)
 - **Repository:** [Code](https://github.com/Gamma-Robot/Gamma-Zero)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -192,7 +192,7 @@ Humanoid whole-body loco-manipulation requires continuous coordination between h
 ## WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41737)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -221,7 +221,7 @@ Deploying humanoids safely in warehouses requires digital twins with accurate ap
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41209)
 - **Project:** [Project page](https://engineai-robotics.github.io/Awaken/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -251,7 +251,7 @@ Humanoids must coordinate locomotion, balance, and object manipulation throughou
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -279,7 +279,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39819)
 - **Project:** [Project page](https://rcl-robotics.github.io/ssparc-project/)
 - **Repository:** [Code](https://github.com/Ce1estia1/SSPARC_Pub)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1769,7 +1769,7 @@ World Action Models anticipate visual outcomes to guide robot actions, yet human
 ## Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.27845)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -1791,14 +1791,16 @@ Humanoid robots can reduce personnel exposure in electrical switching, but safe 
 
 ---
 
-## Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking
+## 🌟 Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.27648)
-- **Code checked:** 2026-11-29
+- **Repository:** [Code](https://github.com/XZDang13/trustmimic)
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
-- No repository link found in inspected publication/project content
+- Detected 12 source files; examples: runs/combo/compare.py, runs/combo/compare_eval.py, runs/combo/plot_curves.py, runs/full/compare.py, scripts/benchmark.py
+- Completeness, dependencies, training assets and reproducibility have not been verified
 
 </details>
 
@@ -1820,7 +1822,7 @@ Training a humanoid motion tracker by backpropagating imagined returns through a
 ## HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.27181)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 

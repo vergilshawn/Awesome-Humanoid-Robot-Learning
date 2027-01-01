@@ -34,7 +34,7 @@
 ## Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40758)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -118,7 +118,7 @@ Monocular motion capture recovers 3D human movement from video, providing whole-
 ## HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2611.27181)
-- **Code checked:** 2026-11-29
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 

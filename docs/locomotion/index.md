@@ -1,10 +1,10 @@
 # Locomotion
 
-**345 papers** in this category.
+**348 papers** in this category.
 
 ## Months
 
-- [2026-12](/locomotion/2026-12) (62 papers)
+- [2026-12](/locomotion/2026-12) (65 papers)
 - [2026-11](/locomotion/2026-11) (41 papers)
 - [2026-10](/locomotion/2026-10) (48 papers)
 - [2026-09](/locomotion/2026-09) (40 papers)
@@ -43,12 +43,86 @@
 
 ## Recent Papers
 
+## Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.50214)
+- **Code checked:** 2027-01-01
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Xiaoyu Xu
+- **Published:** 2026-12
+- **Tags:**
+  - Locomotion
+  - Humanoid
+  - Walking
+  - PPO
+
+### Summary
+
+Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports.
+
+---
+
+## DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.49972)
+- **Project:** [Project page](https://dots-humanoid.pages.dev/)
+- **Code checked:** 2027-01-01
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** Haecheol Park, Hyunho Noh, Jaehong Kim, Kamin Lee, Hyoeun Kim, Beomjoon Kim
+- **Published:** 2026-12
+- **Tags:**
+  - Reinforcement Learning
+  - Humanoid
+  - Locomotion
+
+### Summary
+
+Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions.
+
+---
+
+## From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2612.49688)
+- **Code checked:** 2027-01-01
+
+<details><summary>Code verification details / 核验依据</summary>
+
+- No repository link found in inspected publication/project content
+
+</details>
+
+- **Authors:** DaeHo Lee, Jongyun Woo, ChungHa Lee, Mugeon Song, Pulkit Agrawal, Jin-Hyuk Hong
+- **Published:** 2026-12
+- **Tags:**
+  - Humanoid
+  - PPO
+  - Locomotion
+
+### Summary
+
+Co-viewing is a social experience in which people share reactions while attending to shared content, yet little is known about how physically embodied agents should participate. We developed a humanoid sports co-viewing agent using speech, bodily expression, and physical interaction.
+
+---
+
 ## 🌟 QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.49114)
 - **Project:** [Project page](https://thomasbi.me/qmimic/)
 - **Repository:** [Code](https://github.com/thomasbi1/qmimic)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -76,7 +150,7 @@ A single policy that tracks more than 100,000 humanoid motions can now be traine
 ## OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.46645)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -100,7 +174,7 @@ General-purpose humanoid robots require motion-tracking policies capable of exec
 ## ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.46631)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -124,7 +198,7 @@ Humanoid retargeting must preserve object and environment interactions while sat
 ## Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.46197)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -150,7 +224,7 @@ A humanoid can complete a jump without falling yet land before its reference. Ea
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45594)
 - **Project:** [Project page](https://mertcookimg.github.io/emolo/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -177,7 +251,7 @@ Legged robots in human-centered settings should combine reliable locomotion with
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45543)
 - **Project:** [Project page](https://flashmimic.github.io/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -206,7 +280,7 @@ Generalist humanoid whole-body tracking seeks one onboard controller for hundred
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.45000)
 - **Project:** [Project page](https://biham2027.github.io/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -231,7 +305,7 @@ General-terrain humanoid locomotion requires coordinated control to accommodate 
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.43528)
 - **Repository:** [Code](https://github.com/seochan99/RobotEtiquette)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -255,7 +329,7 @@ Language models increasingly plan the actions of robots, including humanoids tha
 ## TurnMimic: Preserving Hand Trajectories During Humanoid Turns
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.43292)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -279,7 +353,7 @@ On a humanoid with a fixed neck, looking sideways turns the shoulders and can pu
 ## AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.42238)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -304,7 +378,7 @@ Humanoid behavior foundation models (BFMs) learn diverse whole-body behaviors th
 ## Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.41686)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -329,7 +403,7 @@ Brachiation complements legged locomotion by letting humanoid robots cross obstr
 ## Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.40767)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -353,7 +427,7 @@ Service robots are increasingly deployed in human-shared environments to provide
 ## What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39999)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -379,7 +453,7 @@ Robot policies are often improved through hill climbing, an iterative process of
 ## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39768)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -407,7 +481,7 @@ We present MimicNow, a humanoid motion-tracking framework that trains in 15 minu
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.39146)
 - **Project:** [Project page](https://tohoku-neurobotics.github.io/aimp/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -433,7 +507,7 @@ Diverse locomotion styles help humanoid robots communicate intent and gain socia
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2612.38709)
 - **Project:** [Project page](https://sorenshi.github.io/retone-project-page/)
-- **Code checked:** 2026-12-31
+- **Code checked:** 2027-01-01
 
 <details><summary>Code verification details / 核验依据</summary>
 
@@ -475,79 +549,5 @@ Pretrained humanoid motion trackers are deployed frozen yet can fail when actuat
 ### Summary
 
 A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the robot to track.
-
----
-
-## HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.36163)
-- **Code checked:** 2026-12-31
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Gio Huh, Cayden Gu, Takara E. Truong, Justin Gu, C. Karen Liu, Guy Tevet
-- **Published:** 2026-12
-- **Real Robot:** ✅ — Unitree G1
-- **Tags:**
-  - Humanoid
-  - Vision-Language
-  - PPO
-  - Locomotion
-
-### Summary
-
-We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier vision-language models (VLMs), self-collected scene context, and reusable robot skills to support generalization across tasks and environments without task-specific training or human intervention.
-
----
-
-## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.35051)
-- **Code checked:** 2026-12-30
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
-- **Published:** 2026-12
-- **Tags:**
-  - Safety
-  - Humanoid
-  - PPO
-  - Locomotion
-
-### Summary
-
-Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness.
-
----
-
-## SemMimic: Language as the Reference for Humanoid Control
-
-- **Paper:** [arXiv](https://arxiv.org/abs/2612.34482)
-- **Code checked:** 2026-12-30
-
-<details><summary>Code verification details / 核验依据</summary>
-
-- No repository link found in inspected publication/project content
-
-</details>
-
-- **Authors:** Zejian Kang, Kai Zheng, Xiangru Huang
-- **Published:** 2026-12
-- **Tags:**
-  - Humanoid
-  - Locomotion
-
-### Summary
-
-Natural language lets people direct a humanoid without having to demonstrate how each movement should be performed. Many systems first generate a reference motion from text, yet even an accurate reference can lose a requested detail when the robot tracks it.
 
 ---
